@@ -1,0 +1,31 @@
+{
+  "chunk_id": "ee6e776c-887d-4138-9842-f5bed4f0dca5",
+  "doc_id": "Reclaim Your Throne Origin Story (Reference Storyt 2075b735d5538071b014ef118497e946",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "The Burden of Early Promise and the Emergence of Internal Fracture",
+  "summary": "A young, talented Yale student is celebrated as a 'golden child,' embodying potential and confidence, yet beneath the surface, relies increasingly on stimulants to uphold impossible expectations. This duality—external praise and internal struggle—marks the beginning of an unseen erosion of identity.",
+  "alignment_notes": [
+    "Emphasis is placed on the contrast between perceived success and hidden struggle, abstracting away from specifics like Yale or Adderall to the universal burden of living up to early promise.",
+    "Avoided detailed schema of academic/professional track to focus on internal psychological narrative."
+  ],
+  "tokens": 41,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.975771",
+  "parent_hash": null
+}

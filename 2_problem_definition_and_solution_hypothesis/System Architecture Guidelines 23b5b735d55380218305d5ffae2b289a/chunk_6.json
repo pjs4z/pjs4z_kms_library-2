@@ -1,0 +1,31 @@
+{
+  "chunk_id": "6546e4f5-0c88-48ac-9f65-647451f50974",
+  "doc_id": "System Architecture Guidelines 23b5b735d55380218305d5ffae2b289a",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Practical Implementation Roadmap",
+  "summary": "The system mandates: (1) deliberate selection of influential source material; (2) explicit semantic and aesthetic DNA codification; (3) persistent storage for rapid reference and context-alignment; (4) explicit reference in all generation workflows; (5) continuous refinement of the retrieval system based on output evaluation. This ensures output fidelity and sustained creative evolution.",
+  "alignment_notes": [
+    "Condensed prescriptive process into clear operational steps.",
+    "Aligned implementation with strategic and creative intent, abstracted from procedural minutiae."
+  ],
+  "tokens": 51,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.151451",
+  "parent_hash": null
+}

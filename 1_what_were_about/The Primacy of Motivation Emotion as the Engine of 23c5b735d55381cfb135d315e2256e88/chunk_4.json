@@ -1,0 +1,31 @@
+{
+  "chunk_id": "addf5651-f0d8-445e-aca4-4000d66940a3",
+  "doc_id": "The Primacy of Motivation Emotion as the Engine of 23c5b735d55381cfb135d315e2256e88",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Practical Delivery of Motivational Support",
+  "summary": "Motivational support should be delivered in timely, reinforcing doses—such as daily motivational check-ins, gratitude practices, visualizations, and human coaching. Early on, even fleeting moments of motivation are valuable and should be captured and amplified. As individuals build up positive routines and see personal progress, their self-motivation and engagement increase, paving the way for greater autonomy and resilience.",
+  "alignment_notes": [
+    "Generalizes concrete examples (e.g. texts, videos) into a principle of regular, emotionally meaningful reinforcement.",
+    "Observes the iterative nature of motivation accrual without specifying technology or media."
+  ],
+  "tokens": 57,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.291672",
+  "parent_hash": null
+}

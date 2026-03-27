@@ -1,0 +1,31 @@
+{
+  "chunk_id": "d13abd60-69e3-425e-a016-fd1cb70c744a",
+  "doc_id": "strategy 23d5b735d55380dc9d21e1594bd05a73",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Core Values: Guiding Principles for Actions and Decisions",
+  "summary": "Articulates the foundational beliefs and ethical standards that govern behaviors, decisions, and interactions within the organization. These values guide strategic priorities and operational conduct, anchoring the brand's culture and stakeholder relationships for consistency and trust.",
+  "alignment_notes": [
+    "Avoids listing specific value statements, highlighting instead their role as alignment anchors.",
+    "Addresses Cartesian skepticism by surfacing values as a mechanism to challenge and reaffirm decision-making integrity."
+  ],
+  "tokens": 35,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:44.661660",
+  "parent_hash": null
+}

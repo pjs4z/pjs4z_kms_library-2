@@ -1,0 +1,32 @@
+{
+  "chunk_id": "d4a0c5fe-0e51-483e-b421-ef34aab3379c",
+  "doc_id": "From Descent to Ascendancy The Journey of the Gold 21e5b735d5538126b0b5dc8e33e16ea8",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Clarity, Support Networks, and Decision to Reclaim the Throne",
+  "summary": "Guided by Coach Bear, the protagonist witnesses newfound clarity—memories and faded hopes are recontextualized as sources of strength. A vision of the throne, entangled in struggle yet glowing with possibility, becomes central. Support figures—family, friends, loyal pet—emerge as part of his recovery, reinforcing that restoration is communal, not solitary. Eventually, the protagonist chooses the difficult, upward path of reclaiming his sense of purpose and agency.",
+  "alignment_notes": [
+    "Coheres the sequence from mythic revelation to the communal dimension of healing and self-restoration.",
+    "Abstracts from specific image arrangements to focus on the collective support and the choice to pursue hope.",
+    "Semantic boundaries maintained around themes of choice, agency, and interdependence."
+  ],
+  "tokens": 65,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.416680",
+  "parent_hash": null
+}

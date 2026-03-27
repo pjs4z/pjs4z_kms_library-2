@@ -1,0 +1,32 @@
+{
+  "chunk_id": "8bda45a7-6368-4438-9509-d3061280b910",
+  "doc_id": "Reclaiming Connection to Self, Others, and Authent 23c5b735d55381c4a5adca46e90790a5",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Reconnecting to Self: Physical and Emotional Awareness",
+  "summary": "A central component in the Reset Order’s approach involves helping participants reestablish awareness and acceptance of their internal states. Addiction is portrayed as fostering estrangement from bodily signals and emotions, making mindful self-connection a critical step. This is achieved through systematic mindfulness practices, emotional literacy development, honoring natural bodily rhythms, and nurturing self-compassion. These practices together aim to restore intuitive self-dialogue, guide members in recognizing authentic needs, and cultivate inner harmony and unity.",
+  "alignment_notes": [
+    "Abstracted detailed methods (body scans, journaling, etc.) into four combined vectors of self-reconnection.",
+    "Emphasizes the transition from self-alienation to self-compassion and unity as a core transformation.",
+    "Avoids procedural specifics, instead maintaining focus on the strategic intent behind each practice."
+  ],
+  "tokens": 73,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:43.519284",
+  "parent_hash": null
+}

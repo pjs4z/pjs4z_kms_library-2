@@ -1,0 +1,73 @@
+{
+  "framework_name": "Metaphysical Categorial Systematics",
+  "ontology_classes": [
+    {
+      "class_name": "CategorySystem",
+      "definition": "A complete list or inventory of highest kinds or genera, traditionally intended to answer the question 'What is there?' or to elucidate the conceptual structure of language/thought.",
+      "required_slots": [
+        "system_spirit",
+        "structural_topology",
+        "adequacy_criteria",
+        "derivation_source"
+      ],
+      "relational_rules": "IF system_spirit is 'Realist', THEN the system purports to inventory mind-independent reality. IF system_spirit is 'Conceptualist' OR 'Descriptivist', THEN the system inventories concepts, meanings, or appearances. A CategorySystem is composed of multiple distinct Category entities."
+    },
+    {
+      "class_name": "SystemSpirit",
+      "definition": "The philosophical mode or intent behind the construction of a category system.",
+      "required_slots": [
+        "mode_type",
+        "target_domain"
+      ],
+      "relational_rules": "Values include 'Realist' (Aristotelian: natural divisions of the world), 'Conceptualist' (Kantian: a priori concepts of understanding), and 'Descriptivist' (Husserlian/Rylean: structure of thought/language without ontic commitment)."
+    },
+    {
+      "class_name": "Category",
+      "definition": "A highest kind, genus, or fundamental element of being/thought under which entities or concepts fall.",
+      "required_slots": [
+        "name",
+        "hierarchical_rank",
+        "dimension_type",
+        "content_nature"
+      ],
+      "relational_rules": "IF hierarchical_rank is 'Summum Genus', THEN it subsumes all other categories (unless system is Multi-dimensional). Categories within a single dimension must be mutually exclusive. Categories may be 'Formal' (empty of content), 'Material' (based on essence/nature), or 'Existential' (mode of being)."
+    },
+    {
+      "class_name": "DerivationMethod",
+      "definition": "The methodological process used to identify and distinguish categories.",
+      "required_slots": [
+        "method_name",
+        "operational_logic"
+      ],
+      "relational_rules": "Methods include: 'Question Analysis' (Aristotle: types of answers), 'Judgment Analysis' (Kant: forms of logic), 'Nonsense/Absurdity Test' (Husserl/Ryle: substitution results in nonsense), 'Successive Abstraction' (Johansson), and 'Identity Conditions' (Dummett/Hale: criterion of identity)."
+    },
+    {
+      "class_name": "DifferentiationTest",
+      "definition": "A logical operation to determine if two terms/entities belong to different categories.",
+      "required_slots": [
+        "input_terms",
+        "context_frame",
+        "result_status"
+      ],
+      "relational_rules": "IF substituting Term A for Term B in a sentence-frame results in 'Absurdity' or 'Nonsense' (not merely falsehood), THEN Term A and Term B are of distinct Categories. IF Term A and Term B share 'Identity Criteria', THEN they belong to the same Category."
+    },
+    {
+      "class_name": "CategoryMistake",
+      "definition": "A logical error arising from mistaking the logical type or category of an expression, often by conjoining entities of different categories.",
+      "required_slots": [
+        "conjoined_elements",
+        "error_nature"
+      ],
+      "relational_rules": "Occurs when a predicate applicable to Category X is applied to Category Y, or when entities of distinct Categories are coordinated (counted/conjoined) as if they belonged to a single Summum Genus."
+    },
+    {
+      "class_name": "Entity",
+      "definition": "The item being categorized, which may be a thing-in-itself, a phenomenon, a meaning, or a linguistic expression.",
+      "required_slots": [
+        "existence_status",
+        "dependence_relations"
+      ],
+      "relational_rules": "Entities fall under Categories based on intrinsic nature (Realism) or conceptual role (Descriptivism). Entities may have 'Identity Conditions' which determine their categorization."
+    }
+  ]
+}

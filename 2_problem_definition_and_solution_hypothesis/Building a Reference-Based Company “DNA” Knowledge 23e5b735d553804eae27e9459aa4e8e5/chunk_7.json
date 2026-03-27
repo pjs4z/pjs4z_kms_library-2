@@ -1,0 +1,31 @@
+{
+  "chunk_id": "a293d322-0551-4528-a6a6-b0f67964e019",
+  "doc_id": "Building a Reference-Based Company “DNA” Knowledge 23e5b735d553804eae27e9459aa4e8e5",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Long-Term Maintainability and Growth-Readiness",
+  "summary": "The system is deliberately designed to evolve with the company: incremental knowledge ingestion, schema evolution, and internal quality checks ensure continued relevance and robustness. Security and access controls are planned for future scaling, and backend-only design enables agile iteration before public-facing deployment.",
+  "alignment_notes": [
+    "Avoided concrete implementation of security or versioning; centered discussion on adaptability.",
+    "Strategic alignment with scalability, flexibility, and phased development."
+  ],
+  "tokens": 42,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.798094",
+  "parent_hash": null
+}

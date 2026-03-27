@@ -1,0 +1,31 @@
+{
+  "chunk_id": "b27d5652-e56b-4260-8a62-89fa27408359",
+  "doc_id": "Building a Reference-Based Company “DNA” Knowledge 23e5b735d553804eae27e9459aa4e8e5",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Comprehensive Company Knowledge Gathering",
+  "summary": "The process begins by aggregating all pertinent internal and external documents, reports, research, and leadership insights to form a holistic corpus. Ensuring diversity and completeness of sources creates a rich and authoritative backbone for the knowledge store, supporting granular to strategic company needs.",
+  "alignment_notes": [
+    "Surface-level coverage of knowledge types, avoiding content-type specifics.",
+    "Strategic intent focused on completeness and diversity for robust downstream AI use."
+  ],
+  "tokens": 43,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.796535",
+  "parent_hash": null
+}

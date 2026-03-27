@@ -1,0 +1,31 @@
+{
+  "chunk_id": "9eaf9422-7f18-4912-8a81-8a3569ba69b4",
+  "doc_id": "Logical Parsin 23e5b735d5538077b63eff62995a0e1b",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Guiding Principles of Pure Logical Parsing",
+  "summary": "Logical parsing adheres to rules that preserve only explicitly stated logic: extracting atomic propositions, removing redundant or non-logical language, mapping clear logical relationships, and using symbolic notation for transparency. It distinguishes explicit logic from potential assumptions, ensuring unambiguous reasoning that is both rigorous and easily comparable across domains.",
+  "alignment_notes": [
+    "Abstracted away the detailed checklist into high-level procedural integrity.",
+    "Clarified that symbolic representation is central, but specifics of symbol use were not exhaustively listed."
+  ],
+  "tokens": 48,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.348228",
+  "parent_hash": null
+}

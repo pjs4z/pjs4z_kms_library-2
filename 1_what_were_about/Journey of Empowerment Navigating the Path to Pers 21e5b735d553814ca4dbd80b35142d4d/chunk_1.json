@@ -1,0 +1,32 @@
+{
+  "chunk_id": "9f26b445-19de-4357-8591-f48b5cd4b76b",
+  "doc_id": "Journey of Empowerment Navigating the Path to Pers 21e5b735d553814ca4dbd80b35142d4d",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Vision and Brand Alignment",
+  "summary": "This project aims to design an emotionally supportive user interface focused on personal growth, leveraging motivational iconography and subtle cinematic cues. The aesthetic emphasizes a blend of minimalism and soft cinematic realism to evoke empowerment and persistent optimism, while maintaining a clear, calm, and compassionate environment.",
+  "alignment_notes": [
+    "Summarizes the overarching intent to support personal growth through interface design.",
+    "Maintains abstraction by avoiding detailed implementation or visual asset schema specifics.",
+    "Clarifies that all design choices are filtered through a brand lens prioritizing motivation, calmness, and subtle cinematic undertones."
+  ],
+  "tokens": 46,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:49.928970",
+  "parent_hash": null
+}

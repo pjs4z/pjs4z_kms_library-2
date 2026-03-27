@@ -1,0 +1,31 @@
+{
+  "chunk_id": "ce5b68fc-7c7c-4392-9023-bedaf1f0e3ea",
+  "doc_id": "Intellectual Framework of Solution Hypothesis 23c5b735d5538133b71eca5599ca97ef",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Outcome X: Neurochemical Homeostasis",
+  "summary": "Neurochemical homeostasis is reached when the brain’s reward system stabilizes and cravings subside. This involves removing overstimulation, supporting dopamine receptor recovery, and introducing healthier pleasures. Scientific justification is rooted in neuroscience showing receptor restoration post-abstinence and the efficacy of contingency management.",
+  "alignment_notes": [
+    "Condensed pharmacological and behavioral rationale into a single core process of brain equilibrium.",
+    "Avoided excessive pharmacological detail, focusing on evidence-backed strategies."
+  ],
+  "tokens": 41,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.096921",
+  "parent_hash": null
+}

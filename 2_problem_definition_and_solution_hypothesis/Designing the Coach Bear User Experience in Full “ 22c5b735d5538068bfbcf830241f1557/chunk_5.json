@@ -1,0 +1,31 @@
+{
+  "chunk_id": "cdd44aa6-c3b3-4116-b609-1dd3fc1cac2d",
+  "doc_id": "Designing the Coach Bear User Experience in Full “ 22c5b735d5538068bfbcf830241f1557",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Technical Architecture: Next.js Front-End & Python Microservice Back-End",
+  "summary": "The technical implementation leverages a Next.js/React front-end for all user interactions, integrating cinematic storytelling, responsive design, and multi-modal media capture. The Python microservices back-end manages AI mentor personas, personalized messaging, speech and video processing, real-time chat, data security, and notification workflows. The architecture is designed for scalability, rapid iteration, and privacy, ensuring a seamless, robust, and emotionally impactful experience even in a solo founder context.",
+  "alignment_notes": [
+    "Flattened explicit code/library specifics into system-level architecture and data flow responsibilities.",
+    "Emphasis is on pragmatic separation of concerns and technological choices that support product vision and executional resilience."
+  ],
+  "tokens": 65,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:57.891025",
+  "parent_hash": null
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "753e1596-bc5e-4802-9726-da150f72d640",
+  "doc_id": "What is Causing Rising Adult ADHD 21e5b735d55381788765ea7a52077dc1",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Actionable Conclusion: Managing the Dopamine Diet",
+  "summary": "A comprehensive approach to ADHD should address both diagnosis and neurochemical management alongside environmental interventions—namely, moderating the 'dopamine diet' (exposure to rewarding/stimulating behaviors) to help restore focus and self-regulation. A balance between stimulation and stillness is recommended for individual and public mental health.",
+  "alignment_notes": [
+    "Translates academic synthesis into actionable guidance.",
+    "Generalizes beyond clinical specifics to broader public health strategies."
+  ],
+  "tokens": 43,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.918929",
+  "parent_hash": null
+}

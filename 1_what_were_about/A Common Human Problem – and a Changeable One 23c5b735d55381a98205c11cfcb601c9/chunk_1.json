@@ -1,0 +1,31 @@
+{
+  "chunk_id": "b1bad2dd-73b5-4628-8336-233d65471bfa",
+  "doc_id": "A Common Human Problem – and a Changeable One 23c5b735d55381a98205c11cfcb601c9",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Addiction as a Universal, Human Experience",
+  "summary": "Addiction is reframed not as a rare disease but as a common spectrum of human behavior. Most people struggle with some form of compulsive or habitual behavior, whether related to substances, food, technology, or other activities. The underlying mechanisms are shared, dispelling the artificial divide between 'addicts' and 'non-addicts.' This normalization reduces stigma and encourages a pragmatic, empathetic approach.",
+  "alignment_notes": [
+    "Intentionally abstracts away from clinical jargon and focuses on behavioral universality.",
+    "Semantic shift from pathological perspective to behavioral spectrum is central to alignment."
+  ],
+  "tokens": 59,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:46.298877",
+  "parent_hash": null
+}

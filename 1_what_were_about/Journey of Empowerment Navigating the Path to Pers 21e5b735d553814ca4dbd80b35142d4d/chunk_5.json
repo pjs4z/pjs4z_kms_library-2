@@ -1,0 +1,32 @@
+{
+  "chunk_id": "2b3a0546-1378-4675-b135-ec81e951e928",
+  "doc_id": "Journey of Empowerment Navigating the Path to Pers 21e5b735d553814ca4dbd80b35142d4d",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Design Modality and Practicality for App Interfaces",
+  "summary": "All visuals are purposefully adapted for app interface scalability, balancing cinematic inspiration with functional minimalism for clarity and legibility. The icon set is engineered to work cohesively at small scales while emphasizing usability and narrative congruence in daily app contexts.",
+  "alignment_notes": [
+    "Summarizes the adaptation of aesthetic choices to practical UI constraints.",
+    "Maintains abstraction by referencing interface-readiness generally, not at the code or style-sheet level.",
+    "Ensures semantic linkage between brand vision and functional requirements for digital product environments."
+  ],
+  "tokens": 40,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:49.930969",
+  "parent_hash": null
+}

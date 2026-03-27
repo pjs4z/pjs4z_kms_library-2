@@ -1,0 +1,31 @@
+{
+  "chunk_id": "d147af5a-afb6-4eb2-810b-21f0455df88b",
+  "doc_id": "values 23c5b735d55381f1a3e9df3a53def07c",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Humor as Cultural Superpower",
+  "summary": "Humor—especially in dark or tough moments—is non-optional. Laughter is leveraged to cut tension, foster resilience, and remind members to stay human. The environment prioritizes wit, perspective, and emotional flexibility, ensuring the quest for greatness remains joyful and sustainable.",
+  "alignment_notes": [
+    "Emphasizes humor as structural antidote to stress and alienation.",
+    "Clarifies humor is ingrained, not superficial or forced."
+  ],
+  "tokens": 38,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.286163",
+  "parent_hash": null
+}

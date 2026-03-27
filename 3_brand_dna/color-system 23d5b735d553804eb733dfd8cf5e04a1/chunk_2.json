@@ -1,0 +1,31 @@
+{
+  "chunk_id": "e9b3dfa5-4ec9-48dc-a596-6287d1c17275",
+  "doc_id": "color-system 23d5b735d553804eb733dfd8cf5e04a1",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Foundational Canvas and Neutrals",
+  "summary": "Primary backgrounds use dark, restrained neutrals—Deep Midnight Navy and Charcoal Gray—delivering focus, depth, and visual comfort. Supporting neutrals like Light Silver and Slate Gray provide essential contrast for legibility and subtlety, while Pure White and Bone are reserved for limited, narrative, or accessibility accents.",
+  "alignment_notes": [
+    "Summarizes the neutral color logic and roles without schema/hex details.",
+    "Clarifies the rare use of lighter backgrounds and their emotional intent."
+  ],
+  "tokens": 44,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.722631",
+  "parent_hash": null
+}

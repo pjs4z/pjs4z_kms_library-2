@@ -1,0 +1,32 @@
+{
+  "chunk_id": "ae799988-a33a-44fa-a536-3b5475f596f5",
+  "doc_id": "Journey of Empowerment Navigating the Path to Pers 21e5b735d553814ca4dbd80b35142d4d",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Motivational Landscape and Journey Symbolism",
+  "summary": "A primary background element uses a panoramic landscape at dawn, featuring gentle hills and a lightly winding, nearly transparent path leading toward a sunrise. This visual metaphor subtly signals the user’s ongoing journey and growth, promoting a grounded and optimistic mood without overwhelming the interface.",
+  "alignment_notes": [
+    "Abstracts the narrative-driven, journey-themed visual cue underlying the dashboard.",
+    "Emphasizes the intent to inspire progression and perseverance through subtle symbolism rather than explicit narration.",
+    "Ensures semantic clarity by omitting specific color codes or asset references, focusing solely on the high-level metaphor."
+  ],
+  "tokens": 45,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:49.929488",
+  "parent_hash": null
+}

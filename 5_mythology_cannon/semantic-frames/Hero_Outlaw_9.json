@@ -1,0 +1,79 @@
+[
+  {
+    "Brand Name": "Nike",
+    "Core Archetype": "The Hero",
+    "Brand Story": "To understand and inspire the soul of the athlete to rise to the occasion and overcome obstacles. Derived from the winged goddess of victory.",
+    "Organizational Congruence": "Competitive culture; focused on winning and crushing competitors; employs athletes and those who love the contest.",
+    "Category Essence Alignment": "Aligns with the category essence of athletic gear (winning/performance) but differentiates by focusing on the 'soul' of the athlete rather than just the equipment.",
+    "Brand Bank Balance": {
+      "Deposits": " 'Just Do It' campaign; 'If you let me play' campaign; sponsoring top athletes like Michael Jordan.",
+      "Withdrawals": "Labor scandals (child labor); arrogant ads featuring only the swoosh without a message."
+    }
+  },
+  {
+    "Brand Name": "Ivory Soap",
+    "Core Archetype": "The Innocent",
+    "Brand Story": "Pure, simple goodness and renewal. '99 and 44/100 percent pure.' A soap that floats, signaling lightness and lack of hidden impurities.",
+    "Organizational Congruence": "Historically aligned with a pleasant, well-lit factory environment (Ivorydale) and a commitment to wholesome values.",
+    "Category Essence Alignment": "Perfectly aligns with the primal meaning of cleansing: removing sin/shame and restoring purity/innocence.",
+    "Brand Bank Balance": {
+      "Deposits": "100 years of consistent baby/mother imagery; simple white packaging.",
+      "Withdrawals": "Accidental use of a porn actress as a model on packaging (quickly rectified)."
+    }
+  },
+  {
+    "Brand Name": "Apple",
+    "Core Archetype": "The Outlaw (Revolutionary)",
+    "Brand Story": "Power to the people; breaking the rules of the totalitarian establishment (IBM); 'Think Different.'",
+    "Organizational Congruence": "Non-corporate, hacker roots; freewheeling founder (Steve Jobs); values innovation over status quo.",
+    "Category Essence Alignment": "Acts as a Challenger to the Ruler archetype dominant in the technology category (control/stability).",
+    "Brand Bank Balance": {
+      "Deposits": "1984 Super Bowl ad; user-friendly design; 'Think Different' campaign featuring iconoclasts like Einstein and Gandhi.",
+      "Withdrawals": "Firing Steve Jobs and attempting to become a traditional corporate manager."
+    }
+  },
+  {
+    "Brand Name": "Starbucks",
+    "Core Archetype": "The Explorer",
+    "Brand Story": "The discovery of exotic, high-quality coffee; a break from the ordinary; an individualized experience ('Have it your way').",
+    "Organizational Congruence": "Green/ecological focus; adventurous store design; treats coffee as an exotic import.",
+    "Category Essence Alignment": "Differentiates from the traditional Caregiver essence of coffee (warmth/home) by focusing on the journey/discovery aspect.",
+    "Brand Bank Balance": {
+      "Deposits": "Moby Dick name reference (Starbuck); sea goddess logo; store environment; huge variety of choices.",
+      "Withdrawals": "Becoming too ubiquitous/standardized (risk of drifting to Ruler or Regular Guy)."
+    }
+  },
+  {
+    "Brand Name": "Saturn",
+    "Core Archetype": "The Regular Guy/Gal",
+    "Brand Story": "A different kind of car company; treating customers as equals and friends; no-haggle pricing; American values of honesty and hard work.",
+    "Organizational Congruence": "Egalitarian factory culture; workers featured in ads; 'Spring Hill' manufacturing value system.",
+    "Category Essence Alignment": "Challenges the typical Ruler/Hero essence of the auto industry (status/power) by offering democratic transportation and community.",
+    "Brand Bank Balance": {
+      "Deposits": "Car owner reunions/barbecues; recalling defective cars to build trust; dealer community service.",
+      "Withdrawals": "Wobbling performance and profitability over time."
+    }
+  },
+  {
+    "Brand Name": "March of Dimes",
+    "Core Archetype": "The Hero",
+    "Brand Story": "Fighting unseen enemies (birth defects, prematurity) to save the lives of innocent babies; a heroic cause requiring public mobilization.",
+    "Organizational Congruence": "History of conquering polio; staff identification with the 'Hero' archetype during internal workshops.",
+    "Category Essence Alignment": "Moved away from the generic 'Caregiver' essence of non-profits to a more urgent, active 'Hero' stance ('Saving babies, together').",
+    "Brand Bank Balance": {
+      "Deposits": "'Traffic Baby' ad; 'One Voice' kit for volunteers; 'Jennifer thinks you're a hero' campaign.",
+      "Withdrawals": "Drifting into soft/nurturing imagery that lacked urgency prior to repositioning."
+    }
+  },
+  {
+    "Brand Name": "Levi's",
+    "Core Archetype": "Confused (Drifting)",
+    "Brand Story": "Originally the rugged Explorer/Outlaw (gold miners/cowboys), but lost the narrative thread.",
+    "Organizational Congruence": "Inconsistent internal strategy regarding target market and identity.",
+    "Category Essence Alignment": "Failed to maintain alignment with the 'freedom/authenticity' essence of denim.",
+    "Brand Bank Balance": {
+      "Deposits": "Historical legacy of authentic 501s.",
+      "Withdrawals": "Drifting between Hero, Regular Guy, and Lover archetypes; patchwork sub-brands; loss of market share."
+    }
+  }
+]

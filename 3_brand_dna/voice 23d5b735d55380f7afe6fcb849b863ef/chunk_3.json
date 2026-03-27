@@ -1,0 +1,31 @@
+{
+  "chunk_id": "67e6f2f2-c343-467a-b14b-22fd1ec763d9",
+  "doc_id": "voice 23d5b735d55380f7afe6fcb849b863ef",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Alignment Considerations for Voice",
+  "summary": "Ensuring that voice remains consistent, purposeful, and adaptable to context is crucial. Regular validation and feedback mechanisms should be incorporated to monitor for semantic drift and ensure continual alignment with evolving product vision, audience feedback, and organizational values.",
+  "alignment_notes": [
+    "Highlights the need for ongoing, active management of voice to prevent misalignment.",
+    "Links abstraction of voice to broader governance and system validation frameworks."
+  ],
+  "tokens": 38,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:43.930978",
+  "parent_hash": null
+}

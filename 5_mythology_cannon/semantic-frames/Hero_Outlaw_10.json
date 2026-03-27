@@ -1,0 +1,74 @@
+[
+  {
+    "Active Archetype": "The Innocent",
+    "Life Stage": "High-stress adulthood, childhood, or retirement",
+    "Unfulfilled Yearning": "A desire for simplicity, certainty, purity, and a return to 'paradise' or basics to escape the driven, complex pace of modern life. Seeks brands that promise predictability and 'do it right'.",
+    "Relational Dynamics": "Seeks brands like Coke or Disney that offer a safe, happy, and simple world."
+  },
+  {
+    "Active Archetype": "The Explorer",
+    "Life Stage": "Adolescence (finding identity) or Midlife (crisis/re-evaluation)",
+    "Unfulfilled Yearning": "Freedom, authenticity, and the discovery of one's true identity. A desire to escape entrapment, boredom, or conformity. Seeks brands that offer a journey or authentic experience.",
+    "Relational Dynamics": "Responds to brands like Starbucks or Levi's (historically) that offer individuality and a break from the ordinary."
+  },
+  {
+    "Active Archetype": "The Sage",
+    "Life Stage": "Student years, mature adulthood, or information-seeking phases",
+    "Unfulfilled Yearning": "Truth, objectivity, and expertise. The desire to make informed, rational decisions based on hard data to avoid being duped or misled. Values continuous learning.",
+    "Relational Dynamics": "Gravitates toward brands like CNN or Harvard that provide expertise and data."
+  },
+  {
+    "Active Archetype": "The Hero",
+    "Life Stage": "Young adulthood (establishing career), competitive sports, or facing adversity",
+    "Unfulfilled Yearning": "To prove worth through mastery, discipline, and courageous action. A desire to overcome challenges, avoid weakness, and 'make a difference' in the world.",
+    "Relational Dynamics": "Connects with brands like Nike or FedEx that promise triumph over adversity."
+  },
+  {
+    "Active Archetype": "The Outlaw",
+    "Life Stage": "Adolescence (alienation) or disenfranchised adulthood",
+    "Unfulfilled Yearning": "Power (to cover feelings of powerlessness), revenge against the establishment, or the desire to shock, disrupt, and break the rules of a society they feel estranged from.",
+    "Relational Dynamics": "Seeks brands like Harley-Davidson or Apple (early years) that challenge the status quo."
+  },
+  {
+    "Active Archetype": "The Magician",
+    "Life Stage": "Transformational periods (illness, aging, spiritual awakening)",
+    "Unfulfilled Yearning": "Personal transformation, healing, and the realization of dreams through vision and synchronicity. Desires to align with the fundamental laws of the universe to create reality.",
+    "Relational Dynamics": "Drawn to brands like oil of Olay or New Age products that promise transformation."
+  },
+  {
+    "Active Archetype": "The Regular Guy/Gal",
+    "Life Stage": "Any (often associated with community integration or workforce entry)",
+    "Unfulfilled Yearning": "To belong, fit in, and be accepted as they are. A desire for connection without pretense and a fear of standing out or putting on airs.",
+    "Relational Dynamics": "Prefers brands like Saturn or Wendy's that emphasize egalitarianism and lack of pretense."
+  },
+  {
+    "Active Archetype": "The Lover",
+    "Life Stage": "Dating/mating years, friendship formation, or periods of loneliness",
+    "Unfulfilled Yearning": "Intimacy, sensual pleasure, and the feeling of being special and exclusively loved. A fear of being unwanted or a 'wallflower'.",
+    "Relational Dynamics": "Seeks brands like Hallmark or Victoria's Secret that facilitate intimacy or attractiveness."
+  },
+  {
+    "Active Archetype": "The Jester",
+    "Life Stage": "Childhood or high-pressure adulthood (seeking release)",
+    "Unfulfilled Yearning": "To live in the moment, have fun, and escape boredom or seriousness through play and humor. Desires to lighten up the world.",
+    "Relational Dynamics": "Engages with brands like Pepsi or Ben & Jerry's that offer fun and subvert seriousness."
+  },
+  {
+    "Active Archetype": "The Caregiver",
+    "Life Stage": "Parenthood ('Full Nest') or caring for aging parents",
+    "Unfulfilled Yearning": "To nurture and protect others. A need to be appreciated for their sacrifices and to balance self-care with the heavy responsibility of caring for dependents.",
+    "Relational Dynamics": "Trusts brands like Johnson & Johnson or Volvo that assist in protecting and nurturing loved ones."
+  },
+  {
+    "Active Archetype": "The Creator",
+    "Life Stage": "Any (often associated with artistic, entrepreneurial, or home-building phases)",
+    "Unfulfilled Yearning": "Self-expression through material form. A desire to create something of enduring value, realize a vision, and avoid mediocrity.",
+    "Relational Dynamics": "Favors brands like Crayola or Home Depot that provide tools for self-expression."
+  },
+  {
+    "Active Archetype": "The Ruler",
+    "Life Stage": "Career peak, management, or head of household",
+    "Unfulfilled Yearning": "Control, order, stability, and high status. The desire to create a prosperous, predictable environment and prevent chaos.",
+    "Relational Dynamics": "Selects brands like Microsoft or American Express that confer status and aid in managing complexity."
+  }
+]

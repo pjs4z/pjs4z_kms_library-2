@@ -1,0 +1,31 @@
+{
+  "chunk_id": "ce822c71-0549-4a64-9712-6977037e5de4",
+  "doc_id": "“The Machine that Builds the Machine” A Scalable K 23e5b735d5538046a74bfeeeffd6dc4f",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Conclusion & Next Steps—Building the 'Machine That Builds the Machine'",
+  "summary": "The overarching philosophy ('Knowledge Masonry') synthesizes creative method and technical execution into a unified, scalable engine. Concrete next steps involve formalizing references, prototyping the KnowledgeMason agent, and implementing feedback-interrogating pipelines for continuous evolution.",
+  "alignment_notes": [
+    "Abstraction captures the system's synthesis and philosophy, plus a high-level actionable roadmap.",
+    "Specific implementation suggestions are transformed into clear strategic directions."
+  ],
+  "tokens": 33,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.994340",
+  "parent_hash": null
+}

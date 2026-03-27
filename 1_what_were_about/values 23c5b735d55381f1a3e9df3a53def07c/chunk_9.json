@@ -1,0 +1,31 @@
+{
+  "chunk_id": "290fa054-b666-424b-bf27-ca5838bc3b0d",
+  "doc_id": "values 23c5b735d55381f1a3e9df3a53def07c",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Everyone Uplifted as Hero: No Spectators",
+  "summary": "Each community member is treated as a main character—never an extra. The culture is one of mutual uplift, celebrating every victory and offering solidarity in hardship. Bullying and ego are abolished; support and affirmation are default behaviors. The environment is structured so that heroism is normalized and contagious.",
+  "alignment_notes": [
+    "Focuses on the construction of positive, self-reinforcing culture.",
+    "Establishes a principled opposition to diminishment or exclusion."
+  ],
+  "tokens": 48,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.285501",
+  "parent_hash": null
+}

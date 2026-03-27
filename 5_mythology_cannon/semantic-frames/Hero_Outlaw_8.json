@@ -1,0 +1,38 @@
+[
+  {
+    "Type": "Independence / Self-Actualization",
+    "Description": "The desire to individuate, find happiness, and discover oneself. It drives individuals to spend time alone, make independent decisions, and seek a 'paradise' where they can feel fully themselves.",
+    "Satisfied By": [
+      "The Innocent",
+      "The Explorer",
+      "The Sage"
+    ]
+  },
+  {
+    "Type": "Mastery / Risk",
+    "Description": "The ambition to exert mastery, take risks, and achieve the exhilaration of accomplishment. It is driven by the wish to 'leave a thumbprint on the world' through courageous action, disruption, or transformation.",
+    "Satisfied By": [
+      "The Hero",
+      "The Outlaw",
+      "The Magician"
+    ]
+  },
+  {
+    "Type": "Belonging / Connection",
+    "Description": "The deep human urge to be liked, to belong to a group, and to connect with others. It drives individuals to please others, conform to some degree, and seek intimacy or enjoyment in relationships.",
+    "Satisfied By": [
+      "The Regular Guy/Gal",
+      "The Lover",
+      "The Jester"
+    ]
+  },
+  {
+    "Type": "Stability / Control",
+    "Description": "The need for security, safety, and order. It is fulfilled by routine, comfort, and sticking with the tried and true. It drives the desire to provide structure to the world to ensure safety and predictability.",
+    "Satisfied By": [
+      "The Caregiver",
+      "The Creator",
+      "The Ruler"
+    ]
+  }
+]

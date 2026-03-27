@@ -1,0 +1,31 @@
+{
+  "chunk_id": "688624a1-9eea-43dd-9f96-865e1a151433",
+  "doc_id": "System Architecture Directive - Voice Shaping 23b5b735d553804a8503e322e303973a",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Strategic Importance of Voice Shaping",
+  "summary": "This methodology ensures the resulting personas are consistent, rich, and emotionally resonant, reflecting deeply layered communication styles and perspectives derived from real human creativity. Robust persona design results from systematic analysis, enabling scalable, repeatable, and authentic voice recreation in digital agents.",
+  "alignment_notes": [
+    "Signals the rationale for this method: depth, coherence, and scalability.",
+    "Prevents semantic drift by tethering personas to well-analyzed, high-quality sources."
+  ],
+  "tokens": 41,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:45.537191",
+  "parent_hash": null
+}

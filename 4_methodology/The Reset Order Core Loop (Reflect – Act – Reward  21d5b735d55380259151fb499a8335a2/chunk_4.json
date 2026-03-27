@@ -1,0 +1,31 @@
+{
+  "chunk_id": "4164102e-86eb-4a36-9ff2-aff581d5d4d2",
+  "doc_id": "The Reset Order Core Loop (Reflect – Act – Reward  21d5b735d55380259151fb499a8335a2",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Building Self-Efficacy Through the Loop",
+  "summary": "Through repeated cycles of achievable action and positive feedback, the loop systematically builds users’ self-efficacy—the belief that they can succeed in change efforts. The system celebrates every small win, leverages modeling and motivational interviewing, and reinforces a new identity as a competent, self-directed individual. This cumulative approach grows user confidence and agency until autonomy is internalized.",
+  "alignment_notes": [
+    "Moves from theoretical framing (Bandura) to practical application: feedback, celebration, and identity formation.",
+    "Frames guidance as empowerment, not dependency."
+  ],
+  "tokens": 56,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.121764",
+  "parent_hash": null
+}

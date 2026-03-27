@@ -1,0 +1,31 @@
+{
+  "chunk_id": "bc3eddb3-d102-404d-bed8-05b3830da515",
+  "doc_id": "color-system 23d5b735d553804eb733dfd8cf5e04a1",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Core Brand Accents",
+  "summary": "Accent colors—Forge Orange, Phoenix Red, and Volt Gold—carry strong roles: they direct action, signal urgency, and convey positivity. They’re used sparingly and intentionally to preserve their impact, with one dominant accent per screen to avoid confusion or dilution. Red is reserved for high-stakes, non-punitive moments.",
+  "alignment_notes": [
+    "Abstracts color roles into clear semantic intent for implementation.",
+    "Reinforces discipline and focus on emotional resonance."
+  ],
+  "tokens": 45,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.723041",
+  "parent_hash": null
+}

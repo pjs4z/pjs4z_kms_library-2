@@ -1,0 +1,94 @@
+{
+  "framework_name": "The Philosophy of Information (PI)",
+  "ontology_classes": [
+    {
+      "class_name": "Semantic Information",
+      "definition": "Well-formed, meaningful, and truthful data.",
+      "required_slots": [
+        "Syntactic Well-formedness",
+        "Semantic Meaningfulness",
+        "Alethic Truthfulness (Veridicality)",
+        "Data Constitution"
+      ],
+      "relational_rules": "IF Data is well-formed AND meaningful AND truthful THEN it is Semantic Information. Semantic Information encapsulates Truth. Semantic Information is a necessary condition for Knowledge."
+    },
+    {
+      "class_name": "Data",
+      "definition": "Uninterpreted differences or lack of uniformity (diaphora); constraining affordances.",
+      "required_slots": [
+        "Taxonomic Neutrality",
+        "Typological Neutrality",
+        "Ontological Neutrality",
+        "Genetic Neutrality",
+        "Lack of Uniformity"
+      ],
+      "relational_rules": "Data constitutes Information. Data acquires meaning through Action-based Semantics (AbS). Data acts as a resource for the construction of information models."
+    },
+    {
+      "class_name": "Level of Abstraction (LoA)",
+      "definition": "A finite, non-empty set of observables (interpreted typed variables) used to interface with and model a system.",
+      "required_slots": [
+        "Set of Observables",
+        "Moderating Behaviour (Predicate)",
+        "Gradient of Abstraction (GoA)",
+        "Granularity"
+      ],
+      "relational_rules": "LoA determines the Model of the System. Different LoAs generate different Models of the same System. Digital and Analogue are features of the LoA, not the System itself."
+    },
+    {
+      "class_name": "Agent (Inforg)",
+      "definition": "An informational organism or transition system capable of interactive, autonomous, and adaptable behaviour.",
+      "required_slots": [
+        "Interactivity",
+        "Autonomy",
+        "Adaptability",
+        "Consciousness Status (Environmental, Phenomenic, or Self)"
+      ],
+      "relational_rules": "Agents interact with Systems via LoAs. Agents process Information. Human agents are conscious Inforgs capable of winning the Knowledge Game (possessing s-consciousness)."
+    },
+    {
+      "class_name": "Knowledge",
+      "definition": "Relevant semantic information properly accounted for.",
+      "required_slots": [
+        "Relevant Semantic Information",
+        "Correct Account",
+        "Network of Questions and Answers (NTA)"
+      ],
+      "relational_rules": "Knowledge encapsulates Semantic Information (and therefore Truth). Knowledge requires the satisfaction of the Network Theory of Account (NTA). Knowledge is non-doxastic (does not imply Belief)."
+    },
+    {
+      "class_name": "Reality (System)",
+      "definition": "The totality of informational structures dynamically interacting; the target of the LoA.",
+      "required_slots": [
+        "Structural Properties",
+        "Informational Objects",
+        "Portability",
+        "Scalability",
+        "Interoperability"
+      ],
+      "relational_rules": "Reality is modeled by Agents via LoAs. The ultimate nature of Reality is Informational (Informational Structural Realism). Reality constrains the correctness of Models."
+    },
+    {
+      "class_name": "Correctness Theory of Truth (CTT)",
+      "definition": "A mechanism explaining how meaningful data becomes truthful, based on the correct saturation of a query by an answer.",
+      "required_slots": [
+        "Query (Q)",
+        "Result (R)",
+        "Context/LoA/Purpose (CLP)",
+        "Proximal Access",
+        "Distal Access"
+      ],
+      "relational_rules": "Truth occurs when proximal access to the Model commutes with distal access to the System. A correct Answer verifies and validates a Boolean Question derived from the Information."
+    },
+    {
+      "class_name": "Action-based Semantics (AbS)",
+      "definition": "A grounding mechanism where meanings are internal states of an agent correlated to actions performed.",
+      "required_slots": [
+        "Two-machine Architecture (M1/M2)",
+        "Transduction Process",
+        "Zero Semantic Commitment (Z Condition)"
+      ],
+      "relational_rules": "Symbols are grounded in Actions via Internal States. Allows Agents to generate meaning autonomously without extrinsic semantic resources."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "chunk_id": "ccd2e259-4763-4582-9c0d-441d8a869451",
+  "doc_id": "From Powerlessness to Personal Sovereignty 23c5b735d553811898a3fe5497c2a809",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Identity Evolution and Stigma Reduction",
+  "summary": "Reset eschews static, deficit-based identities in favor of fostering rich, multifaceted self-concepts among its high-functioning clientele. The program curates environments that reinforce positive, aspirational identities and camaraderie—framing recovery as growth rather than penance. Confidentiality, careful group selection, and language steeped in dignity and agency all promote self-respect and reduce internalized stigma, creating a culture of honor that supports sustainable change.",
+  "alignment_notes": [
+    "Omitted in-depth cohort construction minutiae in favor of broad identity-cultivation goals.",
+    "Reframed confidentiality and peer group curation as mechanisms for restoring dignity.",
+    "Positioned the approach as a counterpoint to shame-based recovery traditions."
+  ],
+  "tokens": 60,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.758953",
+  "parent_hash": null
+}

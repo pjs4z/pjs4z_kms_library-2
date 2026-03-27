@@ -1,0 +1,32 @@
+{
+  "chunk_id": "96094665-1358-4b13-b8bd-739aaa830ccd",
+  "doc_id": "Journey of Empowerment Navigating the Path to Pers 21e5b735d553814ca4dbd80b35142d4d",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Progress and Achievement Iconography",
+  "summary": "Key interface icons include minimalist representations of battery energy, achievement, habit compliance, progress streaks, and gentle alerts. These icons deliver concise, emotionally resonant feedback through clean line-art and motivational color highlights, facilitating frequent positive reinforcement within the user’s growth journey.",
+  "alignment_notes": [
+    "Abstracts the detailed icon specifications into a generalized intention for progress-tracking and feedback.",
+    "Groups related icon functions (energy, streaks, achievements, compliance, and alerts) under a shared purpose: supportive, motivating feedback.",
+    "Avoids over-specific technical jargon or UI implementation guidance, maintaining semantic focus."
+  ],
+  "tokens": 40,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:49.930041",
+  "parent_hash": null
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "8e0f158a-da61-4fb7-85bd-7500ead67104",
+  "doc_id": "The Reset Order Core Loop (Reflect – Act – Reward  21d5b735d55380259151fb499a8335a2",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Journey Phases and Loop Evolution",
+  "summary": "Over a multi-phase, 9-month journey, the loop is adapted to the user's development. Early phases emphasize stabilization and structure, delivering frequent rewards for tiny successes. Middle phases introduce autonomy training and challenges to encourage self-regulation. Later phases focus on mastery and giving back, transforming the user into a mentor and integrating habit change into identity and purpose.",
+  "alignment_notes": [
+    "Clarifies loop adaptation over time: from externally structured, scaffolded experience to mastery and intrinsic agency.",
+    "Emphasizes phased reduction of external supports as skills mature."
+  ],
+  "tokens": 57,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.122461",
+  "parent_hash": null
+}

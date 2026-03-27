@@ -1,0 +1,31 @@
+{
+  "chunk_id": "3dafbf40-faec-4049-a1a6-15bad8cb7618",
+  "doc_id": "Dopamine Resilience Recovery Framework for ADHD St 21e5b735d553811a97e0facd1a4a3693",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Behavioral and Environmental Interventions",
+  "summary": "A core toolkit of science-backed behavioral protocols—including adaptive dopamine fasting, deliberate sexual moderation, structured breathwork/meditation, cold exposure, consistent exercise, accountability frameworks, and environmental optimizations—helps users develop resilient habits and routines. These tools foster self-regulation by breaking pathological reward cycles and encouraging positive, engaging substitutes for unhealthy dopamine-seeking.",
+  "alignment_notes": [
+    "Abstracted individual strategies into meta-protocols.",
+    "Emphasized their synergistic effect in shaping daily behavior and resilience rather than standalone hacks."
+  ],
+  "tokens": 47,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:58.936236",
+  "parent_hash": null
+}

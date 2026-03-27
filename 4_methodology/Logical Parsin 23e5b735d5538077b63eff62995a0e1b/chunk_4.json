@@ -1,0 +1,31 @@
+{
+  "chunk_id": "3b98e730-306f-4ed0-ae75-3b55de3a5e29",
+  "doc_id": "Logical Parsin 23e5b735d5538077b63eff62995a0e1b",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Boundaries and Limitations",
+  "summary": "Pure logical parsing intentionally excludes inference, interpretation, and subjective nuance. It captures only what is explicitly present in the source text, drawing a clear line between surface logical structure and deeper meaning, which must be pursued separately. The result is high clarity and objectivity at the expense of depth, ensuring that downstream systems or humans must add context and motivation explicitly rather than by default.",
+  "alignment_notes": [
+    "Abstracted away the 'does/does not' table into a conceptual boundary description.",
+    "Clarified the strategic importance of strict separation between logic and interpretation."
+  ],
+  "tokens": 65,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.348868",
+  "parent_hash": null
+}

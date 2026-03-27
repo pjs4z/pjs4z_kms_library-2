@@ -1,0 +1,31 @@
+{
+  "chunk_id": "e1de9f62-785c-4037-b926-b9d2990abcc9",
+  "doc_id": "System Architecture Guidelines 23b5b735d55380218305d5ffae2b289a",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Pitfalls of Generic Prompting",
+  "summary": "Basic AI prompting often defaults to stereotypical and superficial content, overlooking nuanced emotional realism and symbolic depth. This approach reduces complex themes into clichés, disconnecting generated outputs from the subtlety and authenticity characteristic of elite creative sources.",
+  "alignment_notes": [
+    "Emphasized the risk of generic prompting leading to shallow, unaligned results.",
+    "Abstracted away details of specific fantasy tropes to foreground the underlying misalignment problem."
+  ],
+  "tokens": 37,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.149828",
+  "parent_hash": null
+}

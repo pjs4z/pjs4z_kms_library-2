@@ -1,0 +1,31 @@
+{
+  "chunk_id": "a16db7c9-05f7-42dd-9f53-d5faf3c315b4",
+  "doc_id": "What is Causing Rising Adult ADHD 21e5b735d55381788765ea7a52077dc1",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Rising Adult ADHD: Trends and Context",
+  "summary": "Adult ADHD diagnoses in the U.S. have risen sharply since the 1990s, shifting from a rarely recognized condition in adults to affecting an estimated 6% of adults by 2023. Improved awareness, broader diagnostic criteria, and reduced stigma explain some of this rise, but the trend also aligns with major changes in lifestyle and environmental stimulation.",
+  "alignment_notes": [
+    "Retains focus on core trend (diagnosis rates, evolving recognition).",
+    "Abstracts raw prevalence data and diagnostic timeline into system-level context."
+  ],
+  "tokens": 55,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.916556",
+  "parent_hash": null
+}

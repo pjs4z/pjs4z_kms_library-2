@@ -1,0 +1,31 @@
+{
+  "chunk_id": "d56cb3c6-5f79-481a-82db-863cc5a1793e",
+  "doc_id": "What is Causing Rising Adult ADHD 21e5b735d55381788765ea7a52077dc1",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "The Dopamine-Stimulating Environment",
+  "summary": "Modern environments are saturated with dopamine-triggering activities—especially digital technology, social media, processed foods, and common stimulants. Since the 1990s, Americans have experienced unprecedented increases in digital media exposure (now over 6 hours/day), high social media uptake, and high-sugar diets, all of which provide repeated, high-intensity reward signals to the brain. Such overstimulation mirrors reinforcement loops seen in addictive behaviors and has been linked to the emergence of attentional symptoms across the population, particularly in adults.",
+  "alignment_notes": [
+    "Gathers major environmental changes under the dopamine stimulation umbrella.",
+    "Omits granular consumption figures, highlighting general historical shifts and neurobehavioral consequence."
+  ],
+  "tokens": 75,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.917122",
+  "parent_hash": null
+}

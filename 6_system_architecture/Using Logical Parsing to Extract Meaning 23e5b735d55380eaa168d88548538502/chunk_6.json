@@ -1,0 +1,31 @@
+{
+  "chunk_id": "ff615763-2097-454b-9e53-653eb89433ba",
+  "doc_id": "Using Logical Parsing to Extract Meaning 23e5b735d55380eaa168d88548538502",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Conclusion: Transforming Chaos into Actionable Insights",
+  "summary": "Logical parsing transforms disorderly, ambiguous conversations into structured knowledge, directly supporting successful ERP implementations. Its practical utility lies in bridging the gap between unstructured input and precise, reliable process improvement.",
+  "alignment_notes": [
+    "Emphasized the holistic impact over theoretical or niche technical benefits.",
+    "Positioned logical parsing as foundational for implementation success."
+  ],
+  "tokens": 30,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:46.640872",
+  "parent_hash": null
+}

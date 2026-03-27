@@ -1,0 +1,31 @@
+{
+  "chunk_id": "70e0474f-0eb8-4066-a370-8213c622db77",
+  "doc_id": "strategy 23d5b735d55380dc9d21e1594bd05a73",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Target User: Profile and Strategic Fit",
+  "summary": "Describes the core audience segment that the strategy is designed to serve, mapping user needs, behaviors, and aspirations to the brand’s promise and delivery model. Functions as the anchor for customer-centric development, experience design, and communications.",
+  "alignment_notes": [
+    "Focuses on attitudinal and functional fit over demographic minutiae.",
+    "Semantic boundary maintained to allow flexible persona evolution as market dynamics and insights emerge."
+  ],
+  "tokens": 36,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:44.662812",
+  "parent_hash": null
+}

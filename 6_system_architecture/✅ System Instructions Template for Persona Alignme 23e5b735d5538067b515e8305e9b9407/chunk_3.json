@@ -1,0 +1,31 @@
+{
+  "chunk_id": "d97e15c4-0b7e-4933-8403-07d4242b5ff5",
+  "doc_id": "✅ System Instructions Template for Persona Alignme 23e5b735d5538067b515e8305e9b9407",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Intended Emotional Impact and Narrative Framing",
+  "summary": "Describes the need to predefine the emotional and narrative goals of a persona, specifying user experience intent and essential narrative logic as design scaffolds.",
+  "alignment_notes": [
+    "Elevated beyond specific narrative details, focusing on strategic function (emotional coherence, user journey design).",
+    "Abstracted to retain universal application."
+  ],
+  "tokens": 24,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:47.878850",
+  "parent_hash": null
+}

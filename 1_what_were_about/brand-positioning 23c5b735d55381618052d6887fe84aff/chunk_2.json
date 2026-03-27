@@ -1,0 +1,32 @@
+{
+  "chunk_id": "dfeba54d-5217-46bc-b0b4-66624256c52d",
+  "doc_id": "brand-positioning 23c5b735d55381618052d6887fe84aff",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Critique of Traditional Recovery: AA in Historical Context",
+  "summary": "AA’s legacy is acknowledged for its historical impact but critiqued as severely outdated, relying on spirituality and surrender concepts born before neuroscience or dopamine studies existed. The Reset Order asserts that the mainstream system’s foundations—spiritual narratives and disease framing—are unscientific relics ill-suited for modern understanding. While AA's fellowship and peer support were innovative, the enduring reliance on these methods, despite scientific progress, is positioned as an absurdity needing correction. The Reset Order is articulated as a direct, evidence-based response to this mismatch.",
+  "alignment_notes": [
+    "Centered critique on system-level misalignment rather than individual failings.",
+    "Emphasized agency, science, and outcome orientation as strategic pivots.",
+    "Omitted historical anecdotes and insurance industry specifics for semantic conciseness."
+  ],
+  "tokens": 82,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.130985",
+  "parent_hash": null
+}

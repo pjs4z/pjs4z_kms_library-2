@@ -1,0 +1,31 @@
+{
+  "chunk_id": "a83d98f1-7ff4-47b5-8098-09cc5e2793c1",
+  "doc_id": "What is Causing Rising Adult ADHD 21e5b735d55381788765ea7a52077dc1",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Dopamine, Genetics, and ADHD Pathophysiology",
+  "summary": "ADHD is fundamentally associated with dysfunctional dopamine systems, often due to genetic variations affecting dopamine signaling. ADHD symptoms—such as inattention and impulsivity—arise from underactive dopamine circuits. Stimulant medications alleviate symptoms by temporarily correcting dopamine imbalance. Genetic predisposition appears to underlie the majority of ADHD risk, but environmental overstimulation may exacerbate or unmask symptoms, particularly in vulnerable individuals.",
+  "alignment_notes": [
+    "Clarifies distinction between intrinsic (genetic) and extrinsic (environmental) factors.",
+    "Stresses dopamine’s central role in ADHD neurobiology."
+  ],
+  "tokens": 57,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.917807",
+  "parent_hash": null
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "ded1edf3-9067-4cd4-9636-6eafabef30ec",
+  "doc_id": "The Origins of ADHD in Early Childhood Stress and  21e5b735d553813ea4e3c432341580e1",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Mechanisms: Early Stress, Attachment, and Brain Development",
+  "summary": "Chronic stress and insecure attachment in infancy disrupt neural pathways vital for attention, emotional regulation, and impulse control. The developing dopamine system and prefrontal cortex are particularly sensitive to the quality of early-caregiver interactions. Consistent attunement fosters self-regulation, while chronic distress, caregiver inconsistency, or absence of emotional presence can lead to neural adaptations that manifest as distractibility or impulsivity—hallmarks of ADHD. Distraction becomes a coping mechanism in a stressful environment, reflecting attempts to seek engagement or avoid distress.",
+  "alignment_notes": [
+    "Emphasized neurobiological pathways without technicalities.",
+    "Clarified that maladaptive behaviors are compensatory adaptations to early relational conditions."
+  ],
+  "tokens": 78,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:49.966981",
+  "parent_hash": null
+}

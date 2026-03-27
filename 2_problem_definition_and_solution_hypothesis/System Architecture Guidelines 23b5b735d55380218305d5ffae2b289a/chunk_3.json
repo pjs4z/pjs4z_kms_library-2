@@ -1,0 +1,31 @@
+{
+  "chunk_id": "ce92863a-74cc-4a16-8177-971000127eb1",
+  "doc_id": "System Architecture Guidelines 23b5b735d55380218305d5ffae2b289a",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Operationalizing DNA-Guided Content Generation",
+  "summary": "The architecture calls for embedding creative DNA profiles into both text and visual pipelines. Semantic embeddings and visual metadata are stored in reference databases, ensuring that every generative process begins by retrieving and explicitly referencing these DNA fingerprints, harmonizing creative outputs with intended source qualities.",
+  "alignment_notes": [
+    "Generalized pattern of embedding, storage, and reference retrieval.",
+    "Omitted model- and tool-specifics in favor of adaptive process structure."
+  ],
+  "tokens": 45,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.150539",
+  "parent_hash": null
+}

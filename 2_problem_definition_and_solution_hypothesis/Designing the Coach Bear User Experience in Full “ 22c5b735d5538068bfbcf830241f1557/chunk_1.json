@@ -1,0 +1,31 @@
+{
+  "chunk_id": "cc151d96-36f1-4c0d-b4f2-6bbe83831df1",
+  "doc_id": "Designing the Coach Bear User Experience in Full “ 22c5b735d5538068bfbcf830241f1557",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Cinematic, Story-Driven Onboarding & Emotional Engagement",
+  "summary": "The user experience begins with an immersive, narrative onboarding journey branded as 'Reclaim Your Throne.' This cinematic intro, rich with visuals and voice narration, places the user at the center of a story about overcoming adversity, directly engaging them through interactive choices, voice/video participation, and a personalized AI-powered response from Coach Bear. The onboarding is engineered to foster a profound emotional connection and feelings of belonging, welcoming each user into an exclusive brotherhood and emotionally priming them for active participation.",
+  "alignment_notes": [
+    "Abstracted specific asset details to highlight core intent: emotionally charged, interactive onboarding.",
+    "Carefully preserved Jobsian focus on user feeling and narrative immersion; technical particulars about media capture or animation are omitted for this high-level chunk."
+  ],
+  "tokens": 80,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:57.889331",
+  "parent_hash": null
+}

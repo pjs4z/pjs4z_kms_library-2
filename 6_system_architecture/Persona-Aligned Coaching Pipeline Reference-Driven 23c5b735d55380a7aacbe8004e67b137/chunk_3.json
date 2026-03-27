@@ -1,0 +1,31 @@
+{
+  "chunk_id": "14662d87-44bc-43ab-923e-626127d7303e",
+  "doc_id": "Persona-Aligned Coaching Pipeline Reference-Driven 23c5b735d55380a7aacbe8004e67b137",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Persona Voice Profile Schema: Blueprint for Consistency and Depth",
+  "summary": "A strictly defined JSON schema acts as the 'voice DNA' blueprint for each persona, capturing linguistic style (tone, formality, emotional register, quirks, etc.) and deeper character specifics (traits, values, motivations, interaction style, archetypal role). Representative lines and distinctiveness scores are included to help distill the essence of each reference and filter for the most signature elements. This rigorous structuring ensures personas are analyzable, comparable, and updatable over time.",
+  "alignment_notes": [
+    "Omitted low-level schema code, focusing on abstract capabilities and its system role.",
+    "Clarified how the schema underpins system-wide persona alignment and precision."
+  ],
+  "tokens": 68,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:56.659709",
+  "parent_hash": null
+}

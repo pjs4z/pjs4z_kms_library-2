@@ -1,0 +1,31 @@
+{
+  "chunk_id": "f72fd7b8-9642-4244-b1e8-9923fd1624ec",
+  "doc_id": "The Reset Order Core Loop (Reflect – Act – Reward  21d5b735d55380259151fb499a8335a2",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "The Reset Order Core Loop: Reflect – Act – Reward – Repeat",
+  "summary": "The foundational behavioral engine of The Reset Order is a core loop—Reflect, Act, Reward, Repeat—designed to drive daily engagement and facilitate durable life transformation. Users begin by reflecting on their goals or triggers, take a directed healthy action, receive immediate positive feedback, and cycle this process to build habits. This mechanism emphasizes mindful engagement, delivers quick wins, and uses rapid, accessible rewards to supplant unhealthy instant gratifications with positive reinforcement, fostering a self-sustaining engagement structure.",
+  "alignment_notes": [
+    "Abstracts away implementation specifics while highlighting the strategic behavioral sequence.",
+    "Focuses on core intent: sustainable habit change, mindful engagement, and positive reward cycles."
+  ],
+  "tokens": 75,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.119350",
+  "parent_hash": null
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "5122b653-3002-4d6d-aa48-312c7978f6b0",
+  "doc_id": "visual-engine-knowledge-store-data-preparation-pip 23b5b735d553801cba43d580d46949eb",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Semantic Embedding and Vector Store Indexing",
+  "summary": "DNA schemas from each film are mapped into sophisticated semantic embeddings, leveraging advanced models for both visual and textual representation. These embeddings are meticulously indexed by narrative stage and key emotional/thematic tags, facilitating precise retrieval. Distinct vectors for emotional, visual, symbolic, and narrative elements enable rich, context-aware generative capabilities.",
+  "alignment_notes": [
+    "Abstracts the process to focus on semantic precision and structured retrieval, omitting technical model or schema specifics.",
+    "Emphasizes modular decomposition (emotional, visual, symbolic, thematic) for retrieval accuracy."
+  ],
+  "tokens": 49,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.073810",
+  "parent_hash": null
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "109c1f77-0258-498c-8a84-798c523ccd10",
+  "doc_id": "The Reset Order Core Loop (Reflect – Act – Reward  21d5b735d55380259151fb499a8335a2",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Friction Reduction and Sustained Motivation",
+  "summary": "The design deliberately minimizes barriers to engagement by scripting routines, reducing decision fatigue, and engineering supportive environments. Motivation is sustained through an evolving blend of gamified rewards, routine, adaptive challenges, and identity linkage. The loop ensures healthy behaviors become automatic and desirable, with intrinsic motivation ultimately driving sustained behavior over the long term.",
+  "alignment_notes": [
+    "Abstracts out detailed UX; focuses on adaptive friction management and motivational engineering.",
+    "Links sustained engagement to the interplay between context design and motivational architecture."
+  ],
+  "tokens": 53,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.122820",
+  "parent_hash": null
+}

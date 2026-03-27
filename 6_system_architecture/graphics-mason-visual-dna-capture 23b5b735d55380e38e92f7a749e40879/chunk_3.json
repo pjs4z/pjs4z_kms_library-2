@@ -1,0 +1,31 @@
+{
+  "chunk_id": "2c18d43b-6b6b-4023-bda1-99917705e234",
+  "doc_id": "graphics-mason-visual-dna-capture 23b5b735d55380e38e92f7a749e40879",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Visual DNA Analysis Criteria",
+  "summary": "Graphics are dissected along semantically meaningful axes: composition/framing, lighting/color, texture/materiality, symbolism/metaphor, and emotional/character context. Each axis is defined by high-level descriptive qualities (e.g., monumental scale, muted colors, existential symbolism), enabling highly granular, yet coherent, representations of visual style.",
+  "alignment_notes": [
+    "Preserved only principal trait dimensions and their purpose; omitted exhaustive category enumerations.",
+    "Emphasized the multi-layered semantic richness required for fidelity in downstream use."
+  ],
+  "tokens": 38,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.121351",
+  "parent_hash": null
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "1346de69-ff67-445a-9e61-0fe404556739",
+  "doc_id": "The Hero’s Journey Narrative Guide (Reference Stor 2295b735d553800bbc21fba0bdcc53b5",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Visual & Thematic DNA: Sora Preset and Vibe",
+  "summary": "Aesthetic identity combines noir grit, symbolic use of light (forge-orange, phoenix-red, volt-gold), and tactile, cinematic realism. Key visual references and characters (Hangman, Dr Love, Coach Bear) provide instant thematic cues. Lighting, color, and composition are chosen to support emotional beats and reinforce the mythic-yet-real tone. Everyday moments become ‘crucible’ scenes through disciplined visual transformation, ensuring visual coherence and depth of meaning across all media.",
+  "alignment_notes": [
+    "Distills style guide into high-level visual design philosophy.",
+    "Removes excessive details or imagery repetition, focusing on reusability."
+  ],
+  "tokens": 64,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:53.252411",
+  "parent_hash": null
+}

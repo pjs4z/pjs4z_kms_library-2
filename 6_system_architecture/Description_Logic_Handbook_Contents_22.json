@@ -1,0 +1,66 @@
+{
+  "framework_name": "Frame Theory",
+  "ontology_classes": [
+    {
+      "class_name": "Frame",
+      "definition": "A remembered data-structure for representing a stereotyped situation, adapted to fit reality by changing details as necessary.",
+      "required_slots": [
+        "Top_Levels",
+        "Terminals",
+        "Default_Assignments",
+        "Attached_Information"
+      ],
+      "relational_rules": "Top levels represent fixed truths about the situation; lower levels (Terminals) are adapted to specific instances; Default_Assignments are used unless displaced by better-fitting reality; organizes sub-structures into a coherent unity."
+    },
+    {
+      "class_name": "Terminal",
+      "definition": "A slot in the lower level of a Frame that must be filled by specific instances or data.",
+      "required_slots": [
+        "Markers",
+        "Assignments",
+        "Conditions"
+      ],
+      "relational_rules": "Must be filled by an assignment that satisfies its Markers (constraints); typically carries a Default_Assignment; can be shared across multiple Frames in a System to represent the same feature from different viewpoints."
+    },
+    {
+      "class_name": "Frame-System",
+      "definition": "A collection of related Frames linked together to represent a complex entity or situation from multiple viewpoints.",
+      "required_slots": [
+        "Component_Frames",
+        "Transformations",
+        "Shared_Terminals"
+      ],
+      "relational_rules": "Coherency is maintained by Shared_Terminals across Component_Frames; Transformations between frames mirror the effects of actions, motions, or causal changes."
+    },
+    {
+      "class_name": "Transformation",
+      "definition": "A symbolic representation of the effect of an action, motion, or change in conceptual focus that links two Frames.",
+      "required_slots": [
+        "Action/Change_Type",
+        "Source_Frame",
+        "Destination_Frame"
+      ],
+      "relational_rules": "Enables the prediction of changes (e.g., perspective shifts, occlusions) without full recomputation; directs the transfer of control from one Frame to another within a System."
+    },
+    {
+      "class_name": "Similarity Network",
+      "definition": "An information retrieval structure linking Frames based on specific differences.",
+      "required_slots": [
+        "Frame_Nodes",
+        "Difference_Pointers",
+        "Clusters"
+      ],
+      "relational_rules": "IF a Frame matching process fails due to a specific discrepancy, THEN a Difference_Pointer is followed to retrieve a replacement Frame that accommodates that difference."
+    },
+    {
+      "class_name": "Global Space Frame",
+      "definition": "A fixed collection of typical locations in an abstract space used as a skeleton for assembling components of complex spatial scenes.",
+      "required_slots": [
+        "Spatial_Cells",
+        "View_Frames",
+        "View_Lists"
+      ],
+      "relational_rules": "Acts as a permanent reference system where specific object-frames are embedded; View_Frames are derived by projecting the Global Space Frame cells toward a specific viewpoint."
+    }
+  ]
+}

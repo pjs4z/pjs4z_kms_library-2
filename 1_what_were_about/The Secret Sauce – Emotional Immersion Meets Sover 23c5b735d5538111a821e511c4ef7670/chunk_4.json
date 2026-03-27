@@ -1,0 +1,31 @@
+{
+  "chunk_id": "07772797-6ffd-4608-91c9-dd453fee1544",
+  "doc_id": "The Secret Sauce – Emotional Immersion Meets Sover 23c5b735d5538111a821e511c4ef7670",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Trauma-Informed, Choice-Driven Design",
+  "summary": "The Reset Order’s foundation is deeply trauma-informed, prioritizing psychological safety, respect, and user autonomy. The AI is intentionally non-judgmental and supportive, providing choice at all stages and responding with compassion to distress or vulnerability. Empowerment and user consent are inherent, building trust and enabling sustainable transformation.",
+  "alignment_notes": [
+    "Elevates trauma-informed elements above fine-grained interface details.",
+    "Clarifies focus on user safety, trust, and choice."
+  ],
+  "tokens": 46,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.261119",
+  "parent_hash": null
+}

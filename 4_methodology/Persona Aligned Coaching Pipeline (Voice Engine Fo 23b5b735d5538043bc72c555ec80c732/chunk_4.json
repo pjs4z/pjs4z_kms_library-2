@@ -1,0 +1,31 @@
+{
+  "chunk_id": "1dbeb86b-3024-49de-b170-816b8edaaf3d",
+  "doc_id": "Persona Aligned Coaching Pipeline (Voice Engine Fo 23b5b735d5538043bc72c555ec80c732",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Stage 3: Contextual Persona Voice Retrieval",
+  "summary": "During real-time coaching, the user's current state is encoded and used to query the semantic database, retrieving the persona chunk(s) that best match the situation. This retrieval is context-sensitive and prioritizes meaning over exact wording, ensuring the selected persona voice snippet authentically mirrors the user's needs and the persona’s archetype.",
+  "alignment_notes": [
+    "Emphasizes the adaptive nature of retrieval—flexible, not rule-based.",
+    "Abstraction removes explicit code but preserves the step's functional intent."
+  ],
+  "tokens": 50,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.202143",
+  "parent_hash": null
+}

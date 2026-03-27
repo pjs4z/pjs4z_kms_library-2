@@ -1,0 +1,32 @@
+{
+  "chunk_id": "f5d83939-6c45-4c82-89d2-a9f10ff234a7",
+  "doc_id": "Reimagining Addiction A Human, Learned Behavior –  22c5b735d553802682c4d5f3c9ebbb73",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Addiction as Learned, Reinforced Behavior",
+  "summary": "Defines addiction as a learned pattern established by repetition, reinforcement, and neurobiological adaptation. Details the role of dopamine and neural conditioning, with habits becoming ingrained through cycles of comfort-seeking and avoidance of pain. Stresses the potential to re-learn and transform these habits through targeted interventions.",
+  "alignment_notes": [
+    "Clarifies learning model over disease paradigm.",
+    "Stresses plasticity—patterns can be changed, not immutable.",
+    "Avoids granular neurotransmitter explanation beyond summary."
+  ],
+  "tokens": 45,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:56.149703",
+  "parent_hash": null
+}

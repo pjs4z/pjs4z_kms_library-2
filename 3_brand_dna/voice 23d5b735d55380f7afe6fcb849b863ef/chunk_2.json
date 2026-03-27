@@ -1,0 +1,31 @@
+{
+  "chunk_id": "1fbd0ab7-b878-40bd-9b69-1915aa026f23",
+  "doc_id": "voice 23d5b735d55380f7afe6fcb849b863ef",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Strategic Role of Voice in Product and AI Design",
+  "summary": "A well-defined voice supports strategic objectives by making interactions more engaging, trustworthy, and tailored to user needs. For AI-driven products, voice governs how information is framed, responses are structured, and users are guided, ensuring consistency with brand values and user expectations.",
+  "alignment_notes": [
+    "Emphasizes the importance of voice as a cross-cutting concern linking user experience, brand, and system design.",
+    "Avoids specifics of dialogue systems or UI design details, focusing on strategic value."
+  ],
+  "tokens": 41,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:43.930643",
+  "parent_hash": null
+}

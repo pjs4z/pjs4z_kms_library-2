@@ -1,0 +1,32 @@
+{
+  "chunk_id": "70e75260-9a2e-4cd4-9456-ea231aa3c16e",
+  "doc_id": "brand-positioning 23c5b735d55381618052d6887fe84aff",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Modern Recovery Redefined",
+  "summary": "The Reset Order strategically positions itself between outdated, religiously-tinged recovery models (like AA) and shallow, modern self-improvement trends. Unlike AA, which centers on powerlessness and spiritual surrender, The Reset Order promotes empowered, agency-driven change. Unlike 'alpha male' and wellness app fads, the program rejects aggressive posturing and superficial tracking, instead delivering a holistic, transformation-oriented recovery experience. This alternative is cast as intellectually credible, science-based, and designed for ambitious men seeking authentic mastery, not compliance or bravado.",
+  "alignment_notes": [
+    "Preserves high-level strategic contrast with both traditional and contemporary alternatives.",
+    "Abstracts from specific program details to focus on philosophy and core differentiators.",
+    "Avoided critique of any one group, maintained focus on differentiation and empowerment."
+  ],
+  "tokens": 76,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.130518",
+  "parent_hash": null
+}

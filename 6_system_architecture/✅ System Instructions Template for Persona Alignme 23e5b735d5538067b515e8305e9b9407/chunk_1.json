@@ -1,0 +1,31 @@
+{
+  "chunk_id": "417087cc-b92b-4528-bfdc-a493fcac2e18",
+  "doc_id": "✅ System Instructions Template for Persona Alignme 23e5b735d5538067b515e8305e9b9407",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Purpose of Persona Context Metadata Block",
+  "summary": "Outlines the necessity of including explicit, structured metadata defining the persona's identity, purpose, key attributes, reference archetypes, emotional impact, narrative elements, alignment constraints, and knowledge sources. Emphasizes using this metadata to prevent ambiguity and anchor consistent, realistic persona alignment throughout AI interactions.",
+  "alignment_notes": [
+    "Abstracted away specific field formatting, focusing on strategic rationale: clarity, consistency, and linkage to real-world or fictional references.",
+    "Avoided implementation or schema field details, retaining only purpose and reasoning."
+  ],
+  "tokens": 42,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:47.877418",
+  "parent_hash": null
+}

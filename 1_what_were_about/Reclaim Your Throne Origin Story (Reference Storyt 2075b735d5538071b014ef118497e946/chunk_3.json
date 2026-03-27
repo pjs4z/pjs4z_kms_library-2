@@ -1,0 +1,31 @@
+{
+  "chunk_id": "f37e65d2-9474-4a60-aaa5-a9f6b5cd3008",
+  "doc_id": "Reclaim Your Throne Origin Story (Reference Storyt 2075b735d5538071b014ef118497e946",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Isolation, Stagnation, and the Silent Witness",
+  "summary": "Life becomes motionless, marked by envy of peers' milestones and strain in familial bonds. Communication dwindles as shame overtakes pride. The protagonist finds his only consistent anchor in a nonjudgmental companion—his dog—who provides proof of enduring, unconditional support through even the darkest lows.",
+  "alignment_notes": [
+    "Highlights the concept of isolation and the redemptive role of nonjudgmental presence (e.g., pet) rather than specifics of the animal or family details.",
+    "Draws attention to the emotional and existential stuckness."
+  ],
+  "tokens": 43,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.976589",
+  "parent_hash": null
+}

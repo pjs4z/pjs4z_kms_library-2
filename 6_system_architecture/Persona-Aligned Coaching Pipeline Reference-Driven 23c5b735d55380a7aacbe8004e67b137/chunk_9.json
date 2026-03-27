@@ -1,0 +1,31 @@
+{
+  "chunk_id": "b73d26c7-92ec-4e30-b7cf-5f63fa489dec",
+  "doc_id": "Persona-Aligned Coaching Pipeline Reference-Driven 23c5b735d55380a7aacbe8004e67b137",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Philosophy in Practice: Creativity as Structured Engineering",
+  "summary": "The entire pipeline embodies a fusion of engineering discipline and creative rigor: great-idea reference gathering, explicit requirement articulation (schemas), systematic extraction, and precise delivery mechanisms. This 'structured creativity' front-loads intelligence into the architecture, yielding evolving AI characters and experiences that feel bespoke, engaging, and deeply human to users.",
+  "alignment_notes": [
+    "Synthesized the philosophical backbone driving architectural decisions.",
+    "Positioned the methodology as universally repeatable across modalities and creative domains."
+  ],
+  "tokens": 48,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:56.661421",
+  "parent_hash": null
+}

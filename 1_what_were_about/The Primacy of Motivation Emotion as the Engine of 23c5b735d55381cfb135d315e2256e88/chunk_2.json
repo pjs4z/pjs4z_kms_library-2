@@ -1,0 +1,31 @@
+{
+  "chunk_id": "622f3390-3ab1-4b02-96cc-b6aaeb127ac3",
+  "doc_id": "The Primacy of Motivation Emotion as the Engine of 23c5b735d55381cfb135d315e2256e88",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Personalized, Emotionally Resonant Strategies",
+  "summary": "Effective recovery interventions use emotionally charged, personalized messaging to help individuals rediscover their intrinsic reasons for change. By connecting the process to personal values, dreams, successes, and relatable stories, systems help users form a 'motivation vector': an internal drive directed toward positive outcomes. Neuroscience and behavioral research underline that emotional engagement trumps logic in sustaining action, so interventions should foster these connections to override negative habitual cues with positive motivation.",
+  "alignment_notes": [
+    "Emphasizes the design principle of emotional resonance rather than specific messaging techniques.",
+    "Describes motivation redirection without prescribing particular therapy brands."
+  ],
+  "tokens": 70,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.291045",
+  "parent_hash": null
+}

@@ -1,0 +1,32 @@
+{
+  "chunk_id": "dafb8e5f-effa-4940-b127-3cf95459917c",
+  "doc_id": "The Reset Order AI Coaching System Architecture (C 23c5b735d55380b4b62ed91f1736dc4a",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Persona-Orchestrated Multi-Coach AI: Unified Character, Context-Aware Dialogue",
+  "summary": "The system features a central Persona Orchestrator managing a team of mentor AIs, each with distinct voices and reference-driven wisdom. This orchestrator selects which persona(s) speak based on user context, emotional analysis, and high-level rules, ensuring every response is contextually authentic and stays true to each coach’s canonical style. It blends responses using persona-specific knowledge stores built from curated content and utilizes an offline semantic chunking and tagging pipeline, guaranteeing narrative continuity and authentic guidance grounded in real-life wisdom.",
+  "alignment_notes": [
+    "Abstracted away implementation details; maintains emphasis on persona orchestration as a dynamic, context-sensitive control mechanism.",
+    "Clarifies that unified user memory and reference-driven persona replies prevent generic or ungrounded conversations.",
+    "Alignment ensures all personas act as coordinated contributors to the user’s ongoing journey, not isolated chatbots."
+  ],
+  "tokens": 79,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:04.765905",
+  "parent_hash": null
+}

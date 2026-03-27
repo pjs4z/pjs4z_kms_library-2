@@ -1,0 +1,31 @@
+{
+  "chunk_id": "8f5af623-956e-4c20-96af-267f0c38a144",
+  "doc_id": "Logical Parsin 23e5b735d5538077b63eff62995a0e1b",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Strategic Significance of Domain-Agnostic Logical Parsing",
+  "summary": "By enforcing domain-agnostic, rigorous parsing, an organization or system enables fair, unambiguous, and highly comparable analyses across any subject matter. This logical layer becomes the universal substrate for all higher-order processes—motivation inference, assumption-checking, and alignment—ensuring downstream integrity and lineage from original statements.",
+  "alignment_notes": [
+    "Synthesized real-world applicability and alignment to larger analytic pipelines.",
+    "Removed granular examples in favor of strategic positioning and overarching intent."
+  ],
+  "tokens": 42,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.349176",
+  "parent_hash": null
+}

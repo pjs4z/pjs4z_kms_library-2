@@ -1,0 +1,31 @@
+{
+  "chunk_id": "9f4ff022-cf65-4952-be7d-54e028345156",
+  "doc_id": "Persona Aligned Coaching Pipeline (Voice Engine Fo 23b5b735d5538043bc72c555ec80c732",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Stage 1: Persona Voice DNA Ingestion",
+  "summary": "Reference texts are processed and segmented into discrete 'voice chunks' that capture core elements of a persona's tone, style, and mannerisms. Each chunk is tagged with relevant style attributes, usage contexts, and source references. These annotated snippets serve as canonical examples of the persona's unique communication style, forming the foundation for future context-aware retrieval.",
+  "alignment_notes": [
+    "Focus is on the semantic nature of the chunking/tagging process, not data schemas or scripts.",
+    "Maintains the rationale of explainability and provenance for each persona element."
+  ],
+  "tokens": 54,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.201502",
+  "parent_hash": null
+}

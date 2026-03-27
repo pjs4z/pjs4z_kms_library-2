@@ -1,0 +1,31 @@
+{
+  "chunk_id": "66775134-63c1-40d4-9b66-dc17a042e6ab",
+  "doc_id": "The Journey of Sovereign Redemption 21e5b735d5538171a18ed4c13490f70c",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Compassionate Interventions: Support in Darkness",
+  "summary": "In moments of emotional collapse within bleak urban alleys, Coach Bear intervenes with presence and warmth—whether offering a paw or a heartfelt embrace. Cinematic lighting and Volt-gold highlights transform scenes of despair into ones of hope and intimacy. These sequences dramatize trauma-informed compassion and the brand’s narrative of recovery.",
+  "alignment_notes": [
+    "Highlights the archetypal role of empathetic mentorship and support.",
+    "Abstracts visual specifics, focusing on the narrative semantics of compassion."
+  ],
+  "tokens": 49,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:49.872603",
+  "parent_hash": null
+}

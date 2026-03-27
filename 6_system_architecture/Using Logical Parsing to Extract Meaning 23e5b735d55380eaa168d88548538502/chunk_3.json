@@ -1,0 +1,31 @@
+{
+  "chunk_id": "0c6ec000-e419-4d0e-9058-bd2432d60e78",
+  "doc_id": "Using Logical Parsing to Extract Meaning 23e5b735d55380eaa168d88548538502",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Illustrative Parsing Examples",
+  "summary": "Examples demonstrate how complex, ambiguous conversations are distilled into atomic propositions and logical statements. Typical interview excerpts are transformed into clear facts (e.g., process timings, delays, role-specific behaviors) and explicit logic outlining causality or sequence.",
+  "alignment_notes": [
+    "Synthesized raw transcript abstractions into representative parsing outcomes.",
+    "Maintained focus on practical transformation from noise to clarity."
+  ],
+  "tokens": 35,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:46.638622",
+  "parent_hash": null
+}

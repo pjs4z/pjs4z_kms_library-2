@@ -1,0 +1,31 @@
+{
+  "chunk_id": "8700a6d9-b585-40b3-8952-fe698c54e8f2",
+  "doc_id": "✅ System Instructions Template for Persona Alignme 23e5b735d5538067b515e8305e9b9407",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Persona Definition and Attribute Specification",
+  "summary": "Stresses the value of precise persona characterization via core attributes and reference archetypes. Core attributes anchor behavior; archetypes provide relatable inspiration and boundary conditions for persona development.",
+  "alignment_notes": [
+    "Summarized the value of reference archetypes without listing examples.",
+    "Clarified that core attributes form behavioral benchmarks."
+  ],
+  "tokens": 27,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:47.878244",
+  "parent_hash": null
+}

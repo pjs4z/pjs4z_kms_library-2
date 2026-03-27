@@ -1,0 +1,31 @@
+{
+  "chunk_id": "fc3998e0-c143-496d-869d-7464b09cadcd",
+  "doc_id": "Canon Alignment Strategy for AI-Assisted Knowledge 23e5b735d553803f8c74e6cf71c87da2",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Core Objectives of Alignment",
+  "summary": "The key goals are to enable AI co-development without divergence, structure knowledge hierarchically with clear semantics, define immutable project truths (root canon), ground creative/content efforts in explicit references, and ensure every system artifact maps directly to strategic intents.",
+  "alignment_notes": [
+    "Collapses several explicit objectives into a single coherent high-level intent.",
+    "Avoids schema detail (e.g., specific field names) but stresses mandatory traceability."
+  ],
+  "tokens": 38,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:52.532760",
+  "parent_hash": null
+}

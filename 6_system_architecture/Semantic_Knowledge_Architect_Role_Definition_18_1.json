@@ -1,0 +1,40 @@
+{
+  "$schema": "http://semantic-architect.ai/schemas/epistemic-lens-v1",
+  "type": "object",
+  "properties": {
+    "framework_name": {
+      "type": "string",
+      "description": "The name of the School of Thought."
+    },
+    "core_thesis": {
+      "type": "string",
+      "description": "The fundamental assertion of this logic system."
+    },
+    "ontological_primitives": {
+      "type": "array",
+      "description": "The atomic units of existence in this framework (e.g., Nodes, Slots, Fluents).",
+      "items": {
+        "name": "string",
+        "definition": "string",
+        "syntax_rule": "string"
+      }
+    },
+    "inference_mechanisms": {
+      "type": "array",
+      "description": "The rules for deriving new truths from existing data (e.g., Inheritance, Subsumption).",
+      "items": {
+        "mechanism_name": "string",
+        "logic_operation": "string",
+        "application_heuristic": "When to apply this logic to the Subject text."
+      }
+    },
+    "integrity_constraints": {
+      "type": "array",
+      "description": "Rules that prevent logical fallacies or hallucinations within this specific framework."
+    },
+    "tradeoff_profile": {
+      "type": "object",
+      "description": "The balance between expressiveness (detail) and tractability (computability) as defined in Chapter 16."
+    }
+  }
+}

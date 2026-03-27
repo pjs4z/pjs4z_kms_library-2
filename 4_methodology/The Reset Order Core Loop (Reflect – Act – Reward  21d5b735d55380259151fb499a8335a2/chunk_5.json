@@ -1,0 +1,31 @@
+{
+  "chunk_id": "7f5eac48-be7f-444f-a701-39b702eec62c",
+  "doc_id": "The Reset Order Core Loop (Reflect – Act – Reward  21d5b735d55380259151fb499a8335a2",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Key Product Implementations",
+  "summary": "Core product features operationalize the behavior loop: an AI mentor (Coach Bear) initiates daily reflection and delivers personalized feedback; a Dopamine Fitness Score provides quantitative, game-like progress tracking; gamified elements (streaks, badges) supply reinforcing extrinsic rewards. Challenges like 'Volt Days' inject novelty and test autonomy. Each feature reinforces one or more loop components, creating a tightly integrated engagement experience.",
+  "alignment_notes": [
+    "Abstracts from UI details, highlighting how features enact loop stages.",
+    "Explicitly links product mechanics—AI, dashboard, gamification—to the behavioral model."
+  ],
+  "tokens": 59,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.122113",
+  "parent_hash": null
+}

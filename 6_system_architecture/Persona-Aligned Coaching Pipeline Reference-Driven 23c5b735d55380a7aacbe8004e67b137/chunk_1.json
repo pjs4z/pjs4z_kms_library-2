@@ -1,0 +1,31 @@
+{
+  "chunk_id": "e87ddc89-086d-4039-8000-182915bd5d89",
+  "doc_id": "Persona-Aligned Coaching Pipeline Reference-Driven 23c5b735d55380a7aacbe8004e67b137",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Reference-Driven Persona Creation: Philosophy & Core Approach",
+  "summary": "Instead of relying on generic character instructions, authentic AI coaching personas emerge by anchoring their design in concrete, high-fidelity reference points from real people, fictional characters, and distinctive textual artifacts. This process begins with intensive reference curation to shape nuanced, consistent personalities. Structured schemas are then used to codify persona voice and character, ensuring depth, specificity, and resilience against generic or one-dimensional output.",
+  "alignment_notes": [
+    "Distilled the underlying principle: concrete references drive authenticity and depth.",
+    "Abstracted implementation details, focusing on philosophical intent and pipeline rationale."
+  ],
+  "tokens": 63,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:56.658941",
+  "parent_hash": null
+}

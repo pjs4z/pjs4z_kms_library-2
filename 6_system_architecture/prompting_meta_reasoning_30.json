@@ -1,0 +1,67 @@
+{
+  "framework_name": "Meta Prompting (MP)",
+  "ontology_classes": [
+    {
+      "class_name": "Meta Prompt",
+      "definition": "An example-agnostic structured prompt designed to capture the reasoning structure of a specific category of tasks, providing a scaffold that outlines the general approach rather than specific content details.",
+      "required_slots": [
+        "Structural Template",
+        "Type Signature",
+        "Syntactical Format",
+        "Procedural Guidance"
+      ],
+      "relational_rules": "Acts as an object within the Category of Prompts (P); is the output of the Meta Prompting Functor (M) applied to a Task (X)."
+    },
+    {
+      "class_name": "Category of Tasks (T)",
+      "definition": "A category comprising objects representing various tasks or problems and morphisms representing methodologies or transformations relating one problem to another.",
+      "required_slots": [
+        "Objects (Tasks)",
+        "Morphisms (Task Transformations)",
+        "Identity Morphisms",
+        "Composition Rules"
+      ],
+      "relational_rules": "Acts as the domain for the Meta Prompting Functor (M)."
+    },
+    {
+      "class_name": "Category of Prompts (P)",
+      "definition": "A category comprising objects representing structured prompts and morphisms representing adaptations or refinements of one prompt into another.",
+      "required_slots": [
+        "Objects (Structured Prompts)",
+        "Morphisms (Prompt Adaptations)",
+        "Identity Morphisms",
+        "Composition Rules"
+      ],
+      "relational_rules": "Acts as the codomain for the Meta Prompting Functor (M); serves as the domain and codomain for the Recursive Meta Prompting Endofunctor."
+    },
+    {
+      "class_name": "Meta Prompting Functor (M)",
+      "definition": "A structure-preserving map from the Category of Tasks (T) to the Category of Prompts (P) that maps tasks to prompts and task transformations to prompt adaptations.",
+      "required_slots": [
+        "Object Mapping (M(X))",
+        "Morphism Mapping (M(f))"
+      ],
+      "relational_rules": "Preserves composition: M(g ◦ f) = M(g) ◦ M(f); Preserves identity: M(id_X) = id_M(X); Guarantees that compositional problem-solving strategies map to modular prompt structures."
+    },
+    {
+      "class_name": "Recursive Meta Prompting (RMP)",
+      "definition": "An automated process modeled as a monad where an LLM generates and refines its own prompts, analogous to metaprogramming.",
+      "required_slots": [
+        "Endofunctor (MP)",
+        "Unit (η)",
+        "Multiplication (µ)"
+      ],
+      "relational_rules": "Modeled as a triple (MP, η, µ); satisfies Monad laws (Left Identity, Right Identity, Associativity); ensures stability of recursive refinement."
+    },
+    {
+      "class_name": "Meta-Meta-Prompt",
+      "definition": "A high-level structured prompt that instructs an LLM on how to analyze a document or task to generate a new, structured Meta Prompt.",
+      "required_slots": [
+        "Document Analysis Instructions",
+        "Task Interpretation Instructions",
+        "Prompt Design Objectives"
+      ],
+      "relational_rules": "Used as input to the Proposer LLM within the RMP workflow to generate a task-specific Meta Prompt."
+    }
+  ]
+}

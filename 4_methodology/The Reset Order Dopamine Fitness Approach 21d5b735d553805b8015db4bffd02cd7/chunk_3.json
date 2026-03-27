@@ -1,0 +1,31 @@
+{
+  "chunk_id": "d494d600-1e09-43f6-8aa3-b288deab2432",
+  "doc_id": "The Reset Order Dopamine Fitness Approach 21d5b735d553805b8015db4bffd02cd7",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Productized Dopamine Fitness: Daily Routines, Calibrations, and Feedback",
+  "summary": "The approach is operationalized through a sequence of daily missions, trigger-responsive interventions, structured check-ins, and environmental design. Each element functions as a targeted exercise for the dopamine system, reinforcing positive behaviors while building tolerance through gradual increases in challenge and support. Real-time feedback and personalized routines help members continuously rewire habits and track progress, promoting lasting recalibration.",
+  "alignment_notes": [
+    "Condensed operational specifics into abstract program design patterns.",
+    "Highlighted system components (missions, check-ins, rituals, triggers) as part of holistic behavioral architecture."
+  ],
+  "tokens": 57,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.282460",
+  "parent_hash": null
+}

@@ -1,0 +1,32 @@
+{
+  "chunk_id": "318ff1a4-7482-4dd9-85e9-ef182eae5504",
+  "doc_id": "From Descent to Ascendancy The Journey of the Gold 21e5b735d5538126b0b5dc8e33e16ea8",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Coach Bear's Mythic Intervention and Revelation",
+  "summary": "The protagonist's lowest point triggers the surreal appearance of Coach Bear, a mythic mentor figure embodying compassionate guidance and archetypal wisdom. Coach Bear disrupts the cycle of despair by inviting confrontation with hard truths through direct, empathetic dialogue. Visually, the arrival is marked by rain, soft streetlamp light, and heightened noir stylization. The intervention introduces clarity amid chaos, reframing the protagonist's losses as steps on the path toward reclaiming agency and self-sovereignty ('the throne').",
+  "alignment_notes": [
+    "Chunk distills the intervention sequence to the essential mythic arc: descent interrupted by archetypal guidance.",
+    "Preserves the narrative-transformative function of Coach Bear while abstracting from specific visual cues.",
+    "Foregrounds the dialogical process and symbolism (throne, shattered bottles) as mechanisms for redemption."
+  ],
+  "tokens": 74,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.416383",
+  "parent_hash": null
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "fbeb9ca6-b423-418b-a6c4-9599aa67d099",
+  "doc_id": "Persona Aligned Coaching Pipeline (Voice Engine Fo 23b5b735d5538043bc72c555ec80c732",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "System Data & Modularity",
+  "summary": "Persona voice data, user context, and dynamic prompt structures are managed in a modular, data-driven architecture. Voice chunks, embeddings, and profiles remain updatable and extensible, supporting scalable addition of new personas or refinement of existing ones. The pipeline’s decoupled stages facilitate targeted iteration and transparent quality control.",
+  "alignment_notes": [
+    "Summarizes architectural considerations without leaking implementation details.",
+    "Highlights the modularity and adaptability central to the strategic vision."
+  ],
+  "tokens": 47,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.203311",
+  "parent_hash": null
+}

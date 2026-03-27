@@ -1,0 +1,31 @@
+{
+  "chunk_id": "4c977e44-ceac-4038-ac09-16f7f9bab3b7",
+  "doc_id": "system-architect 23a5b735d5538078b2bfd284dfd28db8",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Iterative Architectural Design and Semantic Alignment",
+  "summary": "The architect's duties include defining and refining how system components (front-end, backend APIs, data stores, AI modules) interact, ensuring seamless data flow and integration with the platform’s semantic architecture. This covers structuring persona and narrative content for AI consumption, and validating that information pipelines are robust and semantically consistent.",
+  "alignment_notes": [
+    "Focuses on semantic structuring and holistic integration, not granular schema specifics.",
+    "Emphasizes maintainable, evolvable design; abstracts detailed implementation mechanics."
+  ],
+  "tokens": 49,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.770567",
+  "parent_hash": null
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "2401ef15-9ce5-4736-8fc2-c5ac36ebaec0",
+  "doc_id": "Persona Aligned Coaching Pipeline (Voice Engine Fo 23b5b735d5538043bc72c555ec80c732",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Implementation & Refinement Path",
+  "summary": "Deployment proceeds by preparing infrastructure, pilot ingestion of reference materials, implementing context retrieval and dynamic orchestration, evaluating persona fidelity, and scaling to additional personas. Continuous iterative refinement of chunk libraries, prompt templates, and retrieval logic ensures the pipeline produces ever-more faithful and effective AI personas.",
+  "alignment_notes": [
+    "Outlines implementation as a progression of stages, leaving out script-level detail.",
+    "Ensures clarity around feedback, drift correction, and sustainable evolution."
+  ],
+  "tokens": 45,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.203933",
+  "parent_hash": null
+}

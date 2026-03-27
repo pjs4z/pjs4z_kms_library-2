@@ -1,0 +1,31 @@
+{
+  "chunk_id": "ab7a1dee-1bd3-4ce2-8b84-39b1c106e3a5",
+  "doc_id": "Canon Alignment Strategy for AI-Assisted Knowledge 23e5b735d553803f8c74e6cf71c87da2",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "System Mapping and Traceability",
+  "summary": "Every system component (features, code, documents) must map to canon principles, and vice versa. This bi-directional traceability is achieved via tagging, linking, or simple tables in the knowledge base, ensuring that nothing is built or justified solely on ad-hoc reasoning.",
+  "alignment_notes": [
+    "Focuses on traceability and alignment checks over implementation detail.",
+    "Emphasizes continuous review to surface misalignments early."
+  ],
+  "tokens": 40,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:52.534859",
+  "parent_hash": null
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "974c6f40-30f6-4437-8dd0-35dfb1a8e9f0",
+  "doc_id": "Intellectual Framework of Solution Hypothesis 23c5b735d5538133b71eca5599ca97ef",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "The Reset Order: Systems Thesis",
+  "summary": "The Reset Order proposes that lasting freedom from addiction is achieved by simultaneously targeting neurochemical, behavioral, and identity domains. The core thesis posits that neurochemical rebalance, habit transformation, and narrative identity reconstruction, when deployed together, create an environment in which relapse is unlikely and intrinsic motivation for a new lifestyle emerges.",
+  "alignment_notes": [
+    "Abstracted the solution's logic into the principle of holistic, multi-domain intervention.",
+    "Strategic intent centers on breaking the cycle of dependency at system, behavior, and meaning levels."
+  ],
+  "tokens": 51,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.096535",
+  "parent_hash": null
+}

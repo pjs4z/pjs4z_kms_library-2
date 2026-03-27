@@ -1,0 +1,31 @@
+{
+  "chunk_id": "4fd518e3-f72a-4153-a517-5c863b36ce72",
+  "doc_id": "The Primacy of Motivation Emotion as the Engine of 23c5b735d55381cfb135d315e2256e88",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Motivation as the Core Driver in Recovery",
+  "summary": "Recovery support systems should focus on nurturing motivation, not just transmitting knowledge. People struggling with addiction often know what changes they 'should' make, but lack the emotional impetus to act. Real change occurs when individuals experience an emotional resonance—a spark of hope and a personally meaningful reason to improve—that catalyzes action. Support structures must therefore prioritize igniting and stoking this inner motivational fire over merely providing information or advice.",
+  "alignment_notes": [
+    "Abstracts away from specific intervention formats, focusing on motivation as the system's engine.",
+    "Highlights the insufficiency of prescriptive advice absent emotional engagement."
+  ],
+  "tokens": 69,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.290428",
+  "parent_hash": null
+}

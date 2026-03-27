@@ -1,0 +1,63 @@
+{
+  "framework_name": "Goal Constructs in Psychology",
+  "ontology_classes": [
+    {
+      "class_name": "Goal Representation",
+      "definition": "Internal representations of desired states, broadly construed as outcomes, events, or processes, ranging from biological set points to complex cognitive depictions.",
+      "required_slots": [
+        "Desired State",
+        "Current State Perception",
+        "Importance-Commitment",
+        "Difficulty-Level",
+        "Specificity-Representation",
+        "Temporal Range",
+        "Level of Consciousness",
+        "Connectedness-Complexity"
+      ],
+      "relational_rules": "The Goal Representation drives the organism to reduce the difference between the Desired State and Current State Perception. It exhibits equifinality (can be achieved through multiple means). It activates specific cognitive, behavioral, and affective responses."
+    },
+    {
+      "class_name": "Structural Hierarchy",
+      "definition": "The organizational arrangement of goals ranging from abstract, higher-order states to concrete, lower-order muscle tensions.",
+      "required_slots": [
+        "Hierarchical Level (Superordinate/Principle, Intermediate/Program, Subordinate/Motor)",
+        "Vertical Links",
+        "Horizontal Links",
+        "Network Structure"
+      ],
+      "relational_rules": "Higher-order goals determine the set/sequence of lower-order subgoals (top-down). Lower-order goals provide feedback and inputs to higher-order goals (bottom-up). Conflict arises between horizontally linked goals (same level) or when subgoals conflict with higher-order goals."
+    },
+    {
+      "class_name": "Processing Mechanism",
+      "definition": "The temporal cycles and dynamic operations involved in establishing, planning, striving toward, and revising goals.",
+      "required_slots": [
+        "Establishment Source (Internal, External, Joint)",
+        "Planning/Strategy Selection",
+        "Monitoring/Feedback Loop (TOTE or Control System)",
+        "Discrepancy Evaluation",
+        "Resource Allocation"
+      ],
+      "relational_rules": "IF a discrepancy exists between Goal and Current State, THEN striving/action is activated. IF rate of progress is monitored, THEN Affect (emotion) is generated. IF goal is unattainable or blocked, THEN Revision (abandonment, tabling, altering dimensions) occurs."
+    },
+    {
+      "class_name": "Content Taxonomy",
+      "definition": "The classification of the specific subject matter of desired states that individuals approach or avoid.",
+      "required_slots": [
+        "Domain (Within-Person, Person-Environment)",
+        "Category (Affective, Cognitive, Subjective Organization, Social Relationship, Task)",
+        "Valence (Positive-Approach, Negative-Avoid)"
+      ],
+      "relational_rules": "Content is instantiated within the Structural Hierarchy. Content creates specific requirements for the Planning and Strategy slots of the Processing Mechanism."
+    },
+    {
+      "class_name": "Intrinsic Regulator",
+      "definition": "Essential variables or needs required for the survival and maintenance of the organism that regulate the Action Hierarchy.",
+      "required_slots": [
+        "Physiological Set Points",
+        "Needs (e.g., Arousal, Autonomy)",
+        "Personality Traits"
+      ],
+      "relational_rules": "Intrinsic Regulators operate continuously (parallel processing) to monitor system states. They act as the highest-order constraints, initiating reorganization of the Goal Representation or Structural Hierarchy when chronic discrepancies occur."
+    }
+  ]
+}

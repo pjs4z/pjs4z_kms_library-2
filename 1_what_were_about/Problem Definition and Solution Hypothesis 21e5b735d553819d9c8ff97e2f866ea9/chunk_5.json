@@ -1,0 +1,32 @@
+{
+  "chunk_id": "74114f98-f5f0-4298-ba19-a2f1813ed667",
+  "doc_id": "Problem Definition and Solution Hypothesis 21e5b735d553819d9c8ff97e2f866ea9",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "MVP Phase Progression & Architecture",
+  "summary": "The product journey is structured into progressive phases: (1) Stabilize/control urges; (2) Automate healthy foundations and routines; (3) Build resilience with periodic stimulant-free challenges; (4) Cement identity transformation. The MVP will fully support Phase 1 and key parts of Phase 2, providing structured reminders, habit scaffolds, and feedback on core daily behaviors. Later phases (stimulant indifference, mentorship, retreats) are architected for future layering but initially supported via narrative and coaching modules.",
+  "alignment_notes": [
+    "Summarized all planned journey phases with a focus on architectural flexibility and MVP scope.",
+    "Omitted temporal/unit details, platform integrations, and future feature technicalities.",
+    "Clarified feedback mechanisms (evolving score, narrative prompts) as unifying elements across phases."
+  ],
+  "tokens": 71,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.755661",
+  "parent_hash": null
+}

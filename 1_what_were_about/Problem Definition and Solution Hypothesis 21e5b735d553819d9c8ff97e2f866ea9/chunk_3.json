@@ -1,0 +1,32 @@
+{
+  "chunk_id": "208dc1b4-5a5d-4d55-b914-f9d75059388f",
+  "doc_id": "Problem Definition and Solution Hypothesis 21e5b735d553819d9c8ff97e2f866ea9",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Target User Profile and Initial Pain Points",
+  "summary": "Prime users are ambitious, intellectually gifted but scattered men, often self-medicating to meet career and life demands. They experience a cycle of stimulant/caffeine use, energy crashes, impulsive digital consumption, and ensuing shame. Their motivation for joining is to break out of this loop, regain control of their routines, and reclaim intrinsic motivation and self-worth.",
+  "alignment_notes": [
+    "Condensed explicit medication behavior to the repeating problematic cycle.",
+    "Omitted granular demographic splits, highlighted psychological state and objectives.",
+    "Aligned pain points with broad, sustainable product positioning."
+  ],
+  "tokens": 54,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.755049",
+  "parent_hash": null
+}

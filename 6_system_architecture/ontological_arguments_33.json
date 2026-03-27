@@ -1,0 +1,75 @@
+{
+  "framework_name": "The Ontological Argument Framework",
+  "ontology_classes": [
+    {
+      "class_name": "Argument_Paradigm",
+      "definition": "A logical structure designed to conclude the existence of a specific entity based solely on analytic, a priori, and necessary premises, devoid of empirical observation.",
+      "required_slots": [
+        "taxonomic_type",
+        "epistemic_source",
+        "intended_target_audience",
+        "logical_validity_status"
+      ],
+      "relational_rules": "Must derive a Conclusion of Existence from A_Priori_Premises; employs specific Logic_Systems (e.g., S5, Classical) to validate inferences."
+    },
+    {
+      "class_name": "Conceptual_Entity",
+      "definition": "The subject of the argument, defined by a specific set of intrinsic properties or a maximality formula.",
+      "required_slots": [
+        "definition_content",
+        "maximality_criterion",
+        "coherence_status",
+        "ontological_commitment"
+      ],
+      "relational_rules": "Must be instantiated in the Domain_of_Understanding initially; definition often implies possession of all Positive_Properties."
+    },
+    {
+      "class_name": "Existential_Domain",
+      "definition": "The locus in which the Conceptual_Entity resides or is instantiated.",
+      "required_slots": [
+        "domain_type",
+        "ontological_weight"
+      ],
+      "relational_rules": "Distinguishes between 'Existence in Understanding' (Concept) and 'Existence in Reality' (Actuality); comparative logic asserts Reality > Understanding in terms of Greatness."
+    },
+    {
+      "class_name": "Property_Attribute",
+      "definition": "Qualities or predicates assigned to the Conceptual_Entity, often used as the bridge between concept and reality.",
+      "required_slots": [
+        "is_positive",
+        "is_perfection",
+        "entailment_power",
+        "order_level"
+      ],
+      "relational_rules": "If attribute is a 'Perfection', it contributes to Maximality; 'Existence' is contested as a valid Property_Attribute (Real Predicate debate)."
+    },
+    {
+      "class_name": "Modal_State",
+      "definition": "The mode of existence regarding possibility, necessity, or impossibility.",
+      "required_slots": [
+        "modal_operator",
+        "world_instantiation_scope"
+      ],
+      "relational_rules": "If State is 'Possible' and Entity is 'Non-Contingent', logic may dictate State becomes 'Necessary'; governed by Axiom systems (e.g., S5: Possibly Necessary implies Necessary)."
+    },
+    {
+      "class_name": "Dialectical_Mechanism",
+      "definition": "Logical moves used to support or refute the transition from concept to reality.",
+      "required_slots": [
+        "mechanism_type",
+        "logical_operator",
+        "symmetry_status"
+      ],
+      "relational_rules": "Includes 'Reductio ad Absurdum' (denial leads to contradiction) and 'Parody' (isomorphic structure leading to absurd conclusion); requires Symmetry_Breaker to privilege one outcome over its reverse."
+    },
+    {
+      "class_name": "Logic_System",
+      "definition": "The formal rules of inference adopted to process the premises.",
+      "required_slots": [
+        "axiom_set",
+        "entailment_rules"
+      ],
+      "relational_rules": "Determines if 'Possibly Necessary' collapses into 'Necessary'; validates or invalidates the derivation of Second_Order_Existence from First_Order_Properties."
+    }
+  ]
+}

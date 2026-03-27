@@ -1,0 +1,91 @@
+{
+  "framework_name": "Archetypal Branding System",
+  "ontology_classes": [
+    {
+      "class_name": "Archetype",
+      "definition": "A fundamental, universal psychic pattern or imprint that mediates between products and customer motivation by providing an intangible experience of meaning.",
+      "required_slots": [
+        "Name",
+        "Core Desire",
+        "Goal",
+        "Greatest Fear",
+        "Strategy",
+        "Trap",
+        "Gift/Virtue",
+        "Motto",
+        "Motivational Axis Location",
+        "Developmental Levels (Call, Level 1, Level 2, Level 3, Shadow)"
+      ],
+      "relational_rules": "MUST belong to exactly one Motivational Quadrant. CAN act as a 'Brand Identity'. MUST mediate a specific 'Human Need'. CAN evolve through 'Developmental Levels'."
+    },
+    {
+      "class_name": "Motivational Quadrant",
+      "definition": "A cluster of archetypes grouped by their primary psychological drive on two intersecting axes.",
+      "required_slots": [
+        "Primary Drive",
+        "Axis Position (Stability vs. Mastery / Belonging vs. Independence)",
+        "Associated Archetypes"
+      ],
+      "relational_rules": "CONTAINS exactly three 'Archetypes'. OPPOSES the contradictory Motivational Quadrant (e.g., Stability opposes Mastery)."
+    },
+    {
+      "class_name": "Human Need",
+      "definition": "The deep psychological yearning or motivation that drives consumer behavior.",
+      "required_slots": [
+        "Type (Belonging, Independence, Stability, Mastery)",
+        "Description"
+      ],
+      "relational_rules": "IS SATISFIED BY specific 'Archetypes'. DRIVES 'Customer' behavior."
+    },
+    {
+      "class_name": "Brand Identity",
+      "definition": "The persona or meaning adopted by a product, service, or organization to connect with consumers.",
+      "required_slots": [
+        "Core Archetype",
+        "Brand Story",
+        "Brand Bank Balance (Deposits/Withdrawals)"
+      ],
+      "relational_rules": "MUST align with exactly one 'Archetype' to be effective (Archetypal Unity). MUST align with 'Category Essence' or act as a 'Challenger'. MUST possess 'Organizational Congruence'."
+    },
+    {
+      "class_name": "Category Essence",
+      "definition": "The intrinsic, primal meaning or purpose of a product category derived from its historical or pre-industrial antecedent.",
+      "required_slots": [
+        "Primal Meaning",
+        "Functional Benefit",
+        "Gender Energy (Masculine/Feminine)"
+      ],
+      "relational_rules": "ACTS AS a tailwind for 'Brand Identity' if aligned. CAN BE contradicted by a 'Challenger' strategy."
+    },
+    {
+      "class_name": "Customer",
+      "definition": "The target audience possessing latent or active archetypal software in their psyche.",
+      "required_slots": [
+        "Active Archetype",
+        "Life Stage",
+        "Unfulfilled Yearning"
+      ],
+      "relational_rules": "SEEKS 'Brand Identity' that fulfills 'Unfulfilled Yearning' or aligns with 'Active Archetype'."
+    },
+    {
+      "class_name": "Story Pattern",
+      "definition": "A narrative structure used to communicate the archetypal meaning.",
+      "required_slots": [
+        "Plot Structure",
+        "Lesson/Gift",
+        "Role of Brand"
+      ],
+      "relational_rules": "MUST express the 'Core Archetype' of the 'Brand Identity'. CAN be a guide or a warning."
+    },
+    {
+      "class_name": "Organization",
+      "definition": "The corporate entity producing the brand.",
+      "required_slots": [
+        "Values",
+        "Culture Archetype",
+        "Mission"
+      ],
+      "relational_rules": "MUST possess 'Congruence' with the 'Brand Identity' to maintain authenticity. CONTAINS a 'Shadow' side if archetypal values are repressed."
+    }
+  ]
+}

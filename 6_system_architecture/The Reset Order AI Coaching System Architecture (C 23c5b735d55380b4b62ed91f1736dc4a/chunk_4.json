@@ -1,0 +1,32 @@
+{
+  "chunk_id": "2323fd2a-f1b2-4b69-8d72-efe0a5a00e80",
+  "doc_id": "The Reset Order AI Coaching System Architecture (C 23c5b735d55380b4b62ed91f1736dc4a",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Recovery Engine: Narrative Modeling and Prime Directive Guidance",
+  "summary": "The Recovery Engine acts as the narrative ‘brain’, abstractly interpreting the user’s journey and producing a Prime Directive—a semantic guidance artifact encoding the user’s current recovery stage, motivational/emotional state, psychological themes (‘dragons’), and coaching objectives. The Persona Orchestrator then translates this guidance into concrete dialogue, ensuring each coaching turn serves both the immediate need and the overarching narrative arc.",
+  "alignment_notes": [
+    "Abstracted away code/data structure specifics; retained architectural split: Recovery Engine as meaning-maker, Orchestrator as dialogue controller.",
+    "Aligned focus on narrative-driven context, continuity of user journey, and precise coordination handoff via the Prime Directive.",
+    "Explicitly surfaces the Recovery Engine’s role as a symbolic interpreter rather than a dialogue generator."
+  ],
+  "tokens": 59,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:04.767046",
+  "parent_hash": null
+}

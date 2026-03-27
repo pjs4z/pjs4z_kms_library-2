@@ -1,0 +1,34 @@
+{
+  "chunk_id": "7daabb64-4beb-4d99-8557-c5b73d90743e",
+  "doc_id": "The Journey of Transformation A Scientific Odyssey 21e5b735d5538182911fe9d383fb8771",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Hero’s Journey Through Trauma and Transformation",
+  "summary": "The narrative traces a protagonist’s journey through trauma, addiction, and recovery, structured as a trauma-informed hero's journey. Each scene, depicted with cinematic realism, illustrates stages of struggle, relapses, insights, and breakthroughs. The transformation is visualized through recurring motifs (pill, forge, phoenix, mentor), emotional trials, and the eventual reclaiming of identity and mastery. The evocative color palette and atmosphere reflect various psychological states: despair, isolation, confrontation, agency, and triumph. The structure emphasizes both vulnerability and agency, culminating in sovereignty and the passing of wisdom to the next cycle.",
+  "alignment_notes": [
+    "Semantic abstraction captures overall journey instead of individual visual prompt or schema detail.",
+    "Retained the core cycle of pain, intervention, self-discovery, rebirth, and renewal.",
+    "Brand-aligned motifs (Forge-Orange, Phoenix-Red, Volt-Gold, mentor figure) are summarized as recurring narrative anchors.",
+    "Maintained trauma-informed perspective, avoiding specifics about format or UI.",
+    "Did not enumerate specific scene details; focused on thematic arcs and transformational sequence."
+  ],
+  "tokens": 87,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.897041",
+  "parent_hash": null
+}

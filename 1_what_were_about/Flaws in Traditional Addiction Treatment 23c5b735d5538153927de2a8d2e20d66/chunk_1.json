@@ -1,0 +1,33 @@
+{
+  "chunk_id": "660693fc-20ee-427d-81f5-e4292d2b1e5c",
+  "doc_id": "Flaws in Traditional Addiction Treatment 23c5b735d5538153927de2a8d2e20d66",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Core Flaws in Traditional Addiction Treatment",
+  "summary": "Mainstream addiction recovery, particularly typified by 12-step programs like Alcoholics Anonymous (AA), is hindered by significant doctrinal and methodological limitations. Core defects include religious overtones, required self-identification as powerless and chronically ill, rigid abstinence mandates, and a general resistance to scientifically informed, individualized care. Despite dominating the U.S. treatment landscape, these approaches demonstrate poor long-term success rates and frequently place blame for relapse on the individual rather than the flawed system. Systemic inertia, liability concerns, and insurance-driven constraints reinforce the ongoing reliance on outdated protocols while stifling innovation or the adoption of modern medical and psychological advances.",
+  "alignment_notes": [
+    "Abstracted from specific statistics and reference studies to emphasize broad, systemic patterns of failure.",
+    "Focused on the entrenched nature of 12-step doctrines and how they center blame, reinforce stigma, and suppress alternative approaches.",
+    "Omitted mention of individual quotes and percent figures to preserve a high-level, strategy-relevant overview; maintained the emphasis on doctrinal and institutional rigidity as the core problem.",
+    "Clarified that these failures extend beyond ideology to encompass structural, financial, and legal disincentives for innovation."
+  ],
+  "tokens": 97,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.486161",
+  "parent_hash": null
+}

@@ -1,0 +1,32 @@
+{
+  "chunk_id": "9df51c00-f740-407d-993a-f254d7fc4e2b",
+  "doc_id": "mission 23c5b735d55381d3b1bde9bc3b0b8b33",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Liberating Individuals through Sovereign Self-Mastery",
+  "summary": "The Reset Order’s mission is centered on transforming individuals trapped in dopamine-driven cycles into self-empowered heroes. The approach rejects stigmatizing labels and embraces a narrative where overcoming stimulant dependency is a heroic journey, focused on healing root causes rather than enforcing shame or mere abstinence. The vision is of individuals who can function at full capacity with or without stimulants, measuring success by personal transformation and reclaimed agency, not just sobriety.",
+  "alignment_notes": [
+    "Abstracted core philosophical intent, omitting operational specifics.",
+    "Reframed 'addict' narrative to 'heroic potential' to highlight agency.",
+    "Emphasized measuring success via transformation, not only behavioral metrics."
+  ],
+  "tokens": 71,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.870985",
+  "parent_hash": null
+}

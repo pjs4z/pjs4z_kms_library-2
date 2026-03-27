@@ -1,0 +1,31 @@
+{
+  "chunk_id": "05d26399-9e7d-4f7d-90e3-b76df47f9994",
+  "doc_id": "Intellectual Framework of Solution Hypothesis 23c5b735d5538133b71eca5599ca97ef",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Outcome Z: Identity Rehabilitation",
+  "summary": "Identity rehabilitation transforms the user’s self-concept via narrative restructuring, trauma healing, and identity coaching. By recasting recovery as a heroic journey, individuals find meaning in struggle and shift to identities incompatible with addiction. This domain integrates therapeutic and mythic frameworks for resilience and self-authorship.",
+  "alignment_notes": [
+    "Abstracted therapy modalities and narrative structure into the essential concept of meaning-making as a driver for change.",
+    "Emphasized the existential and motivational functions of identity work."
+  ],
+  "tokens": 44,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.097558",
+  "parent_hash": null
+}

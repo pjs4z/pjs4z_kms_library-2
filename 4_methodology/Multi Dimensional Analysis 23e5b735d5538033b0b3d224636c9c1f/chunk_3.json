@@ -1,0 +1,31 @@
+{
+  "chunk_id": "2fe03cd5-c5fb-4e58-9b94-13d86358929f",
+  "doc_id": "Multi Dimensional Analysis 23e5b735d5538033b0b3d224636c9c1f",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Dimension 2: Motivational Analysis — Intent and Purpose",
+  "summary": "Examines the communicator’s underlying intent, goals, and possible personal motivations—why the communication exists and what outcomes are desired. Surfaces influence strategies, personal incentives, and the goal behind the message.",
+  "alignment_notes": [
+    "Kept focus on discernment of intent and communicative goals, not tactical maneuvers.",
+    "Omitted scenario details in favor of universal application."
+  ],
+  "tokens": 29,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.047219",
+  "parent_hash": null
+}

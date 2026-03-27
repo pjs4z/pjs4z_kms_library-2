@@ -1,0 +1,31 @@
+{
+  "chunk_id": "d2e14cef-6ac5-421c-ad00-26e0d1f68afe",
+  "doc_id": "Building a Reference-Based Company “DNA” Knowledge 23e5b735d553804eae27e9459aa4e8e5",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Embedding and Vector Database Integration",
+  "summary": "Company knowledge records are transformed into semantic vectors using OpenAI embeddings and stored in a Pinecone vector database, supporting efficient, filterable, and scalable semantic search. This architecture allows AI agents to retrieve contextually relevant information through similarity matching and metadata filtering.",
+  "alignment_notes": [
+    "Abstracted away model or vector specifications, focusing on the overarching integration and purpose.",
+    "Semantic alignment on enabling searchability and future expansion without schema lock-in."
+  ],
+  "tokens": 41,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.797534",
+  "parent_hash": null
+}

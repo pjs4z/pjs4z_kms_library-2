@@ -1,0 +1,31 @@
+{
+  "chunk_id": "b997e2d5-28ba-4130-aa74-6143d370761e",
+  "doc_id": "values 23c5b735d55381f1a3e9df3a53def07c",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Personal Sovereignty and Radical Accountability",
+  "summary": "The Reset Order rejects powerlessness and victimhood, insisting on high personal agency. Members are held to standards of accountability—with tough love, honesty, and peer support built around the principle that every individual is the author, not the subject, of their life story. Self-mastery and responsibility are non-negotiable: setbacks are reframed as battles on the path to sovereignty.",
+  "alignment_notes": [
+    "Abstracts 'sovereignty' into actionable participant expectations.",
+    "Clarifies opposition to inherited narratives of helplessness common in other recovery paradigms."
+  ],
+  "tokens": 57,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.283311",
+  "parent_hash": null
+}

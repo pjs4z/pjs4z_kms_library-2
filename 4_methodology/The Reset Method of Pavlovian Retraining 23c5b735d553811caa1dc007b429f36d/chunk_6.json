@@ -1,0 +1,31 @@
+{
+  "chunk_id": "1d905235-76dd-4078-97ae-7552ac8cfd9a",
+  "doc_id": "The Reset Method of Pavlovian Retraining 23c5b735d553811caa1dc007b429f36d",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Evidence-Based, Empowered Recovery Paradigm",
+  "summary": "The Reset method underscores addiction recovery as a process grounded in actionable neuroscience, with each member actively participating in the reshaping of behavioral patterns. This approach contrasts with traditional models of passive avoidance, highlighting empowerment, experiential learning, and the potential for system-wide behavioral change.",
+  "alignment_notes": [
+    "Summarized the philosophical and scientific ethos underpinning the system, emphasizing empowerment and evidence.",
+    "Removed contrasting narrative details about alternative programs for generalization."
+  ],
+  "tokens": 44,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.515674",
+  "parent_hash": null
+}

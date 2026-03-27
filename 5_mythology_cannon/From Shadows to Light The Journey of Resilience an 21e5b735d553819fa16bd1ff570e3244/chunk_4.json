@@ -1,0 +1,31 @@
+{
+  "chunk_id": "45a9a5f2-6d1b-43b6-afb4-b86372be8670",
+  "doc_id": "From Shadows to Light The Journey of Resilience an 21e5b735d553819fa16bd1ff570e3244",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Brand Alignment and Call to Action",
+  "summary": "The landing page expresses the brand’s grit-noir, user-as-hero ethos, visually marked by iconic light-vs-shadow compositions and accented color. The final call to action leverages metaphoric ascent—approaching the throne after tribulation—as an invitation to join and claim agency. Visual negative space is strategically allocated for overlaying motivational narrative and user conversion elements.",
+  "alignment_notes": [
+    "Brand tone and motif integration summarized at a high strategic level.",
+    "CTA reframed in semantically potent terms—invitation to become part of a legendary resurgence."
+  ],
+  "tokens": 51,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:46.879466",
+  "parent_hash": null
+}

@@ -1,0 +1,32 @@
+{
+  "chunk_id": "39ccc693-36ab-4ecd-ba49-7737ca67a475",
+  "doc_id": "From Descent to Ascendancy The Journey of the Gold 21e5b735d5538126b0b5dc8e33e16ea8",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Descent and Identity Erosion of the Golden Child",
+  "summary": "The narrative traces the journey of a seemingly successful young man whose confident exterior, signaled by symbolic imagery (crown, Yale lecture hall), gradually crumbles under academic and social pressure. His internal decay is represented by motifs of exhaustion, substance dependence, and the fragmentation of self. The visual arc is rooted in cinematic realism with mythic overtones, using a palette of golds fading into blues and greys to indicate a loss of control and identity. The story anchors its emotional resonance in realism, using metaphors like erosion and drowning to depict the protagonist's descent into despair.",
+  "alignment_notes": [
+    "Abstraction focuses on transformation from external confidence to internal decay, omitting unnecessary schema references.",
+    "Maintains mythic and brand-aligned symbolism (crowns, golden hues, and academic iconography) as narrative connective tissue.",
+    "Carefully avoids granular image or schema details, prioritizing the emergent theme of loss and disintegration."
+  ],
+  "tokens": 95,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.415610",
+  "parent_hash": null
+}

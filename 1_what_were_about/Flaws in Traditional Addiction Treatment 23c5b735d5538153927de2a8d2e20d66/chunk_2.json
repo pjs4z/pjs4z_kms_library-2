@@ -1,0 +1,32 @@
+{
+  "chunk_id": "db4ba38d-33c8-4c4b-aaca-7daf2cbfe9e7",
+  "doc_id": "Flaws in Traditional Addiction Treatment 23c5b735d5538153927de2a8d2e20d66",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Impact of Doctrine: Identity, Agency, and Outcome",
+  "summary": "Traditional programs reinforce a fixed, stigmatizing self-concept by promoting perpetual identification as an 'addict' and requiring surrender to a Higher Power. The powerlessness narrative, combined with all-or-nothing abstinence logic, undermines agency and hope, often turning minor setbacks into perceived total failures, which can be counterproductive to recovery. The system’s inflexible expectations alienate those unable or unwilling to conform, and discourage harm-reduction or evidence-based moderation strategies.",
+  "alignment_notes": [
+    "Summarized detailed critique of imposed identities and abstinence absolutism into their foundational psychological impact.",
+    "Isolated core mechanism: negative self-concept, loss of agency, and how these interact with abstinence rhetoric to impede adaptive recovery.",
+    "Merged specific doctrinal critiques into a general commentary on identity, agency, and relapse framing."
+  ],
+  "tokens": 65,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.486588",
+  "parent_hash": null
+}

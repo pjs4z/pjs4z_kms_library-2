@@ -1,0 +1,31 @@
+{
+  "chunk_id": "77380ac9-643f-43ff-80a6-a3171285116a",
+  "doc_id": "The Reset Order AI Coaching System Architecture (C 23c5b735d55380b4b62ed91f1736dc4a",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Reference-Driven Recovery Engine: Archetypal Frameworks and Scenario Matching",
+  "summary": "The architecture extends reference-driven design to the Recovery Engine, proposing a semantic library of archetypal recovery stages, psychological frameworks, and transformation schemas. Each reference contains metadata, narrative context, conditions for applicability, and recommended mentor strategies. The Recovery Engine uses semantic search against this atlas to match user state to appropriate narrative patterns, allowing flexible, pluralistic, and wisdom-grounded guidance rather than brittle rule-based logic.",
+  "alignment_notes": [
+    "Moved beyond procedural logic to highlight the core innovation: reference-driven, story-rich scenario retrieval underpinning the narrative arc.",
+    "Maintains abstraction: recovery stages as knowledge schemas selected by semantic similarity, not hardcoded scripts."
+  ],
+  "tokens": 63,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:04.767926",
+  "parent_hash": null
+}

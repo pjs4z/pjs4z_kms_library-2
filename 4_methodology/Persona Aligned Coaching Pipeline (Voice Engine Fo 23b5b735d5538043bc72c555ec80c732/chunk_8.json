@@ -1,0 +1,31 @@
+{
+  "chunk_id": "0a094a86-d79d-4b0a-a9fc-e941cfcdc801",
+  "doc_id": "Persona Aligned Coaching Pipeline (Voice Engine Fo 23b5b735d5538043bc72c555ec80c732",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Strategic Benefits",
+  "summary": "The pipeline ensures authenticity, contextual adaptability, scalability, and maintainability. By rooting AI behaviors in real human styles and modularizing each system component, the AI delivers effective, relatable interactions and can continually evolve with minimal human overhead.",
+  "alignment_notes": [
+    "Compacts tactical and philosophical benefits into outcome-focused narrative.",
+    "Intent: to communicate enduring value of abstraction and modularity."
+  ],
+  "tokens": 36,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.203639",
+  "parent_hash": null
+}

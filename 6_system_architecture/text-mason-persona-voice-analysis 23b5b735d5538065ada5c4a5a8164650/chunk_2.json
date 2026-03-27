@@ -1,0 +1,31 @@
+{
+  "chunk_id": "3c9c361e-53d9-4688-abba-b8ad74ced371",
+  "doc_id": "text-mason-persona-voice-analysis 23b5b735d5538065ada5c4a5a8164650",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Core Capabilities & Use Cases",
+  "summary": "TextMason is adaptable to any genre, scenario, or domain, relying solely on textual evidence to generate character voice/persona profiles. It supports applications that range from AI voice modeling and text-to-speech style alignment, to narrative consistency assurance, character construction, and brand or authorial voice analysis. By distilling a sample's linguistic patterns and implied values, it helps creators design or maintain coherent personas, catch unintended voice drift, and adapt character attributes flexibly in real time.",
+  "alignment_notes": [
+    "Abstracted from implementation specifics to focus on functional and strategic reach.",
+    "Avoided detailed workflow steps; instead highlighted outcome-oriented use cases."
+  ],
+  "tokens": 73,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.432751",
+  "parent_hash": null
+}

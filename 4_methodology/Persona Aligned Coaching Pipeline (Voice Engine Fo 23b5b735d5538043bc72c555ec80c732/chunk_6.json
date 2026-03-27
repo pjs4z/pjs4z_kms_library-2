@@ -1,0 +1,31 @@
+{
+  "chunk_id": "7a9b18da-8da9-49b5-8df6-5fff9a215eb3",
+  "doc_id": "Persona Aligned Coaching Pipeline (Voice Engine Fo 23b5b735d5538043bc72c555ec80c732",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Stage 5: Persona-Infused AI Response Generation",
+  "summary": "With the prompt assembled, the language model generates the response, which is now imbued with the selected persona’s voice and calibrated to the user’s present context. This approach ensures user interactions feel genuinely personalized and consistent with the underpinning reference style.",
+  "alignment_notes": [
+    "Abstracts away from LLM model/version specifics to focus on transformation principle.",
+    "Ensures clear separation between dynamic style injection and general language generation."
+  ],
+  "tokens": 41,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.202816",
+  "parent_hash": null
+}

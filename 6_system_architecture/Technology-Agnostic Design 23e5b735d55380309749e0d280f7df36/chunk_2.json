@@ -1,0 +1,31 @@
+{
+  "chunk_id": "396ba12a-815e-4886-aa70-c1de5f8116c2",
+  "doc_id": "Technology-Agnostic Design 23e5b735d55380309749e0d280f7df36",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Portable Semantic Extraction Schema",
+  "summary": "Establishes a normalized schema for converting strategy-related content into structured, bias-aware knowledge entries. Key fields capture document origins, text chunks, semantic and rhetorical roles, facts, actors, metacognitive attributes (such as biases, assumptions), and traceable provenance. Normative judgments are explicitly excluded; only what’s present or hypothesized is marked and scored for confidence, ensuring interpretive neutrality. The schema supports multi-label tagging and downstream adaptability across domains by externalizing vocabulary.",
+  "alignment_notes": [
+    "Removed schema-specific field names, retaining only their abstract meaning (traceability, semantic richness, bias-neutrality).",
+    "Flagged philosophy of surfacing, not inferring, intent."
+  ],
+  "tokens": 67,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.293175",
+  "parent_hash": null
+}

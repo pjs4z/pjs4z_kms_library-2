@@ -1,0 +1,62 @@
+{
+  "framework_name": "Self-Determination Theory (SDT)",
+  "ontology_classes": [
+    {
+      "class_name": "BasicPsychologicalNeed",
+      "definition": "An innate, universal nutrient that is essential for psychological growth, integrity, and well-being, independent of culture or developmental epoch.",
+      "required_slots": [
+        "Type {Autonomy | Competence | Relatedness}",
+        "Status {Satisfied | Frustrated | Thwarted}",
+        "Universal_Validity {True}"
+      ],
+      "relational_rules": "IF Status is Satisfied THEN FunctionalOutcome is Wellness/Integration. IF Status is Frustrated THEN FunctionalOutcome is Ill-being/Fragmentation. Mediates the relationship between SocialContext and MotivationalRegulation."
+    },
+    {
+      "class_name": "MotivationalRegulation",
+      "definition": "The psychological process that energizes and directs behavior, differentiated by the degree of internalization and volition.",
+      "required_slots": [
+        "Category {Intrinsic | Extrinsic | Amotivation}",
+        "Subtype {External | Introjected | Identified | Integrated | Intrinsic}",
+        "PerceivedLocusOfCausality {Internal | External | Impersonal}",
+        "Quality {Autonomous | Controlled}"
+      ],
+      "relational_rules": "IF Subtype is Intrinsic OR Integrated OR Identified THEN Quality is Autonomous. IF Subtype is Introjected OR External THEN Quality is Controlled. IF Quality is Autonomous THEN FunctionalOutcome is HighPerformance/Persistence. IF Quality is Controlled THEN FunctionalOutcome is Rigid/Short-term."
+    },
+    {
+      "class_name": "SocialContext",
+      "definition": "The external environment or interpersonal climate that impacts the organism's experience of need satisfaction.",
+      "required_slots": [
+        "ClimateType {Autonomy-Supportive | Controlling | Amotivating}",
+        "Elements {Choice | Structure | Feedback | Involvement | ConditionalRegard}"
+      ],
+      "relational_rules": "IF ClimateType is Autonomy-Supportive THEN BasicPsychologicalNeed is Satisfied. IF ClimateType is Controlling THEN BasicPsychologicalNeed is Frustrated AND MotivationalRegulation is Controlled/External. IF ClimateType is Amotivating THEN MotivationalRegulation is Amotivation."
+    },
+    {
+      "class_name": "CausalityOrientation",
+      "definition": "A relatively enduring individual difference describing a person's propensity to orient toward the environment in a specific way.",
+      "required_slots": [
+        "Type {Autonomy | Controlled | Impersonal}",
+        "Focus {Interest/Value | Rewards/Pressures | Incompetence/Uncontrollability}"
+      ],
+      "relational_rules": "IF Type is Autonomy THEN Individual interprets SocialContext as Informational. IF Type is Controlled THEN Individual interprets SocialContext as Controlling."
+    },
+    {
+      "class_name": "GoalContent",
+      "definition": "The specific aspiration or life goal that organizes behavior.",
+      "required_slots": [
+        "Category {Intrinsic | Extrinsic}",
+        "Examples {Growth/Community/Relationships | Wealth/Fame/Image}"
+      ],
+      "relational_rules": "IF Category is Intrinsic THEN BasicPsychologicalNeed is Satisfied. IF Category is Extrinsic THEN BasicPsychologicalNeed is Neglected/Thwarted AND FunctionalOutcome is LowerWellness."
+    },
+    {
+      "class_name": "FunctionalOutcome",
+      "definition": "The result of the interaction between the organism's needs and the social context.",
+      "required_slots": [
+        "Valence {Wellness | Ill-being}",
+        "Indicators {Vitality | Integration | Performance | Depletion | Psychopathology | Fragmentation}"
+      ],
+      "relational_rules": "Output of BasicPsychologicalNeed Status and MotivationalRegulation Quality."
+    }
+  ]
+}

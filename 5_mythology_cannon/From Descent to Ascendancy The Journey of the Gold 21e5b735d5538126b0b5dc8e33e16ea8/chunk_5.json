@@ -1,0 +1,32 @@
+{
+  "chunk_id": "f9bd3455-d971-4b6b-bdfe-d3f003c5e0c5",
+  "doc_id": "From Descent to Ascendancy The Journey of the Gold 21e5b735d5538126b0b5dc8e33e16ea8",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "A New Dawn: Integration and Ongoing Resolve",
+  "summary": "The concluding arc highlights the emergence from despair into a state of fragile hope and new beginning. Tangible symbols (the bear’s note: 'Reclaim your throne') serve as reminders of the journey and the commitment to continued growth. Morning light, reflective moments, and re-engaged relationships signify persistent vulnerability paired with hard-earned resolve to step forward. The visual and narrative closure underline that recovery is cyclical and ongoing, anchored by community and self-determination.",
+  "alignment_notes": [
+    "Final chunk integrates resolution, emblematic symbolism (note, dawn), community reconnection, and restored agency.",
+    "Intentionally avoids micro-level scene instructions, synthesizing the return arc into universal themes of hope and cyclical recovery.",
+    "Affirms alignment to brand values: gritty realism, transformative hope, and mythic self-reclamation."
+  ],
+  "tokens": 71,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.416945",
+  "parent_hash": null
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "Active Archetype": "The Postmodern Consumer (The New Consumer)",
+    "Life Stage": "Post-Modern Era",
+    "Unfulfilled Yearning": "Authenticity and Meaning. This customer is skeptical of advertising hype, values independence, is pressed for time, and seeks products that express their individuality rather than conformity.",
+    "Relational Dynamics": "Requires truth and consistency; uses the Internet to verify brand claims; values 'buzz' over hype."
+  },
+  {
+    "Active Archetype": "The Cultural Creative (Magician Variant)",
+    "Life Stage": "Adult/Transformational",
+    "Unfulfilled Yearning": "Alignment of values and reality. They believe consciousness creates reality and seek products/services that match their values (e.g., sustainability, transformation).",
+    "Relational Dynamics": "Evaluates the 'soul' of the company; highly sensitive to discrepancies between a brand's espoused values and its actions."
+  },
+  {
+    "Active Archetype": "The Bobo (Bourgeois Bohemian)",
+    "Life Stage": "Affluent Adulthood",
+    "Unfulfilled Yearning": "To integrate worldly success (bourgeois) with anti-materialistic values (bohemian). Seeks status through net worth combined with non-judgmental ease.",
+    "Relational Dynamics": "Responds to counter-cultural references within a capitalist context (e.g., Jack Kerouac in a Gap ad)."
+  },
+  {
+    "Active Archetype": "The Innocent Customer",
+    "Life Stage": "Any (often stressed/high complexity)",
+    "Unfulfilled Yearning": "Certainty, predictability, and the 'perfect' experience. Desires a return to a simpler time or a Golden Age.",
+    "Relational Dynamics": "Loyal to brands that 'do it right' and offer simple solutions; dislikes complainers; can be narcissistic or in denial about negative realities."
+  },
+  {
+    "Active Archetype": "The Explorer Customer",
+    "Life Stage": "Adolescence or Mid-Life",
+    "Unfulfilled Yearning": "To find out who they are (identity) and to be free. Experiences alienation or dissatisfaction with the status quo.",
+    "Relational Dynamics": "Skeptical of hype; values authenticity; seeks products as props for their journey of self-discovery; disloyal if the brand becomes too 'corporate' or ubiquitous."
+  },
+  {
+    "Active Archetype": "The Sage Customer",
+    "Life Stage": "Information Gathering",
+    "Unfulfilled Yearning": "To know the truth and act on objective information. Fears being duped or ignorant.",
+    "Relational Dynamics": "Treats purchases as rational transactions; responds to experts, hard data, and brands that make them feel smart; dislikes the hard sell."
+  },
+  {
+    "Active Archetype": "The Hero Customer",
+    "Life Stage": "Facing Challenge",
+    "Unfulfilled Yearning": "To prove their mettle and overcome adversity. Desires to make the world a better place through disciplined action.",
+    "Relational Dynamics": "Responds to challenges; values discipline and focus; judges brands by their strength and convictions; despises 'wimps'."
+  },
+  {
+    "Active Archetype": "The Outlaw Customer",
+    "Life Stage": "Adolescence or Alienated Adulthood",
+    "Unfulfilled Yearning": "To disrupt, shock, or destroy what is not working. desires to feel power in the face of perceived powerlessness.",
+    "Relational Dynamics": "Attracted to the forbidden, the edgy, and the dangerous; responds to brands that break the rules or offend the establishment."
+  },
+  {
+    "Active Archetype": "The Magician Customer",
+    "Life Stage": "Transition/Transformation",
+    "Unfulfilled Yearning": "To transform themselves or their surroundings. Seeks 'flow' and synchronicity.",
+    "Relational Dynamics": "Drawn to brands that promise a magical metamorphosis (e.g., spas, technology) or that align with spiritual/psychological growth."
+  },
+  {
+    "Active Archetype": "The Regular Guy/Gal Customer",
+    "Life Stage": "Community Integration",
+    "Unfulfilled Yearning": "To belong and fit in. Fears standing out or putting on airs.",
+    "Relational Dynamics": "Values lack of pretense; seeks brands that are 'real' and down-to-earth; joins 'granfalloons' (groups associated with a brand/product)."
+  },
+  {
+    "Active Archetype": "The Lover Customer",
+    "Life Stage": "Intimacy Seeking",
+    "Unfulfilled Yearning": "To be special, attractive, and intimately connected. Fears being unwanted or unnoticed.",
+    "Relational Dynamics": "Forms deep, personal relationships with brands; appreciates aesthetic beauty and sensory pleasure; responds to 'relationship marketing'."
+  },
+  {
+    "Active Archetype": "The Jester Customer",
+    "Life Stage": "Seeking Release/Play",
+    "Unfulfilled Yearning": "To have fun and live in the moment. Fears boredom.",
+    "Relational Dynamics": "Loves cleverness and humor; responds to brands that help them lighten up or break the rules of seriousness; engaged by interactive/playful marketing."
+  },
+  {
+    "Active Archetype": "The Caregiver Customer",
+    "Life Stage": "Parenting/Stewardship",
+    "Unfulfilled Yearning": "To protect and nurture others. Fears selfishness or ingratitude.",
+    "Relational Dynamics": "Responds to brands that acknowledge their sacrifices and help them care for others (or themselves); values high-quality customer service."
+  },
+  {
+    "Active Archetype": "The Creator Customer",
+    "Life Stage": "Self-Expression",
+    "Unfulfilled Yearning": "To create something of enduring value. Fears mediocrity.",
+    "Relational Dynamics": "Consumes to express taste and values; intolerant of shoddy quality; prefers brands that offer tools for customization or artistic expression."
+  },
+  {
+    "Active Archetype": "The Ruler Customer",
+    "Life Stage": "Leadership/Management",
+    "Unfulfilled Yearning": "Control, stability, and prestige. Fears chaos.",
+    "Relational Dynamics": "Values high status, exclusivity, and lifetime guarantees; expects brands to anticipate their needs and reinforce their authority."
+  }
+]

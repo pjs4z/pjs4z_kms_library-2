@@ -1,0 +1,32 @@
+{
+  "chunk_id": "fd099b35-d455-422e-b28c-9ba23e146028",
+  "doc_id": "Problem Definition and Solution Hypothesis 21e5b735d553819d9c8ff97e2f866ea9",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Strategic Problem Overview & Solution Philosophy",
+  "summary": "The Reset Order targets high-achieving, high-agency men with ADHD or attention-regulation challenges who are caught in cycles of stimulant dependence and digital overstimulation. These users seek identity reinvention and self-mastery, not clinical treatment, and are filtered for deep commitment to change. The solution emphasizes a narrative-driven, data-backed path to transformation, forming an elite, supportive peer environment. Its unique position merges personal development, health intervention, and mythic journey, providing a high-touch, holistic progression distinct from rehab or generic habit apps.",
+  "alignment_notes": [
+    "Abstracted detailed user sub-demographics to focus on the archetype and their struggles.",
+    "Emphasized identity/lens shift and competitive differentiation as core to strategic appeal.",
+    "Removed specifics of intake process or branding to keep essence product-agnostic."
+  ],
+  "tokens": 79,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.754323",
+  "parent_hash": null
+}

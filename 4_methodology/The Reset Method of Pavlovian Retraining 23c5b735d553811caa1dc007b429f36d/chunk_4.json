@@ -1,0 +1,31 @@
+{
+  "chunk_id": "bc26812d-232f-4452-b3bc-730c9a5aa085",
+  "doc_id": "The Reset Method of Pavlovian Retraining 23c5b735d553811caa1dc007b429f36d",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Positive Reinforcement and Adaptive Skill Substitution",
+  "summary": "Reset reinforces the extinction process by introducing rewarding new habits and coping mechanisms, associating them with former triggers through active practice and support. This positive reconditioning helps participants build confidence, shifting the brain's expectations and solidifying recovery as a process of skill acquisition and mastery.",
+  "alignment_notes": [
+    "Combined operant strategies, coping tool usage, and reinforcement principles into a high-level summary.",
+    "Avoided listing specific interventions, focusing on the strategic goal of confidence-building and behavioral change."
+  ],
+  "tokens": 45,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.514661",
+  "parent_hash": null
+}

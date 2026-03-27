@@ -1,0 +1,31 @@
+{
+  "chunk_id": "1cfbfa64-92ee-442d-8155-592d0fdea7f2",
+  "doc_id": "Building a Reference-Based Company “DNA” Knowledge 23e5b735d553804eae27e9459aa4e8e5",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Conclusion: Empowering AI Agents with Trustworthy, Referenceable Knowledge",
+  "summary": "This architecture provides a scalable, adaptable foundation for empowering AI with accurate, context-rich, and referenceable company knowledge. By focusing on backend robustness and semantic alignment, the system paves the way for diverse, future-facing applications while maintaining flexibility and ensuring AI outputs remain verifiable.",
+  "alignment_notes": [
+    "Summarized the end-state benefits and alignment with company vision.",
+    "Omitted any references to specific downstream products, staying at the strategic architectural level."
+  ],
+  "tokens": 43,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.798365",
+  "parent_hash": null
+}

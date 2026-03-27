@@ -1,0 +1,76 @@
+{
+  "framework_name": "Human_Cognition_Inquiry_Framework",
+  "ontology_classes": [
+    {
+      "class_name": "Investigative_Approach",
+      "definition": "A distinct methodological strategy used to understand human cognition.",
+      "required_slots": [
+        "Primary_Methodology",
+        "Target_System",
+        "Theoretical_Basis",
+        "Limitations"
+      ],
+      "relational_rules": "Combines with other Approaches via Converging_Operations to validate findings."
+    },
+    {
+      "class_name": "Information_Processing_Dynamic",
+      "definition": "The directionality and temporal organization of internal cognitive processes triggered by a stimulus.",
+      "required_slots": [
+        "Directionality_Type",
+        "Temporal_Sequence",
+        "Stimulus_Dependence"
+      ],
+      "relational_rules": "IF Directionality is 'Bottom-up' THEN processing is directly influenced by stimulus input; IF Directionality is 'Top-down' THEN processing is influenced by expectations/knowledge; IF Temporal_Sequence is 'Serial' THEN process N must complete before N+1 begins; IF Temporal_Sequence is 'Parallel' THEN processes occur simultaneously."
+    },
+    {
+      "class_name": "Neuroimaging_Technique",
+      "definition": "A method for obtaining information about brain functioning and structure.",
+      "required_slots": [
+        "Spatial_Resolution",
+        "Temporal_Resolution",
+        "Invasiveness",
+        "Measurement_Target"
+      ],
+      "relational_rules": "IF technique measures 'Haemodynamics' (e.g., fMRI, PET) THEN Temporal_Resolution is generally low but Spatial_Resolution is high; IF technique measures 'Electrical/Magnetic' activity (e.g., EEG, MEG) THEN Temporal_Resolution is high."
+    },
+    {
+      "class_name": "Neuropsychological_Axiom",
+      "definition": "A theoretical assumption required to infer normal cognitive functioning from brain-damaged patient data.",
+      "required_slots": [
+        "Modularity_Type",
+        "Architecture_Uniformity",
+        "Subtractivity_Condition"
+      ],
+      "relational_rules": "IF 'Modularity' is assumed THEN the cognitive system consists of independent processors; IF 'Anatomical_Modularity' is assumed THEN modules are located in specific brain areas; IF 'Subtractivity' is assumed THEN brain damage can remove modules but cannot add new ones."
+    },
+    {
+      "class_name": "Inference_Pattern",
+      "definition": "A logical structure used to determine the relationship between cognitive processes and brain structures/functions.",
+      "required_slots": [
+        "Task_Performance_A",
+        "Task_Performance_B",
+        "Patient_Group"
+      ],
+      "relational_rules": "IF Patient performs normally on Task A but is impaired on Task B THEN 'Dissociation'; IF Patient X is impaired on A/intact on B AND Patient Y is impaired on B/intact on A THEN 'Double_Dissociation'; IF Double_Dissociation exists THEN two separate processing modules exist."
+    },
+    {
+      "class_name": "Computational_Architecture",
+      "definition": "A framework for constructing computer programs that simulate human cognitive functioning.",
+      "required_slots": [
+        "Structural_Unit",
+        "Operational_Rule",
+        "Memory_Component"
+      ],
+      "relational_rules": "IF type is 'Production_System' THEN structure consists of 'IF...THEN' rules and Working Memory; IF type is 'Connectionist_Network' THEN structure consists of elementary units/nodes, layers, and weighted links."
+    },
+    {
+      "class_name": "Learning_Mechanism",
+      "definition": "The rule or process by which a computational model modifies its behavior or weights.",
+      "required_slots": [
+        "Adjustment_Trigger",
+        "Target_Component"
+      ],
+      "relational_rules": "IF 'Back_Propagation' is active THEN compare actual response to correct response AND adjust weights backward through network layers."
+    }
+  ]
+}

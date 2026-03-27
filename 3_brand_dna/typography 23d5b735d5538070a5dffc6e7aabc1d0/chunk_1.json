@@ -1,0 +1,31 @@
+{
+  "chunk_id": "0b471bcf-4073-4e36-946e-182e8a7e9b16",
+  "doc_id": "typography 23d5b735d5538070a5dffc6e7aabc1d0",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Brand Typography: Persona-Driven Pairings",
+  "summary": "Typography is leveraged to embody two brand personas: Sovereign Man (authority, boldness) and Coach Bear (warmth, approachability). Each persona is anchored by a primary display/body font pairing, ensuring message tone matches visual style. Font choices are sourced exclusively from Google Fonts to prioritize accessibility and performance.",
+  "alignment_notes": [
+    "Abstracted dual-persona framework to emphasize strategic reasoning behind font selection.",
+    "Removed explicit font list details except for persona linkage to facilitate system-level brand architecture mapping."
+  ],
+  "tokens": 46,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:49.055261",
+  "parent_hash": null
+}

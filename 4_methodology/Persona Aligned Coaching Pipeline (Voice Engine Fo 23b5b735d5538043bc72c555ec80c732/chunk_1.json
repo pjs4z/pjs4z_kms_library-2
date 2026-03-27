@@ -1,0 +1,31 @@
+{
+  "chunk_id": "3d317f32-c715-4049-96bc-a9b1af6b8ac0",
+  "doc_id": "Persona Aligned Coaching Pipeline (Voice Engine Fo 23b5b735d5538043bc72c555ec80c732",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Persona Voice Alignment Pipeline Overview",
+  "summary": "The Persona Voice Alignment Pipeline enables AI coaches to consistently emulate distinctive, authentic human personas by ingesting reference texts, extracting stylistic traits, and embedding this 'voice DNA' into a semantic database. The system retrieves relevant persona snippets based on user context and dynamically assembles prompts, so the AI generates responses in the target style. This reference-driven approach ensures the AI's output is personalized, expressive, and grounded in recognizable human templates.",
+  "alignment_notes": [
+    "Content abstracted from implementation-specific details to emphasize core strategic vision.",
+    "Avoids library/version details or code environments in summary, focusing on methodology."
+  ],
+  "tokens": 70,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.201040",
+  "parent_hash": null
+}

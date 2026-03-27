@@ -1,0 +1,32 @@
+{
+  "chunk_id": "9190114d-57dc-4fd0-a4b2-6fc861be6e87",
+  "doc_id": "The Journey of Transformation A Scientific Odyssey 21e5b735d5538182911fe9d383fb8771",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Mentorship, Mastery, and the Cycle of Renewal",
+  "summary": "Mentorship emerges as a critical vector for transformation, embodied by the Coach_Bear, who guides, reassures, and eventually witnesses the protagonist's evolution from dependency to mastery. This motif reinforces the notion that the journey is cyclical, with resolved protagonists mentoring new recruits and passing the torch. The presence of guidance in moments of relapse and reflection positions empathy and community as essential for sustaining transformation and combating isolation.",
+  "alignment_notes": [
+    "Extracted the mentor theme from multiple prompts and reframed it as a central, resilient system dynamic.",
+    "Honored the trauma-informed philosophy by stressing the importance of guidance and cyclical recovery.",
+    "Mentioned the passing of wisdom, closing the loop semantically."
+  ],
+  "tokens": 67,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.897948",
+  "parent_hash": null
+}

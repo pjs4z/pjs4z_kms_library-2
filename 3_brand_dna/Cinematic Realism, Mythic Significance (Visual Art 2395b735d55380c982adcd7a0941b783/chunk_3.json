@@ -1,0 +1,32 @@
+{
+  "chunk_id": "6d0e081a-f185-485c-9c28-b04c276e9f71",
+  "doc_id": "Cinematic Realism, Mythic Significance (Visual Art 2395b735d55380c982adcd7a0941b783",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Voice and Tone: Warrior-Poet Directness",
+  "summary": "Written content combines poetic intensity with blunt, honest motivation. The style is rhythmic and proclamatory, addressing the user as a warrior confronting real battles. Language eschews platitudes and buzzwords in favor of resonant, creed-like lines that mix encouragement with challenge, always delivered with respect and love.",
+  "alignment_notes": [
+    "Distills vocal traits to their essence: poetic gravitas and no-nonsense clarity.",
+    "Specifies balance between mythic cadence and authenticity to avoid overwrought or empty rhetoric.",
+    "Noted intentional rejection of conventional self-help or corporate tones."
+  ],
+  "tokens": 46,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:06.340451",
+  "parent_hash": null
+}

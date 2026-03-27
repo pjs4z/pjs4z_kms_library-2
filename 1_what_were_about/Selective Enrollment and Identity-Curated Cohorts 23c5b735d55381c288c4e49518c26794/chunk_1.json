@@ -1,0 +1,31 @@
+{
+  "chunk_id": "8e3f97a7-bfdc-4564-80e3-109036da61bb",
+  "doc_id": "Selective Enrollment and Identity-Curated Cohorts 23c5b735d55381c288c4e49518c26794",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Selective Enrollment for High-Functioning Men",
+  "summary": "Reset strategically admits high-functioning men—such as leaders and professionals—who demonstrate readiness and a growth mindset. The selection process aims not at elitism but at cultivating peer groups defined by shared context and mutual respect. Curated cohorts foster trust, psychological safety, and a sense of prestige, reframing recovery as a privileged journey rather than a stigma.",
+  "alignment_notes": [
+    "Abstracted from specific enrollment criteria to focus on psychological and social rationale.",
+    "Eliminated references to in-depth specifics for stability and future-proofing."
+  ],
+  "tokens": 55,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:42.824189",
+  "parent_hash": null
+}

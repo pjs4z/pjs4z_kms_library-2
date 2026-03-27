@@ -1,0 +1,32 @@
+{
+  "chunk_id": "54384fa1-3a52-49e0-8e47-21ba4e64c05c",
+  "doc_id": "Pain Avoidance The Human Drive Behind Addiction 23c5b735d553819d8d53f3c1ba69d59f",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "The Vicious Cycle of Pain, Addiction, Shame, and Recovery",
+  "summary": "Addiction often emerges from environments of trauma, stress, or abuse, then perpetuates a self-reinforcing loop of further pain and shame. Societal stigma and guilt compound this cycle, driving more addictive behavior as an escape. Traditional treatment models may inadvertently exacerbate feelings of powerlessness. In contrast, a compassionate approach recognizes addiction as a learned behavior in response to pain, maintaining hope and respect for individuals' capacity to change.",
+  "alignment_notes": [
+    "Abstracted the detailed cycle of pain-addiction-shame into a conceptual loop that highlights system-level feedback.",
+    "Clarified the critique of conventional treatment without delving into specific diagnostic models or treatment schema.",
+    "Reframed the philosophy to center on empowerment, agency, and hope, aligning with core product values."
+  ],
+  "tokens": 67,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:45.528900",
+  "parent_hash": null
+}

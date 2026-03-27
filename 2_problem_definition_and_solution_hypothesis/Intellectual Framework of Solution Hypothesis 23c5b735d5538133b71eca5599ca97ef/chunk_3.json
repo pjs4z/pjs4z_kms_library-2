@@ -1,0 +1,31 @@
+{
+  "chunk_id": "98054355-0688-40b5-ad9e-0f64e06b7a63",
+  "doc_id": "Intellectual Framework of Solution Hypothesis 23c5b735d5538133b71eca5599ca97ef",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Outcome Y: Behavioral Mastery",
+  "summary": "Behavioral mastery arises from systematic redesign of routines and physical and social environment. The user’s triggers are neutralized, healthy habits are reinforced via immediate rewards, and social accountability is leveraged. The approach draws from behavioral science emphasizing precommitment, friction, and context engineering.",
+  "alignment_notes": [
+    "Generalized specific habit tactics into the architectural logic of environment and behavior optimization.",
+    "Clarified that immediate and social feedback loops are as critical as self-control."
+  ],
+  "tokens": 42,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.097193",
+  "parent_hash": null
+}

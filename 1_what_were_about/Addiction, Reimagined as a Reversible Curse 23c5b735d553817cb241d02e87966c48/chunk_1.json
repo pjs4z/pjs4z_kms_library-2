@@ -1,0 +1,33 @@
+{
+  "chunk_id": "064cbf07-11f5-4b5c-b263-5c090560205c",
+  "doc_id": "Addiction, Reimagined as a Reversible Curse 23c5b735d553817cb241d02e87966c48",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Addiction as a Reversible, Learned Behavior",
+  "summary": "This philosophy positions addiction not as a chronic, irreversible disease, but as a learned and self-reinforcing habit that is fundamentally reversible. It challenges mainstream 'disease model' narratives by asserting that addiction is a pattern of coping and reward that is ingrained through repeated behaviors but can be unlearned and overcome. The approach is grounded in neuroscience, which demonstrates the brain's ability to rewire itself through new habits and healing. The underlying message is one of hope and empowerment: addiction is changeable, not a life sentence, and the capacity for recovery is inherent in everyone.",
+  "alignment_notes": [
+    "Abstracted away from specific neuroscience references to focus on the philosophical foundation.",
+    "Rejected fatalistic paradigm in favor of an optimistic, growth-oriented belief system.",
+    "Replaced disease metaphors with empowering language about human agency and capacity for transformation.",
+    "Emphasized that this foundational belief drives organizational design and product strategy."
+  ],
+  "tokens": 94,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:43.856521",
+  "parent_hash": null
+}

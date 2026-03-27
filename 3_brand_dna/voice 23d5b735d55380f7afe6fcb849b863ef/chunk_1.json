@@ -1,0 +1,31 @@
+{
+  "chunk_id": "50425b03-4242-4653-98fe-8cfe49429a30",
+  "doc_id": "voice 23d5b735d55380f7afe6fcb849b863ef",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Defining Voice in Systems and Communication",
+  "summary": "Voice refers to the distinctive manner or style in which a system, product, or individual communicates and expresses intent. It encompasses choices around tone, vocabulary, consistency, and emotional resonance, ensuring alignment between communication and the desired user experience or brand identity.",
+  "alignment_notes": [
+    "Abstracts away from technical implementation details toward the conceptual role of voice.",
+    "Maintains semantic clarity by focusing on intent, style, and strategic alignment."
+  ],
+  "tokens": 41,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:43.930025",
+  "parent_hash": null
+}

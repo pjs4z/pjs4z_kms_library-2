@@ -1,0 +1,31 @@
+{
+  "chunk_id": "37a42203-9fbb-417d-923d-bd0537c05e34",
+  "doc_id": "The Reset Order AI Coaching System Architecture (C 23c5b735d55380b4b62ed91f1736dc4a",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Semantic Space Navigation: Adaptive, Personalized Recovery Journey Mapping",
+  "summary": "The Recovery Engine operates as a semantic cartographer, locating the user’s position within a multidimensional space of recovery archetypes and dynamically selecting the closest narrative schemas. This enables deeply personalized, reference-informed progression guiding each user through evolving psychological landscapes, ensuring advice and support are always contextually appropriate and mythically resonant.",
+  "alignment_notes": [
+    "Highlights the distinction between reference retrieval for dialogue content (personas) and reference retrieval for narrative logic (Recovery Engine).",
+    "Maintains abstraction of guidance as a function of proximity in semantic space, supporting extensibility and plural frameworks."
+  ],
+  "tokens": 50,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:04.768272",
+  "parent_hash": null
+}

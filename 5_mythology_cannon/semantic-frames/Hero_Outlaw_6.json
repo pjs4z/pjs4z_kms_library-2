@@ -1,0 +1,218 @@
+[
+  {
+    "Name": "The Innocent",
+    "Core Desire": "To experience paradise",
+    "Goal": "To be happy",
+    "Greatest Fear": "Doing something wrong or bad that will provoke punishment",
+    "Strategy": "Do things right",
+    "Trap": "Denial, repression",
+    "Gift/Virtue": "Faith and optimism",
+    "Motto": "Free to be you and me.",
+    "Motivational Axis Location": "Independence / Self-Actualization",
+    "Developmental Levels": {
+      "Call": "A desire for purity, goodness, and simplicity",
+      "Level 1": "Childlike simplicity, naive, dependent, obedient, trusting, idyllic",
+      "Level 2": "Renewal, positive, reinventing, reframing, cleansing, reentering the Promised Land",
+      "Level 3": "An almost mystical sense of oneness, whereby Innocence comes from values and integrity, not outer experience; being, not doing",
+      "Shadow": "Denial, repression"
+    }
+  },
+  {
+    "Name": "The Explorer",
+    "Core Desire": "The freedom to find out who you are through exploring the world",
+    "Goal": "To experience a better, more authentic, more fulfilling life",
+    "Greatest Fear": "Getting trapped, conforming, inner emptiness, nonbeing",
+    "Strategy": "Journey, seek out and experience new things, escape from entrapment and boredom",
+    "Trap": "Aimless wandering, becoming a misfit",
+    "Gift/Virtue": "Autonomy, ambition, ability to be true to one's own soul",
+    "Motto": "Don't Fence Me In.",
+    "Motivational Axis Location": "Independence / Self-Actualization",
+    "Developmental Levels": {
+      "Call": "Alienation, dissatisfaction, restlessness, yearning, boredom",
+      "Level 1": "Hitting the open road, going out into nature, exploring the world",
+      "Level 2": "Seeking your own individuality, to individuate, to become fulfilled",
+      "Level 3": "Expressing individuality and uniqueness",
+      "Shadow": "Being so alienated, you cannot find any way to fit in"
+    }
+  },
+  {
+    "Name": "The Sage",
+    "Core Desire": "The discovery of truth",
+    "Goal": "To use intelligence and analysis to understand the world",
+    "Greatest Fear": "Being duped, misled; ignorance",
+    "Strategy": "Seek out information and knowledge; become self-reflective and understand thinking processes",
+    "Trap": "Can study issues forever and never act",
+    "Gift/Virtue": "Wisdom, intelligence",
+    "Motto": "The truth will set you free.",
+    "Motivational Axis Location": "Independence / Self-Actualization",
+    "Developmental Levels": {
+      "Call": "Confusion, doubt, deep desire to find the truth",
+      "Level 1": "Search for absolute truth, desire for objectivity, looking to experts",
+      "Level 2": "Skepticism, critical and innovative thinking, becoming an expert",
+      "Level 3": "Wisdom, confidence, mastery",
+      "Shadow": "Dogmatism, ivory tower, disconnection from reality"
+    }
+  },
+  {
+    "Name": "The Hero",
+    "Core Desire": "Prove one's worth through courageous and difficult action",
+    "Goal": "Exert mastery in a way that improves the world",
+    "Greatest Fear": "Weakness, vulnerability, 'wimping out'",
+    "Strategy": "Become as strong, competent, and powerful as you are capable of being",
+    "Trap": "Arrogance, developing a need for there always to be an enemy",
+    "Gift/Virtue": "Competence and courage",
+    "Motto": "Where there's a will, there's a way.",
+    "Motivational Axis Location": "Mastery / Risk",
+    "Developmental Levels": {
+      "Call": "The bully kicks sand in your face or someone tries to intimidate or abuse you; a challenge beckons; someone needs you to help defend him or her",
+      "Level 1": "The development of boundaries, competence, mastery, expressed through achievement, motivated or tested through competition",
+      "Level 2": "As with a soldier, doing your duty for your country, organization, community, or family",
+      "Level 3": "Using your strength, competence, and courage for something that makes a difference to you and to the world",
+      "Shadow": "Ruthlessness and obsessive need to win"
+    }
+  },
+  {
+    "Name": "The Outlaw",
+    "Core Desire": "Revenge or revolution",
+    "Goal": "To destroy what is not working (for the Outlaw or the society)",
+    "Greatest Fear": "Being powerless, trivialized, inconsequential",
+    "Strategy": "Disrupt, destroy, or shock",
+    "Trap": "To go over to the dark side, criminality",
+    "Gift/Virtue": "Outrageousness, radical freedom",
+    "Motto": "Rules are meant to be broken.",
+    "Motivational Axis Location": "Mastery / Risk",
+    "Developmental Levels": {
+      "Call": "Feeling powerless, angry, mistreated, under siege",
+      "Level 1": "Identifying as outsider, dissociating from the values of the group or society in a way that flies in the face of conventional behaviors and morality",
+      "Level 2": "Behaving in shocking or disruptive ways",
+      "Level 3": "Becoming a rebel or a revolutionary",
+      "Shadow": "Criminal or evil behavior"
+    }
+  },
+  {
+    "Name": "The Magician",
+    "Core Desire": "Knowledge of the fundamental laws of how the world or universe works",
+    "Goal": "Make dreams come true",
+    "Greatest Fear": "Unanticipated negative consequences",
+    "Strategy": "Develop vision and live it",
+    "Trap": "Becoming manipulative",
+    "Gift/Virtue": "Finding win-win outcomes",
+    "Motto": "It can happen!",
+    "Motivational Axis Location": "Mastery / Risk",
+    "Developmental Levels": {
+      "Call": "Hunches, extrasensory or synchronistic experiences",
+      "Level 1": "Magical moments and experiences of transformation",
+      "Level 2": "The experience of flow",
+      "Level 3": "Miracles, moving from vision to manifestation",
+      "Shadow": "Manipulation, sorcery"
+    }
+  },
+  {
+    "Name": "The Regular Guy/Gal",
+    "Core Desire": "Connection with others",
+    "Goal": "To belong, fit in",
+    "Greatest Fear": "Standing out, seeming to put on airs, and being exiled or rejected as a result",
+    "Strategy": "Develop ordinary solid virtues, the common touch, blend in",
+    "Trap": "Give up self to blend in, in exchange for only a superficial connection",
+    "Gift/Virtue": "Realism, empathy, lack of pretense",
+    "Motto": "All men and women are created equal.",
+    "Motivational Axis Location": "Belonging / Connection",
+    "Developmental Levels": {
+      "Call": "Loneliness, alienation",
+      "Level 1": "The orphan, feeling abandoned and alone, seeking affiliation",
+      "Level 2": "The joiner, learning to connect, fit in, accept help and friendship",
+      "Level 3": "The humanitarian, believing in the natural dignity of every person regardless of his or her abilities or circumstances",
+      "Shadow": "The victim who is willing to be abused rather than be alone, or the lynch-mob member, willing to go along with abuse in order to be one of the gang"
+    }
+  },
+  {
+    "Name": "The Lover",
+    "Core Desire": "Attain intimacy and experience sensual pleasure",
+    "Goal": "Being in a relationship with the people, the work, the experiences, the surroundings they love",
+    "Greatest Fear": "Being alone, a wallflower, unwanted, un-loved",
+    "Strategy": "Become more and more attractive-physically, emotionally, and in every other way",
+    "Trap": "Doing anything and everything to attract and please others, losing identity",
+    "Gift/Virtue": "Passion, gratitude, appreciation, commitment",
+    "Motto": "I only have eyes for you.",
+    "Motivational Axis Location": "Belonging / Connection",
+    "Developmental Levels": {
+      "Call": "Infatuation, seduction, falling in love (with a person, an idea, a cause, work, a product)",
+      "Level 1": "Seeking great sex or a great romance",
+      "Level 2": "Following your bliss and committing to whom and what you love",
+      "Level 3": "Spiritual love, self-acceptance, and the experience of ecstasy",
+      "Shadow": "Promiscuity, obsession, jealousy, envy, Puritanism"
+    }
+  },
+  {
+    "Name": "The Jester",
+    "Core Desire": "To live in the moment with full enjoyment",
+    "Goal": "To have a great time and lighten up the world",
+    "Greatest Fear": "Boredom or being boring",
+    "Strategy": "Play, make jokes, be funny",
+    "Trap": "Frittering away one's life",
+    "Gift/Virtue": "Joy",
+    "Motto": "If I can't dance, I don't want to be part of your revolution.",
+    "Motivational Axis Location": "Belonging / Connection",
+    "Developmental Levels": {
+      "Call": "Ennui, boredom",
+      "Level 1": "Life as a game, fun",
+      "Level 2": "Cleverness used to trick others, get out of trouble, and find ways around obstacles, transformation",
+      "Level 3": "Life experienced in the moment, one day at a time",
+      "Shadow": "Self-indulgence, irresponsibility, mean-spirited pranks"
+    }
+  },
+  {
+    "Name": "The Caregiver",
+    "Core Desire": "Protect people from harm",
+    "Goal": "To help others",
+    "Greatest Fear": "Selfishness, ingratitude",
+    "Strategy": "Do things for others",
+    "Trap": "Martyrdom of self, entrapment of others",
+    "Gift/Virtue": "Compassion, generosity",
+    "Motto": "Love your neighbor as yourself.",
+    "Motivational Axis Location": "Stability / Structure",
+    "Developmental Levels": {
+      "Call": "Seeing someone in need",
+      "Level 1": "Caring for and nurturing one's dependents",
+      "Level 2": "Balancing self-care with care for others",
+      "Level 3": "Altruism, concern for the larger world",
+      "Shadow": "Martyrdom, enabling, guilt-tripping"
+    }
+  },
+  {
+    "Name": "The Creator",
+    "Core Desire": "Create something of enduring value",
+    "Goal": "Give form to a vision",
+    "Greatest Fear": "Having a mediocre vision or execution",
+    "Strategy": "Develop artistic control and skill",
+    "Trap": "Perfectionism, miscreation",
+    "Gift/Virtue": "Creativity and imagination",
+    "Motto": "If it can be imagined, it can be created.",
+    "Motivational Axis Location": "Stability / Structure",
+    "Developmental Levels": {
+      "Call": "Daydreams, fantasies, flashes of inspiration",
+      "Level 1": "Being creative or innovative in imitative ways",
+      "Level 2": "Giving form to your own vision",
+      "Level 3": "Creating structures that influence culture and society",
+      "Shadow": "Overly dramatizing your life, living a soap opera"
+    }
+  },
+  {
+    "Name": "The Ruler",
+    "Core Desire": "Control",
+    "Goal": "Create a prosperous, successful family, company, or community",
+    "Greatest Fear": "Chaos, being overthrown",
+    "Strategy": "Exert leadership",
+    "Trap": "Being bossy, authoritarian",
+    "Gift/Virtue": "Responsibility, leadership",
+    "Motto": "Power isn't everything. It's the only thing.",
+    "Motivational Axis Location": "Stability / Structure",
+    "Developmental Levels": {
+      "Call": "Lack of resources, order, or harmony",
+      "Level 1": "Taking responsibility for the state of your own life",
+      "Level 2": "Exerting leadership in your family, group, organization, or workplace",
+      "Level 3": "Becoming a leader in your community, field, or society",
+      "Shadow": "Tyrannical or manipulative behaviors"
+    }
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "5baf44fa-0039-41f9-86cb-db16e995a433",
+  "doc_id": "System Architecture Guidelines 23b5b735d55380218305d5ffae2b289a",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "DNA Encoding: A Method for Authentic Creative Alignment",
+  "summary": "A robust system begins by precisely curating visionary creative sources, then deeply analyzing and codifying their emotional, visual, and narrative DNA. Structured encoding of these characteristics forms a 'semantic fingerprint' that guides all AI-generated output, ensuring innovation is anchored in authentic creative vision.",
+  "alignment_notes": [
+    "Abstracted domain-specific steps into a broader method of analysis and encoding.",
+    "Focused on principles of deep synthesis over surface imitation."
+  ],
+  "tokens": 43,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.150239",
+  "parent_hash": null
+}

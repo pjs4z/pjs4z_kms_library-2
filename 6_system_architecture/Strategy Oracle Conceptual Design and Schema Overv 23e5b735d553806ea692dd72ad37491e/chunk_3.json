@@ -1,0 +1,32 @@
+{
+  "chunk_id": "8f599caf-86db-425a-8cd4-332827493b3a",
+  "doc_id": "Strategy Oracle Conceptual Design and Schema Overv 23e5b735d553806ea692dd72ad37491e",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Schema for Individual Motivations and Goals",
+  "summary": "This schema segment formalizes the individual's aspirations, underlying drives, relevant personal attributes, and (optionally) reasoning styles. By capturing not just the 'what' (goals) but the 'why' (deep motivations such as mastery, autonomy, or recognition) and personal context (skills, values, constraints), the system produces personalized, sustainable strategic advice. This detailed modeling allows conflict detection and ensures guidance is aligned with both overt aims and core drivers.",
+  "alignment_notes": [
+    "Abstracted motivation schema to focus on explanatory, reasoning-rich representation.",
+    "Avoided specific psychological models or questionnaires as implementation details.",
+    "Clarified the interplay of goals, attributes, and motivations."
+  ],
+  "tokens": 65,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:57.117100",
+  "parent_hash": null
+}

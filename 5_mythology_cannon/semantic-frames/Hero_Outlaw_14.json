@@ -1,0 +1,86 @@
+[
+  {
+    "Archetype": "The Innocent Organization",
+    "Values": "Predictability, loyalty, basic wholesome values, doing things the 'right' way.",
+    "Culture Archetype": "Mom-and-Pop or Franchise model. Emphasizes consistency and clarity of roles. Employees are often obedient and value security over innovation. High reliance on shared principles.",
+    "Mission": "To provide a safe, predictable, and perfect experience (paradise) for customers and employees.",
+    "Shadow": "Denial of problems; repression of dissent; punishing those who acknowledge negative realities."
+  },
+  {
+    "Archetype": "The Explorer Organization",
+    "Values": "Individuality, freedom, innovation, authenticity.",
+    "Culture Archetype": "Decentralized, flat, and democratic. De-emphasizes rules and hierarchy. Values expertise over status. Workers are empowered and self-directed (e.g., 'Open Space' technology, virtual offices).",
+    "Mission": "To pioneer new territory and allow individuals to find and express their unique potential.",
+    "Shadow": "Anarchy; lack of cohesion; inability to work as a team."
+  },
+  {
+    "Archetype": "The Sage Organization",
+    "Values": "Expertise, truth, objectivity, continuous learning, academic freedom.",
+    "Culture Archetype": "Learning Organization (e.g., universities, labs). Decentralized governance based on expertise. Measured pace (study before action). Peer evaluation is preferred over administrative control.",
+    "Mission": "To discover and disseminate truth; to analyze and understand the world.",
+    "Shadow": "Ivory tower syndrome; dogmatism; studying issues forever without acting."
+  },
+  {
+    "Archetype": "The Hero Organization",
+    "Values": "Competence, mastery, courage, results, discipline, winning.",
+    "Culture Archetype": "The Team or Battalion (e.g., Military, Sales teams). High standards; competitive; 'up or out' performance pressure. coordinated action. Motivated by challenges and the 'enemy'.",
+    "Mission": "To achieve a specific goal, defeat a competitor, or solve a major social problem through disciplined action.",
+    "Shadow": "Burnout; ruthlessness; arrogance; seeing enemies where there are none."
+  },
+  {
+    "Archetype": "The Outlaw Organization",
+    "Values": "Revolution, disruption, iconoclasm, radical freedom.",
+    "Culture Archetype": "The Insurgency. Privileges nothing; willing to dismantle structures (re-engineering, zero-based budgeting). Identifies as the outsider fighting an oppressive establishment.",
+    "Mission": "To destroy what is not working; to liberate people from repression or stagnation.",
+    "Shadow": "Criminality; destructiveness for its own sake; cynicism."
+  },
+  {
+    "Archetype": "The Magician Organization",
+    "Values": "Transformation, vision, synchronicity, flexibility, consciousness.",
+    "Culture Archetype": "The Visionary Company. Structures are temporary and fluid; self-organizing teams. Relies on shared vision/values to hold it together ('chaordic'). Focuses on managing meaning and consciousness.",
+    "Mission": "To act as a catalyst for change; to turn visions into reality; to transform the industry or the world.",
+    "Shadow": "Manipulation; cult-like dynamics; disconnection from physical reality."
+  },
+  {
+    "Archetype": "The Regular Guy/Gal Organization",
+    "Values": "Egalitarianism, dignity of the common worker, lack of pretense, solidarity.",
+    "Culture Archetype": "The Union or Coop. Casual dress; managers blend in. Collaborative or democratic decision-making. Dislikes elitism or standing out. Focus on 'real' work.",
+    "Mission": "To provide connection and belonging; to serve the community in a practical, down-to-earth way.",
+    "Shadow": "Mediocrity; bureaucracy (leveling down); mob mentality against high achievers."
+  },
+  {
+    "Archetype": "The Lover Organization",
+    "Values": "Intimacy, beauty, passion, harmony, partnership.",
+    "Culture Archetype": "The Partnership. Collaborative and consensual decision-making. High attention to the emotional climate and aesthetics (elegant surroundings). Employees share feelings and personal lives.",
+    "Mission": "To create deep connections; to create experiences of beauty and sensory pleasure.",
+    "Shadow": "Jealousy; cliques; sexual harassment; paralysis due to need for total consensus."
+  },
+  {
+    "Archetype": "The Jester Organization",
+    "Values": "Fun, spontaneity, creativity, enjoyment.",
+    "Culture Archetype": "The Playground. Playful, high-energy, unconventional. Breaks rules to foster innovation (brainstorming). Uses humor to defuse tension. 'If I can't dance, I don't want to be part of your revolution.'",
+    "Mission": "To enjoy the process; to lighten up the world; to innovate through play.",
+    "Shadow": "Irresponsibility; inability to be serious when necessary; mean-spirited pranks."
+  },
+  {
+    "Archetype": "The Caregiver Organization",
+    "Values": "Altruism, service, support, consistency, safety.",
+    "Culture Archetype": "The Hospital or Non-Profit. Bureaucratic (to ensure no harm is done). Employees expected to sacrifice for the client/cause. Focus on quality service and anticipating needs.",
+    "Mission": "To help and protect others; to enable others to succeed or survive.",
+    "Shadow": "Martyrdom; burnout; enabling dependency; guilt-tripping employees."
+  },
+  {
+    "Archetype": "The Creator Organization",
+    "Values": "Self-expression, imagination, quality, aesthetic standards.",
+    "Culture Archetype": "The Artist's Collective. Autonomy is essential. Tolerance for eccentricity. Quality is more important than speed or cost. Dismantles structures to create new ones.",
+    "Mission": "To create something of enduring value; to realize a vision in material form.",
+    "Shadow": "Perfectionism; prima donna behavior; creating drama; endless revisions."
+  },
+  {
+    "Archetype": "The Ruler Organization",
+    "Values": "Control, stability, order, responsibility, status.",
+    "Culture Archetype": "The Hierarchy (e.g., Government, Insurance). Clear chain of command; heavy on policies and procedures. Checks and balances. Politics is a major activity. Clothes and offices signal power.",
+    "Mission": "To create order and prosperity; to set industry standards; to maintain stability.",
+    "Shadow": "Tyranny; bullying; excessive bureaucracy; inability to adapt quickly."
+  }
+]

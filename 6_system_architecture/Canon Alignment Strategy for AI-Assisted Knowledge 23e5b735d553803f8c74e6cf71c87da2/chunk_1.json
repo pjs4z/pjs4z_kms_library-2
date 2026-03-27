@@ -1,0 +1,31 @@
+{
+  "chunk_id": "65a3c1c2-9e11-41c5-9120-2d52ae17194a",
+  "doc_id": "Canon Alignment Strategy for AI-Assisted Knowledge 23e5b735d553803f8c74e6cf71c87da2",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Purpose of the Canon Alignment Strategy",
+  "summary": "This strategy establishes a structured, hierarchical knowledge system to prevent AI or team misalignment (drift) as the platform evolves. By enforcing a canonical source of truth and layered documentation, it ensures all design, content, and technical work remains in sync with the project's core mission and values.",
+  "alignment_notes": [
+    "Abstracted strategy intent: prevent drift by tightly coupling creative and operational work to an immutable core.",
+    "Clarifies how using AI to accelerate development does not come at the cost of strategic fidelity."
+  ],
+  "tokens": 47,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:52.531695",
+  "parent_hash": null
+}

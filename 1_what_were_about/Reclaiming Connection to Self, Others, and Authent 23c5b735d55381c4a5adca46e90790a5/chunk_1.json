@@ -1,0 +1,31 @@
+{
+  "chunk_id": "057e90e8-4d6c-4ac1-a3e2-193f05774b12",
+  "doc_id": "Reclaiming Connection to Self, Others, and Authent 23c5b735d55381c4a5adca46e90790a5",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Recovery as Reconnection: Foundational Philosophy",
+  "summary": "The Reset Order conceptualizes recovery not just as abstinence from substances, but as a holistic journey of reconnection—to self, to others, and to one’s authentic values. Disconnection is identified as the fertile ground for addiction and maladaptive behaviors, aligning with contemporary trauma and addiction scholarship (e.g., Dr. Maté, Johann Hari). The initiative aims to operationalize reconnection on multiple levels, positioning relational and internal restoration as core to successful recovery.",
+  "alignment_notes": [
+    "Distills core philosophical stance, highlighting disconnection vs. reconnection without referring to therapeutic implementation schemas.",
+    "Clarifies that the strategic intent is building deep, multi-dimensional connections, aligning with recognized authority in the field."
+  ],
+  "tokens": 69,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:43.518561",
+  "parent_hash": null
+}

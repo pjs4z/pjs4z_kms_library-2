@@ -1,0 +1,32 @@
+{
+  "chunk_id": "a35a788b-2d55-4aa9-a436-41cd5004f28d",
+  "doc_id": "Dopamine Recovery Journey Metrics Framework 21e5b735d55381238f90ea2d15a16cf9",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "High-Impact, Minimalist Recovery Metrics System",
+  "summary": "The Dopamine Recovery Journey Metrics Framework provides a streamlined, high-leverage metrics system for tracking progress through a structured 9-month program. Each month focuses on three primary transformations (cognitive, behavioral, emotional), with 1–2 targeted KPIs per area. The framework integrates subjective self-reports and objective data (e.g., wearables, app logs), all contributing to a composite Dopamine Resilience Score (DRS). Metrics and DRS visualization are embedded in an engaging, emotionally resonant dashboard and dynamically inform personalized feedback.",
+  "alignment_notes": [
+    "Abstracted away specific schema fields (columns, field names) to emphasize process and intent.",
+    "Preserved focus on blend of subjective and objective metrics and adaptive weightings over time.",
+    "Clarified that the DRS serves as a motivating, singular feedback artifact."
+  ],
+  "tokens": 74,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.006220",
+  "parent_hash": null
+}

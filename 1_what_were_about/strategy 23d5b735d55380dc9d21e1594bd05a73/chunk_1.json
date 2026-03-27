@@ -1,0 +1,31 @@
+{
+  "chunk_id": "f10bc872-a8b8-4a5c-8844-e0b083620b71",
+  "doc_id": "strategy 23d5b735d55380dc9d21e1594bd05a73",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Brand Positioning: Distinctive Identity and Market Relevance",
+  "summary": "Defines the unique value proposition and distinctiveness of the brand within its competitive landscape. Focuses on clarifying what sets the offering apart, addressing specific needs of the target audience, and building a compelling narrative that sustains long-term relevance. Emphasizes trust, authority, and emotional resonance as pillars of effective positioning.",
+  "alignment_notes": [
+    "Abstracted away from tactical branding schemas to focus on the strategic narrative layer.",
+    "Aligned with pragmatic and complexity theory lenses by ensuring adaptability and relevance as emergent properties."
+  ],
+  "tokens": 49,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:44.660614",
+  "parent_hash": null
+}

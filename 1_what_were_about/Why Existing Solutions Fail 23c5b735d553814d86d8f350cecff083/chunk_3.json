@@ -1,0 +1,32 @@
+{
+  "chunk_id": "f413f5c2-6ccf-4f8a-9760-5be093a92f3c",
+  "doc_id": "Why Existing Solutions Fail 23c5b735d553814d86d8f350cecff083",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Failure Patterns and the Justification for a New System",
+  "summary": "A recurring theme in failed recovery solutions is the absence of system-level thinking: reinforcing old identities, neglecting immediate and frequent reinforcement, and discounting the need for continuous, context-driven adaptation. Success requires empowering individuals with new identities, reliable short-cycle rewards, and adaptive recovery pathways that dynamically account for their unique neurochemical and psychosocial landscape. The Reset Order's justification is therefore rooted in its capacity to integrate what works from disparate domains into a coherent ecosystem capable of sustaining meaningful, personalized change.",
+  "alignment_notes": [
+    "Synthesized scattered failure observations into concise patterns shaping strategic design rationale.",
+    "Articulated alignment with core product goals—agency restoration, narrative renewal, and ongoing environmental adaptation.",
+    "Omitted implementation specifics, keeping focus on vision-level justification and strategic necessity."
+  ],
+  "tokens": 80,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:45.214533",
+  "parent_hash": null
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "bffb521c-83d5-430b-a8ce-dc0c1674ebfd",
+  "doc_id": "Designing the Coach Bear User Experience in Full “ 22c5b735d5538068bfbcf830241f1557",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Jobsian Design Language: Simplicity, Elegance, and Consistency",
+  "summary": "The entire application adheres to a design ethos inspired by Apple: minimal, purpose-driven visuals, high-quality narrative and iconography, micro-interactions for delight, and maximum clarity. Design choices center on a restricted color palette, premium type, and visual metaphors (e.g., throne iconography) that reinforce the narrative while ensuring usability and accessibility. The design system enforces brand consistency across in-app, web, and communications, contributing to a memorable and emotionally resonant user experience.",
+  "alignment_notes": [
+    "Removed low-level style guides, focusing on guiding design intent, metaphoric resonance, and user-centered rationale.",
+    "Explicit emphasis on narrative reinforcement and universal accessibility as Jobsian non-negotiables."
+  ],
+  "tokens": 69,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:57.890735",
+  "parent_hash": null
+}

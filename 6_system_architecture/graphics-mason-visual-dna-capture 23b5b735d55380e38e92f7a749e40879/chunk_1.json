@@ -1,0 +1,31 @@
+{
+  "chunk_id": "8890443c-9714-4151-a3f9-c5f6640a41be",
+  "doc_id": "graphics-mason-visual-dna-capture 23b5b735d55380e38e92f7a749e40879",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Purpose and Vision of GraphicsMason Engine",
+  "summary": "The GraphicsMason Engine is designed to systematically extract and encode the core visual, emotional, and symbolic DNA from carefully selected reference visuals inspired by Denis Villeneuve's films. By translating these rich aesthetic and emotional qualities into structured semantic schemas, the engine enables authentic, precise, and scalable reproduction of the original creative vision across AI-driven visual generation workflows.",
+  "alignment_notes": [
+    "Abstraction focused on engine purpose and its foundational grounding in authenticity and faithful style capture.",
+    "Omitted internal schema formats—prioritized high-level function, intent, and desired outcome."
+  ],
+  "tokens": 57,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.120461",
+  "parent_hash": null
+}

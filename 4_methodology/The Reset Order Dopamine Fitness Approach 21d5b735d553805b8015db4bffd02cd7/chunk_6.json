@@ -1,0 +1,31 @@
+{
+  "chunk_id": "7ba324b3-ec58-401d-8d87-80d5e3149e90",
+  "doc_id": "The Reset Order Dopamine Fitness Approach 21d5b735d553805b8015db4bffd02cd7",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Core Principles Underpinning Dopamine Recalibration",
+  "summary": "Key actionable principles are taught to guide behavior: Stimulation Budgeting (managing daily dopamine inputs), Craving as Compass (using urges as diagnostic guidance), Boredom Reps (building tolerance for non-stimulating moments), and Reward Rewiring (actively reinforcing healthy behaviors). These concepts scaffold members’ self-regulation and are designed to become enduring life skills beyond the program.",
+  "alignment_notes": [
+    "Semantically unified program rules into portable, principle-based abstractions.",
+    "Removed step-by-step instruction in favor of core intent and practice."
+  ],
+  "tokens": 52,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.284268",
+  "parent_hash": null
+}

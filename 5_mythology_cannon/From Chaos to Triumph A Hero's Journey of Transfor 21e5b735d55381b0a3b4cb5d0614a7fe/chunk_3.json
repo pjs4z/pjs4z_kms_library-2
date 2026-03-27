@@ -1,0 +1,31 @@
+{
+  "chunk_id": "1f4df741-23f1-4d6a-983d-666b17199539",
+  "doc_id": "From Chaos to Triumph A Hero's Journey of Transfor 21e5b735d55381b0a3b4cb5d0614a7fe",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Modular Iconography as Behavioral Feedback",
+  "summary": "Minimalistic icon sets and UI elements function as modular cues for behavioral progress and accountability, including energy, habits, milestones, and guidance. Each icon (e.g., energy gauge, habit streaks, bear guide) encapsulates a micro-narrative, guiding user behavior toward aspirational goals while maintaining approachability and clarity. This modularity allows for flexible UI integration across digital touchpoints and reinforces the journey metaphor at each user interaction.",
+  "alignment_notes": [
+    "Abstraction prioritizes modularity and symbolic function over specific visual details.",
+    "Semantic chunk highlights the multi-purpose nature of icons across contexts (dashboard, alerts, progress markers, etc.)."
+  ],
+  "tokens": 63,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.769427",
+  "parent_hash": null
+}

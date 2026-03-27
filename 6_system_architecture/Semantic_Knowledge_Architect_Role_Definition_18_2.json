@@ -1,0 +1,160 @@
+{
+  "resource_id": "KRR_Textbook_Canonical",
+  "logic_registry": [
+    {
+      "framework_name": "First-Order Logic (FOL)",
+      "chapter_ref": "2 & 3",
+      "core_thesis": "Knowledge consists of declarative sentences that classify the world into Objects, Relations, and Functions.",
+      "ontological_primitives": [
+        {
+          "name": "Constant",
+          "def": "A symbol representing a specific individual object."
+        },
+        {
+          "name": "Predicate",
+          "def": "A symbol representing a property or relationship."
+        },
+        {
+          "name": "Quantifier",
+          "def": "Logical operators (ForAll, Exists) defining scope."
+        }
+      ],
+      "inference_mechanisms": [
+        {
+          "name": "Entailment",
+          "logic": "KB |= alpha",
+          "heuristic": "Use when the Subject text provides explicit, factual axioms and you must derive implicit truths."
+        },
+        {
+          "name": "Resolution",
+          "logic": "Refutation-Complete Proof",
+          "heuristic": "Use to validate if a specific claim in the Subject text contradicts the established premises."
+        }
+      ]
+    },
+    {
+      "framework_name": "Frame Systems",
+      "chapter_ref": "8",
+      "core_thesis": "Reasoning is object-oriented; we recognize new situations by fitting them into stereotypical structures (Frames).",
+      "ontological_primitives": [
+        {
+          "name": "Generic Frame",
+          "def": "A class or category definition."
+        },
+        {
+          "name": "Individual Frame",
+          "def": "A specific instance of a class."
+        },
+        {
+          "name": "Slot",
+          "def": "An attribute bucket within a frame."
+        },
+        {
+          "name": "Filler",
+          "def": "The value inside a slot."
+        }
+      ],
+      "inference_mechanisms": [
+        {
+          "name": "Defeasible Inheritance",
+          "logic": "Child frames inherit Parent slots unless explicitly overridden.",
+          "heuristic": "Use when mapping taxonomies (e.g., Archetypes) where general rules apply but exceptions exist."
+        },
+        {
+          "name": "Procedural Attachment",
+          "logic": "IF-ADDED / IF-NEEDED",
+          "heuristic": "Use when the presence of one data point in the Subject text triggers the automatic calculation of another."
+        }
+      ]
+    },
+    {
+      "framework_name": "Description Logic (DL)",
+      "chapter_ref": "9",
+      "core_thesis": "Complex concepts are built from compositional definitions, allowing automatic classification and subsumption.",
+      "ontological_primitives": [
+        {
+          "name": "Concept",
+          "def": "Unary predicate describing a class of individuals (e.g., 'Hero')."
+        },
+        {
+          "name": "Role",
+          "def": "Binary relation between concepts (e.g., 'has_enemy')."
+        },
+        {
+          "name": "Constructor",
+          "def": "Operators like AND, OR, EXISTS that combine concepts."
+        }
+      ],
+      "inference_mechanisms": [
+        {
+          "name": "Subsumption",
+          "logic": "Concept D subsumes Concept C if all instances of C are necessarily instances of D.",
+          "heuristic": "Use to organize the Subject text into a strict hierarchy without user-defined links."
+        },
+        {
+          "name": "Normalization",
+          "logic": "Expanding definitions to compare structures.",
+          "heuristic": "Use to detect if two different terms in the Subject text actually refer to the same concept."
+        }
+      ]
+    },
+    {
+      "framework_name": "Default Reasoning (Non-Monotonic)",
+      "chapter_ref": "11",
+      "core_thesis": "In the absence of information to the contrary, it is rational to assume the typical case holds.",
+      "ontological_primitives": [
+        {
+          "name": "Default Rule",
+          "def": "A rule that applies if it is consistent with current knowledge (e.g., 'Birds fly')."
+        },
+        {
+          "name": "Extension",
+          "def": "A possible set of beliefs supported by the defaults."
+        }
+      ],
+      "inference_mechanisms": [
+        {
+          "name": "Closed-World Assumption (CWA)",
+          "logic": "If a fact is not known to be true, assume it is false.",
+          "heuristic": "Use when the Subject text acts as a complete database (e.g., a flight guide) to infer what is NOT possible."
+        },
+        {
+          "name": "Circumscription",
+          "logic": "Minimize abnormality; assume objects are normal unless proven otherwise.",
+          "heuristic": "Use when parsing narrative rules where characters act typically unless specified as exceptions."
+        }
+      ]
+    },
+    {
+      "framework_name": "Situation Calculus",
+      "chapter_ref": "14",
+      "core_thesis": "Reasoning about change requires representing the world as a sequence of situations linked by actions.",
+      "ontological_primitives": [
+        {
+          "name": "Situation",
+          "def": "A snapshot of the world history."
+        },
+        {
+          "name": "Action",
+          "def": "A transition function moving the world from S(t) to S(t+1)."
+        },
+        {
+          "name": "Fluent",
+          "def": "A predicate that changes value over time (e.g., 'is_holding_weapon')."
+        }
+      ],
+      "inference_mechanisms": [
+        {
+          "name": "Projection",
+          "logic": "Predicting the state of the world after a sequence of actions.",
+          "heuristic": "Use when the Subject text describes a narrative arc or a process (e.g., The Hero's Journey steps)."
+        },
+        {
+          "name": "Successor State Axioms",
+          "logic": "F(do(a,s)) <-> (Action a made F true) OR (F was true AND a didn't make F false).",
+          "heuristic": "Use to solve the Frame Problem: explaining what stays the same when an action occurs."
+        }
+      ]
+    }
+  ]
+}

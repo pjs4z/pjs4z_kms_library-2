@@ -1,0 +1,31 @@
+{
+  "chunk_id": "90d61fa3-c2af-4502-a402-1f04525e7f0a",
+  "doc_id": "typography 23d5b735d5538070a5dffc6e7aabc1d0",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Lato: Clear UI and Instructional Text",
+  "summary": "Lato is the primary sans-serif font for interface elements, button labels, instructional copy, and explanatory or technical content. Its neutral, humanist design ensures legibility at small sizes, supporting clarity over stylization in functional text contexts. Used especially for user flow elements where approachability and ease of reading are crucial.",
+  "alignment_notes": [
+    "Summarized Lato's role as ensuring accessibility and unobtrusive clarity.",
+    "Contextualized Lato as default for UI/utility text where personality should recede behind functionality."
+  ],
+  "tokens": 49,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:49.057725",
+  "parent_hash": null
+}

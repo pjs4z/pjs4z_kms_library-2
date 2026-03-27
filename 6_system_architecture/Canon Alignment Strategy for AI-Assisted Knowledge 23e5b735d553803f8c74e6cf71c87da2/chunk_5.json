@@ -1,0 +1,31 @@
+{
+  "chunk_id": "96f6c3dc-99f8-472d-b48e-65d82458424d",
+  "doc_id": "Canon Alignment Strategy for AI-Assisted Knowledge 23e5b735d553803f8c74e6cf71c87da2",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Reference-Driven Creative System",
+  "summary": "Creative and persona-driven content is always sourced or inspired by explicit references (e.g., books, research). These reference-based knowledge blocks are versioned and mapped to both their creative source and applicable canon principles, ensuring that creativity is constrained, traceable, and easily updated if upstream references change.",
+  "alignment_notes": [
+    "Clarifies that creative latitude is bounded and documented.",
+    "Specifies how creative content can evolve independently without risking foundational drift."
+  ],
+  "tokens": 45,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:52.534496",
+  "parent_hash": null
+}

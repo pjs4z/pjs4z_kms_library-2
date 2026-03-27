@@ -1,0 +1,31 @@
+{
+  "chunk_id": "2c5b1530-7b26-479f-b4ab-132653389b90",
+  "doc_id": "The Reset Order AI Coaching System Architecture (C 23c5b735d55380b4b62ed91f1736dc4a",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Semantic User Profile: Data Foundation For Adaptive Guidance",
+  "summary": "A comprehensive, semantically structured user profile serves as the core state vector from which user context, journey stage, and motivational signals are derived. The Recovery Engine interprets changes within this profile into abstract narrative states and themes, continuously situating the user within the journey to inform precise guidance and conversation flow.",
+  "alignment_notes": [
+    "Condensed schema to highlight the strategic function: enabling nuanced, context-informed narrative decisions.",
+    "Maintains explicit separation of ‘raw data’ (profile) from ‘interpreted meaning’ (Prime Directive)."
+  ],
+  "tokens": 51,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:04.767520",
+  "parent_hash": null
+}

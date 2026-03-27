@@ -1,0 +1,32 @@
+{
+  "chunk_id": "f7d73cdb-2638-4632-a60a-30feee993b43",
+  "doc_id": "Strategy Oracle Conceptual Design and Schema Overv 23e5b735d553806ea692dd72ad37491e",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Environmental Context: Organizational Structures and Constraints",
+  "summary": "The context schema encompasses organizational goals, structures, policies, and cultural norms, treating the organization and broader environment as constraints and opportunities for the individual's actions. By modeling formal rules (like promotion policies), informal cultural attributes, and external factors (like market trends), the Oracle ensures advice is grounded in the actual landscape. The individual is linked to this context to precisely map strategic feasibility and alignment.",
+  "alignment_notes": [
+    "Retained emphasis on comprehensive, multi-level context modeling.",
+    "Avoided detailed entity or attribute lists; focused on the matter of treating context as structured data.",
+    "Made explicit the design rationale of capturing both formal and informal rules."
+  ],
+  "tokens": 65,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:57.117494",
+  "parent_hash": null
+}

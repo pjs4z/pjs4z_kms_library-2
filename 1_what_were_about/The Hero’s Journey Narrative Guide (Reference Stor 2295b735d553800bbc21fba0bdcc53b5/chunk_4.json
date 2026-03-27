@@ -1,0 +1,31 @@
+{
+  "chunk_id": "bc92da1e-48f8-464a-af0d-251f44aae624",
+  "doc_id": "The Hero’s Journey Narrative Guide (Reference Stor 2295b735d553800bbc21fba0bdcc53b5",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Voice: Poetic Gravitas Meets No-Nonsense Clarity",
+  "summary": "The Reset Order’s voice is a fusion of poetic rhythm and incisive directness—channeling a battle-hardened mentor with unwavering belief in the protagonist. Language is concrete, emotionally honest, and directly challenges the reader’s agency and dignity. Dialogue and text use sharp visuals, powerful metaphors (sparingly), and short, rhythmic declarations to ground the mythic arc in tangible reality. Respect, emotional resonance, and tough-love encouragement are central to audience trust and engagement.",
+  "alignment_notes": [
+    "Clearly separates voice guidelines from narrative flow—prioritizing actionable style directives.",
+    "Omits granular implementation but preserves principles for downstream integration."
+  ],
+  "tokens": 69,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:53.252152",
+  "parent_hash": null
+}

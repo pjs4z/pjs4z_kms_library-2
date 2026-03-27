@@ -1,0 +1,31 @@
+{
+  "chunk_id": "8f68457a-2cda-4397-9906-04aa2cdad8c7",
+  "doc_id": "The Rise and Fall of the Golden Child A Journey Th 21e5b735d55381d09570e77c85b419f9",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Crisis, Intervention, and Mythic Turning Point",
+  "summary": "At rock bottom, the protagonist reaches a nadir in a bleak urban setting, symbolizing despair and disconnection from self and family. This lowest moment triggers an otherworldly intervention—a magical-realistic encounter with Coach_Bear representing external wisdom, paternal guidance, and the spark required for change. This interaction catalyzes a mythic vision: the protagonist stands before a ruined Volt-Gold throne, a metaphor for lost ambition and the enduring possibility of reclamation.",
+  "alignment_notes": [
+    "Integrates multiple visual scenes into a single thematic climax for clarity and emphasis.",
+    "Transition from gritty realism to mythic symbolism is highlighted as a pivot in the narrative arc."
+  ],
+  "tokens": 68,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.114479",
+  "parent_hash": null
+}

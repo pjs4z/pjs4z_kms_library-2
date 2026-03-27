@@ -1,0 +1,31 @@
+{
+  "chunk_id": "10357d2c-4f46-4933-baac-94a21ef988e7",
+  "doc_id": "The Reset Method of Pavlovian Retraining 23c5b735d553811caa1dc007b429f36d",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Pavlovian Retraining as Core Recovery Architecture",
+  "summary": "Reset employs a systematic process of Pavlovian retraining, focusing on reconditioning the brain's response to addiction cues rather than demanding avoidance. Leveraging exposure, cognitive-behavioral principles, and neuroscience, the approach confronts triggers to actively rewire learned associations, replacing old reward cycles with adaptive behaviors.",
+  "alignment_notes": [
+    "Abstracted methodology to core process of reconditioning, deliberately omitting detailed mention of specific schema elements or clinical jargon.",
+    "Framed the philosophy as a proactive alternative to traditional avoidance-based treatment models."
+  ],
+  "tokens": 43,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.512486",
+  "parent_hash": null
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "713fb69b-06bf-48db-ab7a-06db2e52472b",
+  "doc_id": "Persona-Aligned Coaching Pipeline Reference-Driven 23c5b735d55380a7aacbe8004e67b137",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Cross-Modal Alignment: Extension to Visuals (GraphicsMason Engine)",
+  "summary": "The same reference-driven, schema-anchored approach is expanding beyond text to visuals. A 'Visual DNA Schema' formalizes compositional style and thematic attributes from curated visual references. The GraphicsMason engine ensures that generated or selected visuals harmonize with the textual persona, producing a unified, immersive product experience where graphical elements reinforce narrative tone and character.",
+  "alignment_notes": [
+    "Abstracted visual schema parallels, focusing on philosophical/architectural coherence.",
+    "Unified narrative and visual alignment as a hallmark of product integrity."
+  ],
+  "tokens": 53,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:56.661177",
+  "parent_hash": null
+}

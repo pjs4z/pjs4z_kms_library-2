@@ -1,0 +1,32 @@
+{
+  "chunk_id": "6bf08e49-ad7d-4dcf-b01c-cea04e60676c",
+  "doc_id": "Dopamine Recovery Journey Metrics Framework 21e5b735d55381238f90ea2d15a16cf9",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Dopamine Resilience Score (DRS): Calculation & Visualization",
+  "summary": "All tracked metrics contribute to the Dopamine Resilience Score, a composite resilience/freedom index updated daily and monthly. DRS weights are shifted dynamically according to program phase, maintaining relevance and focus. The DRS is displayed as a simple, intuitive gauge and trend indicator, enabling both user self-assessment and AI-driven adaptive coaching.",
+  "alignment_notes": [
+    "Abstracted from formulaic schema to focus on weighted, phase-shifting composite calculation logic.",
+    "Clarified the DRS as the core, operationalized artifact for feedback and intervention.",
+    "Omitted precise calculation tables, focusing on principles of adaptivity and clarity."
+  ],
+  "tokens": 50,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.008855",
+  "parent_hash": null
+}

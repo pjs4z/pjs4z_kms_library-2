@@ -1,0 +1,31 @@
+{
+  "chunk_id": "6ad87901-204f-4f64-92ed-11d4ba945cb1",
+  "doc_id": "The Secret Sauce – Emotional Immersion Meets Sover 23c5b735d5538111a821e511c4ef7670",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "A New Paradigm: Narrative-Driven Digital Healing",
+  "summary": "The Reset Order defines a unique category blending personal coaching, interactive storytelling, AI companionship, and community. This approach not only drives clinically valuable behavior change but catalyzes a transformation in identity—from patient to sovereign hero. The system aims for profound shifts in self-perception and enduring change, leveraging every layer toward meaningful recovery.",
+  "alignment_notes": [
+    "Synthesizes defining characteristics without implementation detail.",
+    "Highlights the overarching goal of identity transformation."
+  ],
+  "tokens": 52,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.262012",
+  "parent_hash": null
+}

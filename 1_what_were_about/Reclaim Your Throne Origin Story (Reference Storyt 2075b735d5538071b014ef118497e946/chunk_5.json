@@ -1,0 +1,31 @@
+{
+  "chunk_id": "45ea19f8-ae05-432e-8882-e88e288cd70b",
+  "doc_id": "Reclaim Your Throne Origin Story (Reference Storyt 2075b735d5538071b014ef118497e946",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "The Vision of the Throne and Renewal of Agency",
+  "summary": "The encounter with Coach Bear yields a vision: the protagonist's abandoned throne, representing innate purpose and identity, still stands amid ruins. The lesson is not about guaranteed victory, but reclaiming the right to struggle, to pursue agency, and to accept the support of allies, including self-compassion.",
+  "alignment_notes": [
+    "Extracted the throne as a metaphor for authentic self and life mission.",
+    "Abstracted away magical realism specifics, focusing on universal restoration of agency and hope."
+  ],
+  "tokens": 46,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.977103",
+  "parent_hash": null
+}

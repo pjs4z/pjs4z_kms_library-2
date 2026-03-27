@@ -1,0 +1,31 @@
+{
+  "chunk_id": "3cf36698-b3ad-4a3d-bb32-488ce57fe970",
+  "doc_id": "graphics-mason-visual-dna-capture 23b5b735d55380e38e92f7a749e40879",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Practical Summary of the GraphicsMason Process",
+  "summary": "1. Select and curate visionary references. 2. Analyze and encode visual DNA. 3. Embed and index semantically. 4. Use DNA traits to prompt accurate, aligned AI visual generation. 5. Iterate and refine for ongoing authenticity.",
+  "alignment_notes": [
+    "Succinctly recapped the end-to-end process, omitting instruction-level specifics for accessibility.",
+    "Ensured logical continuity with earlier blocks, expressing the entire workflow in a concise manner."
+  ],
+  "tokens": 35,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.122896",
+  "parent_hash": null
+}

@@ -1,0 +1,32 @@
+{
+  "chunk_id": "03541d48-269e-458c-af82-8702649e070b",
+  "doc_id": "From Despair to Sovereignty The Journey of Reclaim 21e5b735d55381f5bfcec7587eb430a7",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Symbolic Imagery as Emblems of Transition",
+  "summary": "Each cinematic visual prompt functions as a mythic emblem, mapping protagonist psychology—lecture halls for pride and promise, claustrophobic chaos for decline, rain-soaked alleys and ruined thrones for despair and transformation, and domestic resurrection for fragile hope. The recurring visual motifs—golden light, Forge-Orange, Phoenix-Red, shadows—embody shifts in mood, agency, and spiritual temperature, visually supporting the core recovery narrative.",
+  "alignment_notes": [
+    "Purposefully aggregates the progression and function of imagery without granular visual metadata.",
+    "Highlights the narrative function of trademark colors and motifs, reinforcing continuity and brand alignment.",
+    "Frames scene selection as mechanisms for signaling psychological and narrative transitions."
+  ],
+  "tokens": 57,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:45.629175",
+  "parent_hash": null
+}

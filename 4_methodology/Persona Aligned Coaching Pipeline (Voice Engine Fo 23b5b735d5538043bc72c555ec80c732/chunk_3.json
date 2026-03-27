@@ -1,0 +1,31 @@
+{
+  "chunk_id": "801213a7-973a-47e8-977d-3589178fa101",
+  "doc_id": "Persona Aligned Coaching Pipeline (Voice Engine Fo 23b5b735d5538043bc72c555ec80c732",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Stage 2: Semantic Codification and Embedding",
+  "summary": "The annotated voice chunks are further distilled to create a persona profile summarizing stylistic traits and high-leverage usage scenarios. Each chunk is embedded into a semantic vector database, enabling contextually relevant retrieval via similarity search. The persona profile links descriptive data to stored chunk embeddings, establishing a robust mapping between style definition and actionable content.",
+  "alignment_notes": [
+    "Details of vectorization and DB technologies generalized in favor of high-level process clarity.",
+    "Highlights the separation of descriptive identity from storage mechanics."
+  ],
+  "tokens": 55,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.201827",
+  "parent_hash": null
+}

@@ -1,0 +1,32 @@
+{
+  "chunk_id": "4bacd5c9-3620-421c-ae00-22fa53b0c5cf",
+  "doc_id": "Strategy Oracle Conceptual Design and Schema Overv 23e5b735d553806ea692dd72ad37491e",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Semantic ETL Pipelines for Schema Integration",
+  "summary": "The ETL pipeline architecture systematically extracts, transforms, and aligns heterogeneous data sources—ranging from individual input to corporate documents—into the unified schema. Emphasis is placed on semantic mapping (not just structural transformation), reconciling diverse input into a coherent, queryable knowledge base. Key facets include processing personal goal statements, extracting context from unstructured organizational texts, integrating relevant external data, and structuring case histories to inform reasoning.",
+  "alignment_notes": [
+    "Abstracted ETL details up to high-level methodology.",
+    "Emphasized semantic alignment as the core of transformation.",
+    "Ensured the flow supports future extensibility (e.g., new sources, new case data)."
+  ],
+  "tokens": 64,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:57.118096",
+  "parent_hash": null
+}

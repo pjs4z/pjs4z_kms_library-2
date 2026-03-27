@@ -1,0 +1,31 @@
+{
+  "chunk_id": "f5d49dd7-2a02-4244-9f8f-44f6266ab4aa",
+  "doc_id": "Canon Alignment Strategy for AI-Assisted Knowledge 23e5b735d553803f8c74e6cf71c87da2",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Layer 0: Root Canonical Knowledge",
+  "summary": "Defines the non-negotiable, permanent truths that underlie the project: mission, definitions, philosophical stance on addiction/recovery, solution pillars, definition of recovery, and commitment to AI-empowered, emotionally intelligent support. All other elements derive from and must align with these statements.",
+  "alignment_notes": [
+    "Distills the canonical statements into a model for invariance.",
+    "Abstracts concrete wording to principle-driven intent."
+  ],
+  "tokens": 38,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:52.534128",
+  "parent_hash": null
+}

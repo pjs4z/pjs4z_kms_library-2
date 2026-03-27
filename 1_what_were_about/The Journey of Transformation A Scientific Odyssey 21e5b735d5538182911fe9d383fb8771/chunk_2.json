@@ -1,0 +1,32 @@
+{
+  "chunk_id": "13f4d8e7-4638-4ec8-8f4f-a57f8095e972",
+  "doc_id": "The Journey of Transformation A Scientific Odyssey 21e5b735d5538182911fe9d383fb8771",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Cinematic and Brand Identity Integration",
+  "summary": "Visual storytelling leverages a consistent cinematic language inspired by gritty realism (Villeneuve style) and a defined color logic (Forge-Orange, Phoenix-Red, Volt-Gold) to create emotional resonance. Scenes are carefully constructed to symbolize psychological states, social context, and transformation milestones. The aesthetic also reinforces the trauma-informed philosophy by presenting hardship and growth with authenticity rather than glamorization. Through repetition of key visual and atmospheric elements, the brand’s logic and trauma lens are seamlessly embedded into content delivery.",
+  "alignment_notes": [
+    "Abstracted individual prompt design details into a holistic statement about narrative and visual synthesis.",
+    "Brand accent logic and psychological color cues are described at an architectural level, not as implementation specifics.",
+    "Focused on semantic fusion of style and substance, not art direction mechanics."
+  ],
+  "tokens": 75,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.897609",
+  "parent_hash": null
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "94e8277f-305c-4a41-b576-6f2d767399f1",
+  "doc_id": "values 23c5b735d55381f1a3e9df3a53def07c",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Every Struggle Counts; Radical Empathy",
+  "summary": "All pain, regardless of size or context, is respected and never minimized. The Reset Order operates a non-hierarchical approach to struggle, fostering a culture where everyone feels validated and safe to share. Individual battles are always honored as epic quests, cultivating humility, belonging, and shared purpose.",
+  "alignment_notes": [
+    "Elevates inclusivity and empathy as operational, not rhetorical, values.",
+    "Refutes comparative suffering or judgment."
+  ],
+  "tokens": 46,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.284540",
+  "parent_hash": null
+}

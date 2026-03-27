@@ -1,0 +1,32 @@
+{
+  "chunk_id": "513a99a6-0efb-4c2e-9a0d-05adb4e87c7d",
+  "doc_id": "Reimagining Addiction A Human, Learned Behavior –  22c5b735d553802682c4d5f3c9ebbb73",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Root Cause: Pain Avoidance and Coping",
+  "summary": "Positions addiction as fundamentally a maladaptive coping strategy driven by the universal human instinct to avoid pain and suffering—emotional, psychological, or social. Emphasizes that addictive behaviors initially serve a perceived need for relief and are not moral failings. Highlights the role of trauma, shame, and stigma in perpetuating the cycle.",
+  "alignment_notes": [
+    "Frames addiction as relatable human coping, not 'otherness.'",
+    "Centers approach in compassion and destigmatization.",
+    "Links pain and environment to habit acquisition."
+  ],
+  "tokens": 50,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:56.150046",
+  "parent_hash": null
+}

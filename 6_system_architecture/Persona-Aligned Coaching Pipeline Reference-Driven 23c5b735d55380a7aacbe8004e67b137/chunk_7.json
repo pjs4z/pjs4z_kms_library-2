@@ -1,0 +1,31 @@
+{
+  "chunk_id": "2b946d80-01de-4651-897b-89ca9d6399b3",
+  "doc_id": "Persona-Aligned Coaching Pipeline Reference-Driven 23c5b735d55380a7aacbe8004e67b137",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Reference-Driven Fidelity: Systemic Benefits and User Impact",
+  "summary": "Grounding personas in rich, vetted references ensures AI outputs remain authentic, distinctive, and safe from generic or potentially inappropriate responses. The structured methodology fosters trust, deepens user engagement, and guarantees alignment across design, development, and content teams. This scalable approach easily propagates to additional personas, features, and modalities.",
+  "alignment_notes": [
+    "Emphasized strategic advantages and impact on end-user experience.",
+    "Streamlined reasoning for schema-driven reference use as an anti-drift safeguard."
+  ],
+  "tokens": 48,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:56.660904",
+  "parent_hash": null
+}

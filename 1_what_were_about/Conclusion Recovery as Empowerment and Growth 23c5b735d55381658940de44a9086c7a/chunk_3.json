@@ -1,0 +1,33 @@
+{
+  "chunk_id": "f9e407d2-0e20-4642-9cc8-742341c6f529",
+  "doc_id": "Conclusion Recovery as Empowerment and Growth 23c5b735d55381658940de44a9086c7a",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Foundational Canon: Hope, Science, and Compassion",
+  "summary": "At its core, the framework calls for unwavering optimism and a faith in every person’s inherent capacity for change. The strategy is to guide individuals through recovery with a blend of scientific rigor and deep compassion, using evidence-based tools tailored to strengthen agency, address root causes, and foster personal development. The ultimate goal is not mere abstinence, but the flourishing of the individual—achieving self-mastery, connection, and purpose beyond addiction.",
+  "alignment_notes": [
+    "Aligned with pragmatic and optimistic views—eschewing fatalism in favor of data and empowerment.",
+    "Abstracted specifics of intervention, focusing instead on the philosophical foundation: hope, agency, and human potential.",
+    "Maintained alignment by connecting all support mechanisms to empowerment and positive growth as primary outcomes.",
+    "Clarified strategic intent: to guide, not coerce; to support scientifically, not ideologically."
+  ],
+  "tokens": 69,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:47.751823",
+  "parent_hash": null
+}

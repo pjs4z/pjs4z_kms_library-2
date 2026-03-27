@@ -1,0 +1,85 @@
+[
+  {
+    "Category": "Salty Snacks",
+    "Primal Meaning": "Antidote to boredom; testing limits; breaking routine; 'letting go'.",
+    "Functional Benefit": "Stimulate senses; spice things up; active chewing/crunching (release tension).",
+    "Gender Energy": "Masculine (Angular, dry, hard, loud, 'break the rules')",
+    "Associated Archetypes": [
+      "Outlaw",
+      "Explorer",
+      "Jester"
+    ]
+  },
+  {
+    "Category": "Ice Cream",
+    "Primal Meaning": "Comfort; reward; love; sensuality.",
+    "Functional Benefit": "Soothes; coats; lingers; savoring; sweet/creamy.",
+    "Gender Energy": "Feminine (Rounded, soft, wet, quiet, 'cherish the moment')",
+    "Associated Archetypes": [
+      "Lover",
+      "Innocent",
+      "Caregiver"
+    ]
+  },
+  {
+    "Category": "Automobiles",
+    "Primal Meaning": "Rite of passage to adulthood; Mastery (The Trusty Steed) vs. Intimacy/Safety (The Enclosed Carriage/Carcooning).",
+    "Functional Benefit": "Mobility; autonomy; protection.",
+    "Gender Energy": "Predominantly Masculine (Mastery/Control), though 'Carcooning' introduces feminine/relational energy.",
+    "Associated Archetypes": [
+      "Hero",
+      "Explorer",
+      "Caregiver",
+      "Ruler"
+    ]
+  },
+  {
+    "Category": "Beer",
+    "Primal Meaning": "The 'Third Place'; a leveling ground where everyone is equal and life is easy; 'Riggins's World'.",
+    "Functional Benefit": "Social lubricant; relaxation.",
+    "Gender Energy": "Masculine (Elemental maleness; absence of civilized pretense).",
+    "Associated Archetypes": [
+      "Jester",
+      "Regular Guy/Gal"
+    ]
+  },
+  {
+    "Category": "Colleges and Universities",
+    "Primal Meaning": "The pursuit of truth and wisdom.",
+    "Functional Benefit": "Education; credentialing.",
+    "Gender Energy": "Neutral",
+    "Associated Archetypes": [
+      "Sage"
+    ]
+  },
+  {
+    "Category": "Bread",
+    "Primal Meaning": "The Staff of Life; sustenance.",
+    "Functional Benefit": "Nourishment; sensory indulgence (texture/density).",
+    "Gender Energy": "Neutral (though associated with domestic creativity)",
+    "Associated Archetypes": [
+      "Caregiver",
+      "Lover"
+    ]
+  },
+  {
+    "Category": "Banking/Investing",
+    "Primal Meaning": "Containing the Minotaur (Safe storage of potential energy/power). For upscale: Freedom/Control. For middle-class: Security/Affiliation.",
+    "Functional Benefit": "Financial management; capital growth.",
+    "Gender Energy": "Masculine (Associated with the Bull/Virility/Power)",
+    "Associated Archetypes": [
+      "Ruler",
+      "Explorer",
+      "Caregiver"
+    ]
+  },
+  {
+    "Category": "Laundry/Cleansing",
+    "Primal Meaning": "Renewal; removal of sin/shame; restoration of purity.",
+    "Functional Benefit": "Hygiene; cleanliness.",
+    "Gender Energy": "Neutral (Historically associated with female/mother)",
+    "Associated Archetypes": [
+      "Innocent"
+    ]
+  }
+]

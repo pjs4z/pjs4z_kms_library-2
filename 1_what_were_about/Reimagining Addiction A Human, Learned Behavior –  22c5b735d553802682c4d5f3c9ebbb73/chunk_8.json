@@ -1,0 +1,32 @@
+{
+  "chunk_id": "8c3091dc-9ccd-46d1-90ff-e1fd304bc1ad",
+  "doc_id": "Reimagining Addiction A Human, Learned Behavior –  22c5b735d553802682c4d5f3c9ebbb73",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Motivation and Emotion as Catalysts for Change",
+  "summary": "Emphasizes that emotional engagement and motivation—more than knowledge—drive sustainable recovery. Recovery is catalyzed by connecting individuals to personal meaning, positive reinforcement, and emotionally resonant reasons to change, using coaching, peer support, and motivational tools to build intrinsic motivation and self-efficacy.",
+  "alignment_notes": [
+    "Centers emotional drivers and meaningful engagement.",
+    "Separates external advice from internalized, self-generated motivation.",
+    "Links neuroscience to practical interventions."
+  ],
+  "tokens": 40,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:56.151147",
+  "parent_hash": null
+}

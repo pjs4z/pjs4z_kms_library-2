@@ -1,0 +1,31 @@
+{
+  "chunk_id": "ef1dc37e-4d67-4968-8792-fd6021fdb16d",
+  "doc_id": "The Reset Order Dopamine Fitness Approach 21d5b735d553805b8015db4bffd02cd7",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Restoring Reward Sensitivity and Agency",
+  "summary": "A central goal is to reset the brain’s sensitivity to natural rewards, thus reviving intrinsic motivation and personal agency. The program uses abstinence streaks, micro-rewards, and cognitive reframing of cravings as opportunities for growth. Success is measured by the member’s gradual shift from external validation to authentic, self-driven engagement with life, culminating in restored behavioral sovereignty.",
+  "alignment_notes": [
+    "Abstracted psychological outcome (reward sensitivity) from concrete app mechanics.",
+    "Clarified focus on agency restoration as core strategic intent."
+  ],
+  "tokens": 56,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.283067",
+  "parent_hash": null
+}

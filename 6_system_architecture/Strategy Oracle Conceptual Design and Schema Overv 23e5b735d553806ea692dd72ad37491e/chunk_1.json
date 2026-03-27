@@ -1,0 +1,32 @@
+{
+  "chunk_id": "cc8549e6-496b-443a-9c87-1a102ab2acc8",
+  "doc_id": "Strategy Oracle Conceptual Design and Schema Overv 23e5b735d553806ea692dd72ad37491e",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Human-Centered Strategy Advisory System",
+  "summary": "Strategy Oracle is designed as a personal advisory engine, focusing on helping individuals achieve their goals by accounting for their motivations and the surrounding organizational and environmental context. Unlike typical strategy tools emphasizing organizational objectives, this system makes the individual's needs primary, recognizing that real-world constraints and social dynamics shape choices. Personal strategy advice is thus both aspirational and grounded in environmental feasibility.",
+  "alignment_notes": [
+    "Emphasized the individual-over-organization design philosophy.",
+    "Abstracted out references to specific behavioral theories and kept the focus on practical constraint-aware advisory.",
+    "Maintained overall intent and rationale; omitted detailed quotes and secondary sources."
+  ],
+  "tokens": 63,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:57.115811",
+  "parent_hash": null
+}

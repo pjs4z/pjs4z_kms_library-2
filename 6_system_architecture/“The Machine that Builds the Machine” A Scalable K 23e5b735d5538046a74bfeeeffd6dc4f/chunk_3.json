@@ -1,0 +1,31 @@
+{
+  "chunk_id": "4e782e42-71a2-45a3-a22f-d14148d39b9a",
+  "doc_id": "“The Machine that Builds the Machine” A Scalable K 23e5b735d5538046a74bfeeeffd6dc4f",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Translating DNA to Strategy—The Strategy Engine Layer",
+  "summary": "Strategic and product decisions are directly informed by the semantic DNA, rigorously questioned for assumptions and blind spots via dynamic reasoning pipelines like SocraticOracle. Strategic clarity emerges from recursive questioning, ensuring each choice is deeply reasoned and contextually grounded.",
+  "alignment_notes": [
+    "Abstraction foregrounds process (semantic reflection, questioning) over specific tooling.",
+    "Intended to clarify strategy-to-DNA linkage and ongoing interrogation of bias."
+  ],
+  "tokens": 39,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.992730",
+  "parent_hash": null
+}

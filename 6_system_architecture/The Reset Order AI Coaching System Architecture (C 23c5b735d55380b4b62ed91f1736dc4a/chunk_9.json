@@ -1,0 +1,31 @@
+{
+  "chunk_id": "2f9bf3fc-3ccf-403b-9cc0-a14b7fc5e338",
+  "doc_id": "The Reset Order AI Coaching System Architecture (C 23c5b735d55380b4b62ed91f1736dc4a",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Unified System Ethos: Narrative-Focused, Reference-Driven Coaching",
+  "summary": "The architecture’s core philosophy is to ground both AI persona dialogue and recovery journey planning in authentic reference material—story, archetype, and lived wisdom—encoded as semantically rich knowledge maps. This enables emotionally resonant, contextually appropriate, and narratively coherent coaching at scale, supporting users as active protagonists of their own mythic transformation.",
+  "alignment_notes": [
+    "Synthesizes system purpose: delivering more than advice—offering a mythic, guided journey rooted in diverse, time-tested wisdom.",
+    "Ensures alignment by centering emotional depth, reference-grounded discourse, and adaptable narrative support as pillars of the coaching experience."
+  ],
+  "tokens": 50,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:04.768905",
+  "parent_hash": null
+}

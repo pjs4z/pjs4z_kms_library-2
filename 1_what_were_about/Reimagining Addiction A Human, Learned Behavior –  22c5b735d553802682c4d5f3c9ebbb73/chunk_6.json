@@ -1,0 +1,32 @@
+{
+  "chunk_id": "346683d2-dd9d-44fa-8e62-ee8b0bc5850d",
+  "doc_id": "Reimagining Addiction A Human, Learned Behavior –  22c5b735d553802682c4d5f3c9ebbb73",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Universal Human Problem and Destigmatization",
+  "summary": "Argues that addiction lies on a human behavioral spectrum involving universal mechanisms of craving, reward, and difficulty in behavior change. Draws analogies to obesity or digital habits to remove stigma; reframes recovery as getting healthier, not mere abstinence or perpetual disease management.",
+  "alignment_notes": [
+    "Universalizes addiction; promotes empathy, reduces stigma.",
+    "Avoids pathologizing language.",
+    "Connects to broader health/behavior change paradigms."
+  ],
+  "tokens": 42,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:56.150614",
+  "parent_hash": null
+}

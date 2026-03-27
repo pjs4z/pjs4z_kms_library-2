@@ -1,0 +1,32 @@
+{
+  "chunk_id": "cd3f3237-8921-4669-ab13-2ca41d7622b3",
+  "doc_id": "Semantic Visual Retrieval 23e5b735d553801faed0ce649316415a",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Automated Narrative-to-Visual Storyline Translation",
+  "summary": "The Semantic Visual Retrieval System converts narrative essays into visually consistent content by leveraging a semantic vector store (Visual DNA). It analyzes narratives for emotional arcs, brand metaphors, and structural motifs, enabling the retrieval of aligned visual elements—such as color, lighting, and scene composition—to create unified visual storylines. Script automation further streamlines matching of visuals with TikTok-friendly formats, optimizing the production process and reducing manual direction.",
+  "alignment_notes": [
+    "Abstracts from technical specifics about the vector store structure, focusing on high-level semantic transformation.",
+    "Clarifies intent as automating narrative-to-visual alignment at scale without dependency on explicit schema details.",
+    "Ensures core system function and value proposition—rapid, brand-coherent video generation from text—is clearly preserved."
+  ],
+  "tokens": 66,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:47.642812",
+  "parent_hash": null
+}

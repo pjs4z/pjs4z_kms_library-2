@@ -1,0 +1,31 @@
+{
+  "chunk_id": "09574caf-73a0-4e80-b182-37cbf5e5a0ea",
+  "doc_id": "typography 23d5b735d5538070a5dffc6e7aabc1d0",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Federo: Authority and Visual Impact",
+  "summary": "Federo serves as the signature display font for authoritative, high-impact messaging (e.g., site headers, hero taglines). Its geometric, bold design delivers confidence and style but is reserved for short phrases and large text. Usage relies on all-caps or small-caps, often paired with production techniques to emphasize boldness despite its single weight.",
+  "alignment_notes": [
+    "Emphasized strategic positioning (heroic, mythic moments); omitted font weight/size engineering specifics.",
+    "Highlighted intent to use only for display, not body text, clarifying design rationale."
+  ],
+  "tokens": 51,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:49.056072",
+  "parent_hash": null
+}

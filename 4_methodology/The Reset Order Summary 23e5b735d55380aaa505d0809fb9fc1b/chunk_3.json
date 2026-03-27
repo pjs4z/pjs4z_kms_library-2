@@ -1,0 +1,31 @@
+{
+  "chunk_id": "1db8c7ba-7a60-490b-a932-65f10f723b8c",
+  "doc_id": "The Reset Order Summary 23e5b735d55380aaa505d0809fb9fc1b",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Holistic Recovery Platform Vision",
+  "summary": "The Reset Order delivers a comprehensive, evidence-based recovery framework integrating dopamine system rebalancing, cognitive-behavioral habit retraining, and identity-focused interventions. The platform leverages personalized AI coaching, structured learning, behavioral analytics, and community support to guide users through meaningful, sustainable change.",
+  "alignment_notes": [
+    "Abstracts tactical features into coherent strategy components, avoiding technical or schema-level particulars.",
+    "Alignment centers on synergy between biological, behavioral, and social layers, highlighting strategic intent."
+  ],
+  "tokens": 39,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:47.770553",
+  "parent_hash": null
+}

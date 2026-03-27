@@ -1,0 +1,32 @@
+{
+  "chunk_id": "53d6cb7b-4b22-4279-a35a-fb68f443748b",
+  "doc_id": "Cinematic Realism, Mythic Significance (Visual Art 2395b735d55380c982adcd7a0941b783",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Unified Mythos and Product Cohesion",
+  "summary": "Every creative element—story, art, UX copy—is unified by a central legend: the user as a fallen hero reclaiming sovereignty. This narrative thread pervades product design, making the experience feel like a sacred rite of passage. Even minor UI features reinforce the mythic tone, with calls-to-action and interactions crafted to evoke adventure and gravitas. Recovery is treated as a saga of life-and-death stakes, with the aim of fostering moments of deep resonance and awakening for the user.",
+  "alignment_notes": [
+    "Abstracts the concept of design cohesion around a singular mythos.",
+    "Justifies intentional theatricality as a means of amplifying user seriousness and sense of purpose.",
+    "Defines success as the elicitation of authentic, transformative emotional responses."
+  ],
+  "tokens": 76,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:06.340771",
+  "parent_hash": null
+}

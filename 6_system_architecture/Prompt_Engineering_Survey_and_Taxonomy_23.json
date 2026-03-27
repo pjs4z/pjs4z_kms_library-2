@@ -1,0 +1,103 @@
+{
+  "framework_name": "The Prompt Report Taxonomy",
+  "ontology_classes": [
+    {
+      "class_name": "Prompt",
+      "definition": "An input to a Generative AI model used to guide its output, consisting of text, image, sound, or other media.",
+      "required_slots": [
+        "Input Media (Text/Image/Audio/Video)",
+        "Composition (Prefix or Cloze)",
+        "Type (Hard or Soft)"
+      ],
+      "relational_rules": "IF input is provided to GenAI Model THEN GenAI Model produces Output. IF Prompt contains only tokens corresponding to vocabulary words THEN Type is Hard. IF Prompt contains tokens with no corresponding word THEN Type is Soft."
+    },
+    {
+      "class_name": "Prompt Template",
+      "definition": "A function containing one or more variables to be replaced by media to create a prompt.",
+      "required_slots": [
+        "Variables",
+        "Structure"
+      ],
+      "relational_rules": "IF variables are replaced by input THEN Prompt Template becomes an instance of a Prompt. IF used in succession where output of one parameterizes the next THEN constitutes a Prompt Chain."
+    },
+    {
+      "class_name": "GenAI Model",
+      "definition": "A system (typically Transformer-based LLM) that produces an output in response to a prompt.",
+      "required_slots": [
+        "Modality Capabilities",
+        "Context Window"
+      ],
+      "relational_rules": "Receives Prompt; Generates Output."
+    },
+    {
+      "class_name": "Prompting Technique",
+      "definition": "A blueprint describing how to structure a prompt, prompts, or dynamic sequencing of multiple prompts.",
+      "required_slots": [
+        "Structure Logic",
+        "Modality Scope (Text/Multilingual/Multimodal)",
+        "Iteration Strategy"
+      ],
+      "relational_rules": "IF Technique utilizes >0 Exemplars THEN categorized as Few-Shot. IF Technique utilizes 0 Exemplars THEN categorized as Zero-Shot. IF Technique uses external tools THEN categorized as Agent."
+    },
+    {
+      "class_name": "Prompt Component",
+      "definition": "The constituent parts that make up a prompt.",
+      "required_slots": [
+        "Component Type (Directive/Exemplar/Output Formatting/Style Instruction/Role/Additional Information)"
+      ],
+      "relational_rules": "Directive acts as the core intent. Exemplars act as demonstrations. Role assigns a persona to the GenAI."
+    },
+    {
+      "class_name": "Exemplar",
+      "definition": "Examples (demonstrations/shots) of a task being completed shown to a model within a prompt.",
+      "required_slots": [
+        "Quantity",
+        "Ordering",
+        "Label Distribution",
+        "Label Quality",
+        "Format",
+        "Similarity to Test Sample"
+      ],
+      "relational_rules": "IF Quantity > 0 THEN enables In-Context Learning (ICL). IF Label Quality is incorrect THEN performance may or may not diminish depending on model size."
+    },
+    {
+      "class_name": "Agent",
+      "definition": "GenAI systems that serve user goals via actions engaging with systems outside the GenAI itself.",
+      "required_slots": [
+        "External Tools/Experts",
+        "Routing Logic",
+        "Memory",
+        "Planning Capability"
+      ],
+      "relational_rules": "IF GenAI uses external tools (e.g., calculator, internet) to solve a problem THEN it is an Agent."
+    },
+    {
+      "class_name": "Answer Engineering",
+      "definition": "The iterative process of developing or selecting algorithms to extract precise answers from LLM outputs.",
+      "required_slots": [
+        "Answer Shape (Physical format)",
+        "Answer Space (Domain of values)",
+        "Answer Extractor (Extraction rule/function)"
+      ],
+      "relational_rules": "Operates on GenAI Output to produce Final Response."
+    },
+    {
+      "class_name": "Prompt Engineering",
+      "definition": "The iterative process of developing a prompt by modifying or changing the prompting technique.",
+      "required_slots": [
+        "Iteration Process",
+        "Evaluation Metric"
+      ],
+      "relational_rules": "Iterates on Prompt Template based on evaluation of GenAI Output."
+    },
+    {
+      "class_name": "Risk",
+      "definition": "Security and alignment threats associated with prompting.",
+      "required_slots": [
+        "Category (Security/Alignment)",
+        "Mechanism (e.g., Injection, Jailbreaking, Sycophancy)"
+      ],
+      "relational_rules": "IF User Input overrides Developer Instructions THEN Prompt Injection. IF Prompt elicits unintended/harmful behavior THEN Jailbreaking."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "chunk_id": "4f5f3daa-6a6c-4c23-b3e4-a4e486a8e36e",
+  "doc_id": "From Despair to Sovereignty The Journey of Reclaim 21e5b735d55381f5bfcec7587eb430a7",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Arc of Despair and Rebirth: The Hero’s Inner Journey",
+  "summary": "This narrative traces a young man’s transition from celebrated Ivy League student to a nadir of despair and, ultimately, a reawakening of hope and personal sovereignty. Cinematic scenes sequentially depict his initial pride, subsequent erosion into isolation and addiction, then ultimate breakdown, and moment of unlikely intervention by a mythic Coach Bear. The arc culminates in a visionary restoration—a symbolic throne-room epiphany—leading to tangible, fragile hope and renewed determination to ‘reclaim the throne’ of his own life.",
+  "alignment_notes": [
+    "Semantically abstracts the core ‘fall and rise’ hero journey, focusing on identity, shame, external validation, and recovery.",
+    "Coach Bear and throne vision symbolically centralize sovereignty and recovery, matching brand mythos.",
+    "Avoids detailed image schema, instead conveying the strategic blend of realism and archetypal symbolism."
+  ],
+  "tokens": 77,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:45.628263",
+  "parent_hash": null
+}

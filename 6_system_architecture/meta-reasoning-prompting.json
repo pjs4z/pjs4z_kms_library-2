@@ -1,0 +1,73 @@
+{
+  "framework_name": "Meta-Reasoning Prompting (MRP)",
+  "ontology_classes": [
+    {
+      "class_name": "MetaReasoningPrompt",
+      "definition": "A system prompt designed to guide the model in dynamically selecting and applying the most suitable reasoning method.",
+      "required_slots": [
+        "pMR (Identifier)",
+        "Meta-cognitive Guidance Instructions",
+        "Selection Criteria"
+      ],
+      "relational_rules": "Concatenated with MethodDescription and TaskInput during the EvaluationPhase."
+    },
+    {
+      "class_name": "TaskInput",
+      "definition": "The specific problem or query presented to the model for resolution.",
+      "required_slots": [
+        "x0 (Identifier)",
+        "Input Content",
+        "Domain Context"
+      ],
+      "relational_rules": "Serves as the variable input for both the EvaluationPhase and the ExecutionPhase."
+    },
+    {
+      "class_name": "ReasoningMethod",
+      "definition": "A distinct strategy for solving a problem, available within the Reasoning Pool.",
+      "required_slots": [
+        "αi (Identifier)",
+        "Method Logic",
+        "Source Abstract"
+      ],
+      "relational_rules": "Must be associated with a unique MethodDescription (pi)."
+    },
+    {
+      "class_name": "MethodDescription",
+      "definition": "An objective textual description of a reasoning method, extracted from corresponding paper abstracts.",
+      "required_slots": [
+        "pi (Identifier)",
+        "Textual Representation"
+      ],
+      "relational_rules": "Used in the EvaluationFunction M(pi || pMR || x0) to generate an EffectivenessScore."
+    },
+    {
+      "class_name": "EffectivenessScore",
+      "definition": "A quantitative indicator of a specific ReasoningMethod's suitability for the current TaskInput.",
+      "required_slots": [
+        "si (Value)",
+        "Associated Method Index (i)"
+      ],
+      "relational_rules": "Output of the EvaluationPhase; Input for the SelectionMechanism."
+    },
+    {
+      "class_name": "SelectionMechanism",
+      "definition": "The algorithmic process of identifying the optimal reasoning method based on effectiveness scores.",
+      "required_slots": [
+        "Reasoning Pool (Set of α)",
+        "Score Set ({s1, s2... sn})",
+        "Maximization Function (arg max)"
+      ],
+      "relational_rules": "IF k = arg max(s) THEN select ReasoningMethod αk for ExecutionPhase."
+    },
+    {
+      "class_name": "ExecutionPhase",
+      "definition": "The final stage where the selected reasoning method is applied to the task input.",
+      "required_slots": [
+        "Selected Method (αk)",
+        "Combined Prompt (pk || x0)",
+        "Final Output (y0)"
+      ],
+      "relational_rules": "y0 = αk(x0). Proceeds strictly after SelectionMechanism determines k."
+    }
+  ]
+}

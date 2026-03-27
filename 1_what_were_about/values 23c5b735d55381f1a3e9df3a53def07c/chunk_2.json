@@ -1,0 +1,31 @@
+{
+  "chunk_id": "8499cde8-5c33-4518-a044-a08d4b6c4cc5",
+  "doc_id": "values 23c5b735d55381f1a3e9df3a53def07c",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Pursuit of Greatness Over Comfort",
+  "summary": "Greatness is the guiding star: The Reset Order explicitly rejects mediocrity or contentment-as-success. The organization's collective obsession with legendary achievement draws from role models who transform adversity into triumph. Members are expected to embrace discomfort and intensity in service of epic personal evolution—achievement measured in mountains moved, not moments of peace.",
+  "alignment_notes": [
+    "Distills 'Inspired by Greatness' into an operational expectation and core motivator.",
+    "Clarifies willingness to sacrifice short-term comfort for high-stakes excellence."
+  ],
+  "tokens": 51,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.281399",
+  "parent_hash": null
+}

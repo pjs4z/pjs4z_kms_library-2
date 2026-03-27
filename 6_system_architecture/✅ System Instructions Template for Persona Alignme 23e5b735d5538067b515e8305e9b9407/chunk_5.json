@@ -1,0 +1,31 @@
+{
+  "chunk_id": "3252623e-49c3-417a-b29a-de65d9cb644d",
+  "doc_id": "✅ System Instructions Template for Persona Alignme 23e5b735d5538067b515e8305e9b9407",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Integration of Reference Knowledge Sources",
+  "summary": "Stresses the importance of grounding persona behaviors and narratives in authentic, vetted reference materials to preserve realism and reliability.",
+  "alignment_notes": [
+    "Abstracted the notion of knowledge sources to strategic alignment with truth and realism.",
+    "Avoided listing examples, kept focus on purpose."
+  ],
+  "tokens": 19,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:47.879835",
+  "parent_hash": null
+}

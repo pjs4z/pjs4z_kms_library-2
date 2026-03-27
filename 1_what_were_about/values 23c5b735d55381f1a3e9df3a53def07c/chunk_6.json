@@ -1,0 +1,31 @@
+{
+  "chunk_id": "400c71dc-b924-4241-905d-f48e845b25b9",
+  "doc_id": "values 23c5b735d55381f1a3e9df3a53def07c",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Fueling Against Cynicism; Gritty Optimism Only",
+  "summary": "Negativity and cynicism are actively excluded; skepticism is welcome but only in service of improvement. Cultural energy is built on persistent, gritty optimism and a willingness to transform criticism into fuel. The organizational atmosphere is fiercely protected to ensure inspiration and progress trump defeatism or performative negativity.",
+  "alignment_notes": [
+    "Differentiates healthy, pragmatic skepticism from corrosive cynicism.",
+    "Protects the emotional tenor of the culture as a strategic priority."
+  ],
+  "tokens": 47,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.283944",
+  "parent_hash": null
+}

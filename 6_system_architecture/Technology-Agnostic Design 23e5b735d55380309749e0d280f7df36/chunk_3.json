@@ -1,0 +1,31 @@
+{
+  "chunk_id": "c52ad706-defb-46c5-9021-31311f10e36d",
+  "doc_id": "Technology-Agnostic Design 23e5b735d55380309749e0d280f7df36",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Transformation and Extraction Agent (KnowledgeMason) Instructions",
+  "summary": "KnowledgeMason enforces an impartial, non-creative extraction process. It segments source text at natural boundaries (~1000 tokens), populates metadata and semantic tags directly from explicit content, and only hypothesizes where necessary, always marking such inferences with confidence. Instructions ban value judgments and creative interpretation, focusing solely on faithful transformation and marking rhetorical roles, factuality, assumption, and provenance. All outputs conform to a universal, extensible schema.",
+  "alignment_notes": [
+    "Summarized constraints and process without replicating procedural detail.",
+    "Emphasized foundational anti-bias and non-invention stance."
+  ],
+  "tokens": 64,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.294203",
+  "parent_hash": null
+}

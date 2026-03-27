@@ -1,0 +1,31 @@
+{
+  "chunk_id": "2d3c136b-d4a9-46d9-be1b-b6c399fd4b29",
+  "doc_id": "Technology-Agnostic Design 23e5b735d55380309749e0d280f7df36",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Unified, Technology-Agnostic Agent Architecture",
+  "summary": "Defines a layered architecture powering semantic extraction and reasoning, decoupled from underlying technology choices. Two core agents—the KnowledgeMason and the StrategyEngine—operate in tandem: one for transforming unstructured strategic texts into normalized, machine-actionable knowledge artifacts; the other for modular retrieval-augmented reasoning across data layers. Modular storage design (object store, vector, graph) enables robust cross-querying and audit trails. The architecture prioritizes composability, traceability, and clarity, ensuring every reasoning step is grounded in clean, semantically tagged source material.",
+  "alignment_notes": [
+    "Abstracted from explicit data formats to underlying roles and flows.",
+    "Semantics of stateless reasoning and shared keys highlighted for portability."
+  ],
+  "tokens": 75,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.291894",
+  "parent_hash": null
+}

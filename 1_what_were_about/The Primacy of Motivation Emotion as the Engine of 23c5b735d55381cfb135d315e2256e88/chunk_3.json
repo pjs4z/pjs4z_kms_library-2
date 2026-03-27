@@ -1,0 +1,31 @@
+{
+  "chunk_id": "1e03b026-e5fd-465c-b825-a50871f39722",
+  "doc_id": "The Primacy of Motivation Emotion as the Engine of 23c5b735d55381cfb135d315e2256e88",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Cultivating Intrinsic Self-Motivation",
+  "summary": "Sustainable recovery arises when motivation shifts from extrinsic ('I should') to intrinsic ('I want'), enabling individuals to act out of genuine personal meaning rather than obligation. By facilitating experiences where users feel and recognize their own progress, systems can nurture and amplify self-motivation over time—moving users toward self-sufficiency and ongoing positive momentum.",
+  "alignment_notes": [
+    "Avoids tightly coupling to concrete app features.",
+    "Surfaces the strategic goal of shifting to self-sustaining motivation."
+  ],
+  "tokens": 52,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.291363",
+  "parent_hash": null
+}

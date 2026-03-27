@@ -1,0 +1,31 @@
+{
+  "chunk_id": "aacc3cb5-e798-42e5-9c0f-759266db0d8a",
+  "doc_id": "Dopamine Recovery Journey Metrics Framework 21e5b735d55381238f90ea2d15a16cf9",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Holistic Data Integration & Automation",
+  "summary": "The framework harmonizes user self-reports (cravings, mood, confidence), objective behavior logs (stimulant intake, habit completion), and biometric data (e.g., sleep, HRV) through seamless app, Airtable, Zapier, and wearable integrations. This enables automatic and frictionless daily/monthly updates, empowering the AI coach to adapt interventions and celebrate milestones in real-time.",
+  "alignment_notes": [
+    "Preserved emphasis on frictionless, automated data capture and multi-source input.",
+    "Abstracted away tool-specific configurations in favor of underscoring the automation-first, low-burden user experience."
+  ],
+  "tokens": 48,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.007698",
+  "parent_hash": null
+}

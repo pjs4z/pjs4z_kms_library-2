@@ -1,0 +1,33 @@
+{
+  "chunk_id": "addd6b9d-fa62-4555-8881-be5d8601fdfb",
+  "doc_id": "The Self-Reinforcing Cycle Dopamine, Diminished Co 23c5b735d55381fea77ce9a253fef9c6",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "How Addiction Sustains Itself: The Vicious Self-Reinforcing Cycle",
+  "summary": "Addiction persists not primarily due to incurable disease, but through a collection of self-reinforcing mechanisms spanning biology, psychology, environment, and personal narrative. Repeated engagement with addictive behaviors leads to neurochemical changes (diminished dopamine sensitivity and motivation), erosion of self-control (prefrontal cortex dysfunction), optimization of one's environment and social circle to support use, and the adoption of a self-defeating personal identity narrative ('powerless addict'). These factors interact to dull natural rewards, weaken judgment, isolate the individual, and promote belief in one’s lack of agency. The net result is an entrenched habit loop that makes change appear unattainable.",
+  "alignment_notes": [
+    "Abstracted away from detailed neurobiological mechanisms and specific brain region anatomy, focusing on major system-level effects and interactions.",
+    "Alluded to, but did not specify, diagnostic imaging or study details to maintain high-level clarity.",
+    "Synthesized environmental and narrative factors as integral, without referencing particular counseling modalities or therapeutic traditions.",
+    "Framed addiction as a learned, reversible state rather than inevitable or biologically fixed, advocating an empowerment-centric recovery outlook."
+  ],
+  "tokens": 96,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.456643",
+  "parent_hash": null
+}

@@ -1,0 +1,32 @@
+{
+  "chunk_id": "85354c1b-1f22-4939-8851-5827b69d3c63",
+  "doc_id": "target-user 23c5b735d55381d98ac7d88a237b04f9",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Limitations of Conventional Solutions for This User",
+  "summary": "Standard approaches—willpower-based plans, 12-step programs, medical interventions, and surface-level productivity hacks—have proven ineffective for this user. These solutions either oversimplify addiction as a lack of will, encourage total surrender and loss of agency, or fail to address the unique overlap between workaholism, stimulant dependence, and compulsive digital behaviors prevalent in high-achieving professionals. The methodologies often clash with the user's identity and ambitions, fail to address underlying emotional pain, and treat symptoms in isolation rather than offering an integrated, transformative path.",
+  "alignment_notes": [
+    "Summarizes disconnect between user psychology and existing paradigms without endorsing or critiquing any one modality in detail.",
+    "Highlights the necessity of holistic, identity-affirming intervention rather than fragmented symptom management.",
+    "Juxtaposes user’s pursuit of agency and transformation against the limitations of traditional frameworks designed for other addiction profiles."
+  ],
+  "tokens": 80,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:46.335345",
+  "parent_hash": null
+}

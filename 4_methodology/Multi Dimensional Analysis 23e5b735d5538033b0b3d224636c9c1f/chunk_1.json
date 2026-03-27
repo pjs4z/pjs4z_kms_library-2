@@ -1,0 +1,32 @@
+{
+  "chunk_id": "978e8361-6e51-4825-b67e-50a553ecad24",
+  "doc_id": "Multi Dimensional Analysis 23e5b735d5538033b0b3d224636c9c1f",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "The Four Dimensions of Multi-Dimensional Analysis",
+  "summary": "Multi-dimensional analysis provides a structured framework for deconstructing communication into four distinct layers: pure logical structure (explicit claims and reasoning), inferred motivational intent (goals and influence), implicit assumptions and biases, and alignment with deeper values and motivations. Each dimension supports clarity, surfaces hidden reasoning, and anchors communication in authentic personal drivers.",
+  "alignment_notes": [
+    "Abstracted content layers to emphasize progression from explicit logic to deep values.",
+    "Ensured semantic boundaries by separating each dimension conceptually rather than operationally.",
+    "Removed detailed example breakdowns to highlight generalizable process and intent."
+  ],
+  "tokens": 51,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.046351",
+  "parent_hash": null
+}

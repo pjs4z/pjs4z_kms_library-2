@@ -1,0 +1,31 @@
+{
+  "chunk_id": "f312d05a-79a3-4508-bd73-8cdda488f1f2",
+  "doc_id": "Canon Alignment Strategy for AI-Assisted Knowledge 23e5b735d553803f8c74e6cf71c87da2",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Strategic Significance and Outcome",
+  "summary": "The overall approach enables rapid, confident development where AI and human contributors can iterate creatively and technically—with assurance that every evolution remains grounded in the original mission and guiding truths. This fosters compound progress while preventing chaos or value misalignment.",
+  "alignment_notes": [
+    "Synthesizes the strategy’s benefit: compounded creativity within safe, clear bounds.",
+    "Abstracts away from any enumerated schema details to focus on system-wide impact."
+  ],
+  "tokens": 40,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:52.535494",
+  "parent_hash": null
+}

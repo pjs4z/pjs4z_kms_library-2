@@ -1,0 +1,32 @@
+{
+  "chunk_id": "b07c6f0f-cd7c-436c-b67e-0e4ad2aa229b",
+  "doc_id": "Coach Bear The Compassionate Guide Through Grit an 21e5b735d553813db40cde25852c9913",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Strategic Brand Alignment and Trauma-Informed Philosophy",
+  "summary": "The Coach Bear persona is meticulously aligned with the brand’s strategic vision: offering a mentor who embodies both empathy and rigorous guidance. The trauma-informed ethos underpins the design, ensuring compassionate authority signals safety and accountability without condescension or detachment. Subtle branding, recurring color motifs (notably Forge-Orange), and high attention to approachable detail ground the avatar’s presence in the app, reinforcing core product differentiation through personality and consistency.",
+  "alignment_notes": [
+    "Focused abstraction on how design details are in service to a larger strategic and philosophical intent.",
+    "Clarified the function of visual motifs and recurring color choices as semiotic anchors for trust, resilience, and brand recall.",
+    "Explicitly avoided exhaustive enumeration of art assets or layout constraints, centering the alignment between visual persona and user psychosocial needs."
+  ],
+  "tokens": 67,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:46.724658",
+  "parent_hash": null
+}

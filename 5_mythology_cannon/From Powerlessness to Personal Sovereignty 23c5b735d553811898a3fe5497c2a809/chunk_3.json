@@ -1,0 +1,32 @@
+{
+  "chunk_id": "8cc929eb-3aeb-4021-a6cf-919a8e952043",
+  "doc_id": "From Powerlessness to Personal Sovereignty 23c5b735d553811898a3fe5497c2a809",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Rejection of Powerlessness in Favor of Agency",
+  "summary": "Reset explicitly rejects the concept of therapeutic powerlessness, instead cultivating an internal locus of control and personal responsibility. Members are taught tangible skills to handle cravings and setbacks, reinforcing evidence of efficacy and self-mastery. The aim is an enduring sense of personal sovereignty—not as isolation, but as empowered, self-directed participation in recovery and support networks.",
+  "alignment_notes": [
+    "Distilled program methods around building personal agency, leaving out operational behavioral techniques.",
+    "Connected empowerment to both philosophical intent and practical tools for sustaining recovery.",
+    "Clarified distinction between agency and isolation; the model advocates empowered interdependence."
+  ],
+  "tokens": 55,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.760362",
+  "parent_hash": null
+}

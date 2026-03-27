@@ -1,0 +1,73 @@
+{
+  "framework_name": "Metaphysical Categorization Framework",
+  "ontology_classes": [
+    {
+      "class_name": "CategorySystem",
+      "definition": "A complete list or inventory of the highest kinds or genera under which entities or concepts fall.",
+      "required_slots": [
+        "Goal",
+        "Target_Domain",
+        "Completeness_Status",
+        "Dimensionality"
+      ],
+      "relational_rules": "Must function according to a specific Philosophical_Mode (Realism, Conceptualism, or Descriptivism). May be Single-dimensional or Multi-dimensional."
+    },
+    {
+      "class_name": "Philosophical_Mode",
+      "definition": "The methodological spirit or epistemic stance adopted when constructing a category system.",
+      "required_slots": [
+        "Mode_Name",
+        "Epistemic_Focus",
+        "Ontological_Commitment"
+      ],
+      "relational_rules": "IF Mode is 'Realism' THEN Target_Domain is 'Mind-independent Reality'. IF Mode is 'Conceptualism' THEN Target_Domain is 'Cognitive/Conceptual Structure'. IF Mode is 'Descriptivism' THEN Target_Domain is 'Language/Meaning' (neutral on existence)."
+    },
+    {
+      "class_name": "Category",
+      "definition": "A highest kind, genus, or fundamental type of entity, concept, or meaning.",
+      "required_slots": [
+        "Hierarchical_Level",
+        "Type_Classification",
+        "Existence_Conditions",
+        "Identity_Conditions"
+      ],
+      "relational_rules": "Must be Mutually_Exclusive with other Categories at the same level. May be subsumed under a Summum_Genus (if one exists). Categories of Meaning are correlated with Ontological Categories (Husserlian rule)."
+    },
+    {
+      "class_name": "Derivation_Method",
+      "definition": "The procedural mechanism used to identify, distinguish, and validate categories.",
+      "required_slots": [
+        "Mechanism_Name",
+        "Input_Data",
+        "Validation_Criterion"
+      ],
+      "relational_rules": "Examples of Mechanisms include: 'Successive Abstraction', 'Forms of Judgment Analysis', 'Nonsense/Absurdity Test', and 'Analysis of Identity Criteria'."
+    },
+    {
+      "class_name": "Category_Difference",
+      "definition": "The boundary condition separating two distinct categories.",
+      "required_slots": [
+        "Distinction_Criterion",
+        "Linguistic_Symptom"
+      ],
+      "relational_rules": "IF substituting Term A for Term B results in 'Absurdity' or 'Nonsense' THEN a Category_Difference exists. IF Term A and Term B have distinct Identity_Conditions THEN they belong to different Categories."
+    },
+    {
+      "class_name": "Category_Mistake",
+      "definition": "A logical or semantic error resulting from misapplying a concept from one category to an entity of another.",
+      "required_slots": [
+        "Error_Type",
+        "Conjoined_Entities"
+      ],
+      "relational_rules": "Occurs when entities of different categories are conjoined or subsumed under a shared category (where no such shared category exists). Manifests as 'Absurdity' or 'Infelicity'."
+    },
+    {
+      "class_name": "Summum_Genus",
+      "definition": "A single highest category that subsumes all other categories.",
+      "required_slots": [
+        "Status"
+      ],
+      "relational_rules": "Aristotelian logic: Cannot exist if differentiae must have being. Porphyrian logic: Exists as the root node (e.g., 'Entity' or 'Thing')."
+    }
+  ]
+}

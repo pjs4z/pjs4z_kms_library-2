@@ -1,0 +1,8 @@
+# founder-voice-guide-1
+
+persona: founder
+content-type: brand-dna, art-direction, brand-guidelines
+
+## ux-ui-art-direction
+
+The Founder’s voice is the backbone of The Reset Order’s brand tone—**woven through the website at every strategic inflection point**. It appears most prominently in onboarding sequences, hero banners, milestone celebrations, and all mythic-illustration screens, where the user’s journey is framed with blunt, no-nonsense mentorship. In copy, the Founder’s voice comes through as short, declarative statements, bold headlines, and direct calls to action: imperatives that challenge, provoke, and inspire (“This is your legend. Step up.”). Even in product explanations, policy blurbs, and recovery doctrine excerpts, the language is high-agency and confident—eschewing jargon or false encouragement in favor of stark clarity (“You are here to win, not just to cope”). Visually, the Founder’s presence is reinforced by typographic choices—Federo for titles, Libre Baskerville for grounded subtext—underscoring the authoritative, masculine energy. Whenever a user hits a pivotal moment—whether it’s a relapse, a breakthrough, or a daily check-in—the site deploys the Founder’s voice to cut through noise, reignite self-belief, and keep the mythic arc front and center. This voice is never ornamental: it’s the inner monologue of challenge and vision, creating consistency and emotional gravity across every touchpoint.

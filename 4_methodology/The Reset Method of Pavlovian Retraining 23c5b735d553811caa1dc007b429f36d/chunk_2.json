@@ -1,0 +1,31 @@
+{
+  "chunk_id": "2d23aba9-8270-4651-a8e9-a8346e821c20",
+  "doc_id": "The Reset Method of Pavlovian Retraining 23c5b735d553811caa1dc007b429f36d",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Mapping Individualized Trigger-Reward Cycles",
+  "summary": "Each participant undergoes an in-depth mapping of personal habit loops identifying the sequence of stimuli, responses, and perceived rewards underpinning their addictive behaviors. This personalized assessment treats patterns as learned, modifiable associations, reducing stigma and setting the stage for targeted intervention.",
+  "alignment_notes": [
+    "Condensed concrete behavioral mapping into the general practice of individualized assessment.",
+    "Emphasized destigmatizing philosophy and mechanistic, rather than moralizing, perspective."
+  ],
+  "tokens": 41,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.513194",
+  "parent_hash": null
+}

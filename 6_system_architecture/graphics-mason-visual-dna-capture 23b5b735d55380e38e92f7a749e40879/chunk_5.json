@@ -1,0 +1,31 @@
+{
+  "chunk_id": "c36e1afd-03a4-4b56-9f68-e2e753f73384",
+  "doc_id": "graphics-mason-visual-dna-capture 23b5b735d55380e38e92f7a749e40879",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Integration with Visual Generation Workflows",
+  "summary": "When generating new imagery or searching for referential content, the system retrieves and utilizes the encoded visual DNA to guide AI models. This ensures every generated output consistently reflects the intended aesthetic, emotional, and symbolic qualities of the reference material.",
+  "alignment_notes": [
+    "Focused on strategic integration and outcome.",
+    "Reduced procedural specifics; highlighted the goal of consistent, nuanced alignment in generative outputs."
+  ],
+  "tokens": 40,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.122192",
+  "parent_hash": null
+}

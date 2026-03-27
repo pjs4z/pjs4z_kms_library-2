@@ -1,0 +1,31 @@
+{
+  "chunk_id": "0b088b02-0763-4e6a-be60-b8d774663bae",
+  "doc_id": "The Secret Sauce – Emotional Immersion Meets Sover 23c5b735d5538111a821e511c4ef7670",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Mythic Storytelling & Identity Transformation",
+  "summary": "Utilizing narrative archetypes and mythic language, the system recontextualizes recovery as a heroic quest, empowering users to transmute struggles into legendary challenges. This reduces stigma and motivates engagement, leveraging dynamic narrative adaptation to ensure each user journey feels personal, meaningful, and epic.",
+  "alignment_notes": [
+    "Abstracted from specific story mechanics and language.",
+    "Preserves the conceptual role of myth in motivation and re-framing."
+  ],
+  "tokens": 42,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.260771",
+  "parent_hash": null
+}

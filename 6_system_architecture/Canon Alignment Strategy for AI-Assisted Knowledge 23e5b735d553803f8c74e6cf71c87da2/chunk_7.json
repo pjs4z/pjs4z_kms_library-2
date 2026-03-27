@@ -1,0 +1,31 @@
+{
+  "chunk_id": "aa364493-dd7c-4aca-b7c6-e11ca3dde4af",
+  "doc_id": "Canon Alignment Strategy for AI-Assisted Knowledge 23e5b735d553803f8c74e6cf71c87da2",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Process for Ongoing Alignment",
+  "summary": "Centralized knowledge base is maintained as a living, version-controlled document (e.g., in Notion). Periodic or on-demand AI-assisted reviews (using GPT-4) are conducted to detect and correct drift between documents, knowledge blocks, and system artifacts. All changes are documented, and alignment checks become a standard part of the team workflow.",
+  "alignment_notes": [
+    "Abstracts implementation methodology without tying to specific schema or tool details.",
+    "Highlights the iterative, pragmatic nature of alignment reviews."
+  ],
+  "tokens": 49,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:52.535238",
+  "parent_hash": null
+}

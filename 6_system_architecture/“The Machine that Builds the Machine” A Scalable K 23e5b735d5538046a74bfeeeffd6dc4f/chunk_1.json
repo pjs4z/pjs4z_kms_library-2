@@ -1,0 +1,31 @@
+{
+  "chunk_id": "b4919d17-1a90-42f3-b187-7c260ec58baf",
+  "doc_id": "“The Machine that Builds the Machine” A Scalable K 23e5b735d5538046a74bfeeeffd6dc4f",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Mission & Vision—The Foundational North Star",
+  "summary": "The company grounds all decisions and creativity in a mission rooted in transformative mentorship delivered by richly humanized AI personas. This foundational purpose is always referenced for downstream alignment and acts as a guiding principle for every layer of the system.",
+  "alignment_notes": [
+    "Semantic abstraction prioritizes a concrete, lived mission over generic statements.",
+    "Foundational intent is preserved—clarity and anchoring of all downstream system elements."
+  ],
+  "tokens": 41,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.991516",
+  "parent_hash": null
+}

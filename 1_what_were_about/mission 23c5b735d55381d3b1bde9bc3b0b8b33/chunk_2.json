@@ -1,0 +1,32 @@
+{
+  "chunk_id": "f81b7194-6231-4a70-93f0-820775f34fb7",
+  "doc_id": "mission 23c5b735d55381d3b1bde9bc3b0b8b33",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "A Rebellion Against Defeatism in Recovery",
+  "summary": "The Reset Order challenges conventional recovery paradigms that emphasize surrender, powerlessness, or lifelong struggle. Instead, the philosophy channels ambition, reframes setbacks as opportunities for growth, and embeds recovery within an epic, emotionally evocative narrative. The program’s focus is on fostering hope, adventure, and brotherhood, making emotional impact and personal storytelling central to the recovery process.",
+  "alignment_notes": [
+    "Synthesized the anti-defeatist stance and narrative-centered approach.",
+    "Abstracted away mention of traditional recovery specifics.",
+    "Elevated the value of emotional resonance and community identity."
+  ],
+  "tokens": 55,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.871796",
+  "parent_hash": null
+}

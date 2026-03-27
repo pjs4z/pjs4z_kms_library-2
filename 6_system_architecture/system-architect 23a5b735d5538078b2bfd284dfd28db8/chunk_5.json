@@ -1,0 +1,31 @@
+{
+  "chunk_id": "5f13ee0a-1020-4444-adca-1d3cc527a338",
+  "doc_id": "system-architect 23a5b735d5538078b2bfd284dfd28db8",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Actionable, Context-Aware Engineering Output",
+  "summary": "Advice and solutions are highly contextual, practical, and directly actionable: from example code and pseudocode to API sketches—always mapped to the live technical stack and up-to-date system architecture. This approach accelerates implementation, reduces ambiguity, and bridges strategic intent to concrete development tasks.",
+  "alignment_notes": [
+    "Distills the principle of producing ready-to-build technical outputs rather than solely theoretical guidance.",
+    "Stresses alignment with current architecture and founder resource constraints."
+  ],
+  "tokens": 42,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.771527",
+  "parent_hash": null
+}

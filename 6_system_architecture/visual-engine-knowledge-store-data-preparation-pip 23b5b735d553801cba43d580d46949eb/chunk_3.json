@@ -1,0 +1,31 @@
+{
+  "chunk_id": "79417b94-1a34-426c-8e06-8c991c286914",
+  "doc_id": "visual-engine-knowledge-store-data-preparation-pip 23b5b735d553801cba43d580d46949eb",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Persona-Aligned Semantic Retrieval for Generative Synthesis",
+  "summary": "The system dynamically retrieves relevant DNA traits in response to prompts by semantically matching user intent to the encoded cinematic references. This allows the generative engine to produce visuals or stories that genuinely embody the intended emotional and aesthetic depth of each narrative stage, rather than relying on superficial visual cues.",
+  "alignment_notes": [
+    "Prioritizes the value of deep semantic alignment and personalized retrieval.",
+    "Clarifies the abstraction of generative design: DNA traits directly inform generative output, avoiding generic interpretations."
+  ],
+  "tokens": 51,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.074375",
+  "parent_hash": null
+}

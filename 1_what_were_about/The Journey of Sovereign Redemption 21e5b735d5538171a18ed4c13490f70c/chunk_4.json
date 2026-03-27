@@ -1,0 +1,31 @@
+{
+  "chunk_id": "f0dbe440-8092-4bd3-802a-ef03f25bfa3c",
+  "doc_id": "The Journey of Sovereign Redemption 21e5b735d5538171a18ed4c13490f70c",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Claiming Sovereignty: Triumph and Coronation",
+  "summary": "The journey culminates in the reclamation of sovereignty. The man stands beside and is later crowned at a mythic throne, with Coach Bear bearing witness. Imagery of glowing roots, ruined thrones, and luminous crowns symbolize growth from adversity and achievement of autonomy, key to the brand’s message of sovereign recovery.",
+  "alignment_notes": [
+    "Connects visual coronation motifs to strategic intent of empowerment.",
+    "Removes granular scene details, ensuring alignment with the sovereignty theme."
+  ],
+  "tokens": 50,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:49.872886",
+  "parent_hash": null
+}

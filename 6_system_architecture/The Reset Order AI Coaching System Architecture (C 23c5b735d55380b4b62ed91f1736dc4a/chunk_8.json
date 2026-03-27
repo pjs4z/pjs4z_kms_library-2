@@ -1,0 +1,31 @@
+{
+  "chunk_id": "59595613-ab7c-43f5-9577-8b0eea6d96f7",
+  "doc_id": "The Reset Order AI Coaching System Architecture (C 23c5b735d55380b4b62ed91f1736dc4a",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Extensibility and Pluralism: Continuous Reference Library Expansion",
+  "summary": "Reference-driven architectures empower ongoing growth: new archetypes, frameworks, and wisdom models can be added as library entries without altering system mechanics. This pluralistic design allows the Recovery Engine to select from diverse human transformation paradigms, continually improving personalization, relevance, and depth for varied user experiences.",
+  "alignment_notes": [
+    "Abstracts detailed indexing mechanics, focusing on extensibility and bias mitigation through library curation.",
+    "Presents the strategic advantage: a future-proof, evolving system grounded in the collective wisdom of multiple disciplines."
+  ],
+  "tokens": 45,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:04.768641",
+  "parent_hash": null
+}

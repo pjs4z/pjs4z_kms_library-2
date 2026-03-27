@@ -1,0 +1,31 @@
+{
+  "chunk_id": "d9e96961-7ba9-46b9-bd51-aed9c6c83b17",
+  "doc_id": "The Reset Order AI Coaching System Architecture (C 23c5b735d55380b4b62ed91f1736dc4a",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Text Mason and Semantic Tagging: Structured Authenticity and Guidance Control",
+  "summary": "The Text Mason process is a foundational offline tool encoding persona voice via segmentation, semantic tagging, and context annotation. Each chunk is augmented with guidance tags (e.g., tone, scenario, situational appropriateness) and narrative context, building a robust semantic framework for real-time retrieval. This structure ensures coaching always draws from relevant, pre-vetted reference content aligned to user context and recovery moment.",
+  "alignment_notes": [
+    "Omitted pipeline minutiae in favor of articulating the role of structured semantic tagging in ensuring authentic, context-appropriate replies.",
+    "Clarified that persona authenticity and narrative depth are functions of intentionally tagged and organized voice fragments, not ad hoc responses."
+  ],
+  "tokens": 60,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:04.766670",
+  "parent_hash": null
+}

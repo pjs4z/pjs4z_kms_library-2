@@ -1,0 +1,31 @@
+{
+  "chunk_id": "c10508a4-cbf7-4b79-8c3d-1169162f2090",
+  "doc_id": "The Reset Order Summary 23e5b735d55380aaa505d0809fb9fc1b",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Problem Context and Current Gaps",
+  "summary": "Existing recovery pathways often fail because they do not effectively integrate biological, psychological, and behavioral dimensions, nor do they address the cycles of relapse and isolation experienced by high-achieving stimulant users and those with maladaptive digital habits. The Reset Order positions itself as a solution to these shortcomings by blending approaches for long-lasting results.",
+  "alignment_notes": [
+    "Generalizes user demographics to highlight overarching unmet needs versus granular cohort details.",
+    "Focuses on the integrated gap and failure points, not specifics of competing products."
+  ],
+  "tokens": 54,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:47.770133",
+  "parent_hash": null
+}

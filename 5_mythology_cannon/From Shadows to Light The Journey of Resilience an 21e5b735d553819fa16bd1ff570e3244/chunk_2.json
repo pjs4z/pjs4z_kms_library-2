@@ -1,0 +1,31 @@
+{
+  "chunk_id": "020a0621-2688-4a7b-a272-014a1d5687f3",
+  "doc_id": "From Shadows to Light The Journey of Resilience an 21e5b735d553819fa16bd1ff570e3244",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Core Visual and Thematic Motifs",
+  "summary": "Grit-noir visuals are paired with specific color themes—steely greys, forge-orange, and phoenix-red—to reinforce the duality of shadow and renewal, consistently symbolizing the narrative’s emotional landscape. Each storyboarded scene (locker room, late-night office, hangar confrontation, mountain fireside, mentor portraits, throne ascension) underpins a psychological or communal milestone, synchronizing visual atmosphere with the intended micro-narrative.",
+  "alignment_notes": [
+    "Retained visual motifs as key carriers of mood and symbolic meaning, removing low-level technical schema.",
+    "Highlighted alignment between visual design and psychological cues for intended audience resonance."
+  ],
+  "tokens": 53,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:46.877887",
+  "parent_hash": null
+}

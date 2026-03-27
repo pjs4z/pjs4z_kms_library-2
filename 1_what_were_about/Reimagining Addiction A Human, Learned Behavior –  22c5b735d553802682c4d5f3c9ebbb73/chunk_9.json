@@ -1,0 +1,32 @@
+{
+  "chunk_id": "c28dbf13-1333-45ae-a5a4-490773f64ef3",
+  "doc_id": "Reimagining Addiction A Human, Learned Behavior –  22c5b735d553802682c4d5f3c9ebbb73",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Conclusion: Agency, Growth, and Empowered Recovery",
+  "summary": "Reiterates the philosophy that addiction is a reversible, learned behavior—contrary to conventional dogma. Recovery is envisioned as an empowering, incremental cultivation of agency and health, focusing on personal growth, self-mastery, and purposeful living. The mission is scientific, compassionate, and rooted in optimism about human potential for change.",
+  "alignment_notes": [
+    "Reaffirms strategic north star: increase agency, not compliance.",
+    "Frames recovery as expected rather than exceptional.",
+    "Connects philosophy to science and ethical optimism."
+  ],
+  "tokens": 47,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:56.151424",
+  "parent_hash": null
+}

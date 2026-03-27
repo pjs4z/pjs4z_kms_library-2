@@ -1,0 +1,32 @@
+{
+  "chunk_id": "d5809df4-c905-4d1c-9b78-6e301ff413f1",
+  "doc_id": "target-user 23c5b735d55381d98ac7d88a237b04f9",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Core Unmet Need: An Integrated, Transformative Wake-Up Call",
+  "summary": "What this user lacks is an emotionally impactful, fully integrated intervention that addresses root causes, resonates with his ambitions, and enables lasting change. He needs a program that not only alters habits in real-world contexts but also rewrites his internal narrative—restoring a sense of agency and hope. The Reset Order is explicitly designed to fill this void by combining deep emotional engagement, contextual habit transformation, and identity-level rewiring.",
+  "alignment_notes": [
+    "Distills the gap as an unmet need for context-aware, emotionally resonant, and identity-redefining solutions.",
+    "Abstracts tactical execution into strategic intent: integration, emotional activation, and empowerment.",
+    "Avoids specific implementation language, focusing on the alignment between user needs and product purpose."
+  ],
+  "tokens": 68,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:46.335708",
+  "parent_hash": null
+}

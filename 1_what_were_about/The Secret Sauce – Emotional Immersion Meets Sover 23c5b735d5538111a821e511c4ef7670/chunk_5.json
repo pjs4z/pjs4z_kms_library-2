@@ -1,0 +1,31 @@
+{
+  "chunk_id": "12030ecd-75c8-4c34-a0f6-934fa99cf4ef",
+  "doc_id": "The Secret Sauce – Emotional Immersion Meets Sover 23c5b735d5538111a821e511c4ef7670",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Sovereign-Friendly, Empowering AI",
+  "summary": "AI design centers on empowering users as sovereign agents in their journey. The system refrains from imposing diagnoses or labels and ensures privacy, agency, and consent in all interactions. AI acts as a supportive advisor, not an authority, preserving user ownership of data and decisions, and facilitating authentic growth.",
+  "alignment_notes": [
+    "Generalizes privacy and control commitments.",
+    "Highlights the paradigm shift from paternalistic to empowering AI."
+  ],
+  "tokens": 49,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.261418",
+  "parent_hash": null
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "31ea2c41-a8cf-4583-a8d0-3f756314331e",
+  "doc_id": "Dopamine Resilience Recovery Framework for ADHD St 21e5b735d553811a97e0facd1a4a3693",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "KPI Dashboard for Dopamine Recovery Progress",
+  "summary": "A dynamic dashboard provides real-time, objective metrics to track dopamine resilience and independence from stimulants. Core KPIs include Sleep Consistency, Physical Vitality (e.g., HRV, activity), Stimulant Utilization Patterns, Productivity/Focus proxies, and Mood/Energy Stability. Progress is visualized through trend lines, milestones, and gamified achievements, with data-driven nudges and eligibility gating for interventions like immersive retreats.",
+  "alignment_notes": [
+    "Condensed KPI definitions and dashboard logic into a system-level summary.",
+    "Focused on outcome-oriented, actionable metrics and feedback mechanisms."
+  ],
+  "tokens": 54,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:58.934820",
+  "parent_hash": null
+}

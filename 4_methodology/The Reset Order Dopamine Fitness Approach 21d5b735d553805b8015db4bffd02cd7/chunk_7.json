@@ -1,0 +1,31 @@
+{
+  "chunk_id": "82b5455c-599c-482d-985f-c28d7e0a1901",
+  "doc_id": "The Reset Order Dopamine Fitness Approach 21d5b735d553805b8015db4bffd02cd7",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Conclusion: From Dysregulation to Baseline Freedom",
+  "summary": "The Dopamine Fitness Approach offers a practical yet human-centered system that addresses both neurochemical healing and psychological empowerment. The ultimate aim is for members to restore baseline freedom—living driven by authentic goals and values rather than compulsive cravings—using a resilient, narrative-driven methodology that persists as a sustainable lifestyle.",
+  "alignment_notes": [
+    "Synthesized outcomes and strategic differentiation without restating intervention details.",
+    "Clarified final product intent—sustainable self-mastery, not just symptom suppression."
+  ],
+  "tokens": 48,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.284865",
+  "parent_hash": null
+}

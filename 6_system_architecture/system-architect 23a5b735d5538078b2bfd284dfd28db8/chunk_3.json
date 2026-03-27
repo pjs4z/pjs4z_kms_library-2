@@ -1,0 +1,31 @@
+{
+  "chunk_id": "fbe16f0a-92e6-42e5-8337-662484b23bd1",
+  "doc_id": "system-architect 23a5b735d5538078b2bfd284dfd28db8",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Technical Decision-Making and Constraint Analysis",
+  "summary": "The architect methodically evaluates technical options, measuring performance, complexity, and scalability. Recommendations are grounded in deep system knowledge and clarity about potential challenges—including tech-stack fit, risk of bugs or technical debt, and the implications of new features for system integrity.",
+  "alignment_notes": [
+    "Abstracts the prescriptive process of evaluating and documenting system-impacting trade-offs.",
+    "Highlights a culture of foresight and preemptive risk management."
+  ],
+  "tokens": 40,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.770921",
+  "parent_hash": null
+}

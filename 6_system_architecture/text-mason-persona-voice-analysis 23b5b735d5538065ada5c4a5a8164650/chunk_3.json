@@ -1,0 +1,31 @@
+{
+  "chunk_id": "4cd93578-9513-40b0-8ec2-a6b56c1be8de",
+  "doc_id": "text-mason-persona-voice-analysis 23b5b735d5538065ada5c4a5a8164650",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Analysis Approach: Voice and Persona Layers",
+  "summary": "The analysis pipeline first creates a granular voice profile—mapping tone, formality, emotion, speech rhythms, vocabulary, quirks, and dialogue behavior. It then infers a meta-character profile, projecting core personality traits, emotional disposition, values, implied motivations, interaction style, archetypal role, and likely background from these stylistic cues. This layered structure ensures all higher-level insights are traceable to tangible textual evidence, linking external character expression to internal psychology for improved narrative or system alignment.",
+  "alignment_notes": [
+    "Merged schema-driven feature lists into purpose-driven, semantically grouped analysis layers.",
+    "Focused on the philosophy of linkage between surface style and deep persona, omitting field enumeration."
+  ],
+  "tokens": 71,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.433174",
+  "parent_hash": null
+}

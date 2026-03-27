@@ -1,0 +1,31 @@
+{
+  "chunk_id": "2b1a7046-4c9d-443b-946b-770c43159529",
+  "doc_id": "Dopamine Resilience Recovery Framework for ADHD St 21e5b735d553811a97e0facd1a4a3693",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Coaching, Community, and Engagement Dynamics",
+  "summary": "Personalized, AI-driven coaching delivers empathetic, actionable insights in a scientific yet playful voice. Progress is accelerated through structured accountability groups, social competitions, and shared milestones. The system aligns coaching recommendations with users’ data and links them to protocol resources for continuous improvement. Social and community mechanisms, such as shared dashboards and group challenges, transform support and accountability into reliable sources of healthy dopamine reinforcement.",
+  "alignment_notes": [
+    "Unified coaching, engagement and social mechanisms into a systems-level overview.",
+    "Clarified the connection between individual agency and social reinforcement loops."
+  ],
+  "tokens": 64,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:58.936558",
+  "parent_hash": null
+}

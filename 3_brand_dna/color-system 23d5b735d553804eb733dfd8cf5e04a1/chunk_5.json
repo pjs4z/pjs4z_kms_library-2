@@ -1,0 +1,31 @@
+{
+  "chunk_id": "6f2e9803-b790-4557-bb03-3b0432e9f87d",
+  "doc_id": "color-system 23d5b735d553804eb733dfd8cf5e04a1",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Usage Principles and Accessibility",
+  "summary": "Color use is governed by clear principles: dark mode is universal, every color requires clear justification, and accent usage is tightly curated. Red is trauma-informed—only used for genuine alerts. Contrast and accessibility are prioritized, with regular validation of color choices to ensure legibility and inclusivity.",
+  "alignment_notes": [
+    "Restates guiding rules and a11y requirements abstractly.",
+    "Emphasizes system-level reasoning over granular design tokens."
+  ],
+  "tokens": 45,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.723853",
+  "parent_hash": null
+}

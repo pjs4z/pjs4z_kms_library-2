@@ -1,0 +1,33 @@
+{
+  "chunk_id": "fea59e64-fb17-451a-84c2-89bd33323b48",
+  "doc_id": "Addiction, Reimagined as a Reversible Curse 23c5b735d553817cb241d02e87966c48",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "The Reset Platform's Core Ethos: The Power to Start Anew",
+  "summary": "The concept of 'Reset' embodies the premise that no aspect of addiction is unfixable. By reframing addiction as a beatable challenge rather than a permanent identity, the platform offers users a transformative journey centered on reclaiming agency. It explicitly rejects the notion of permanent powerlessness ('once an addict, always an addict'), instead championing the narrative that addiction is a conquerable adversary. The internal lore casts addiction as a usurper to be overthrown, reinforcing the motivational and redemptive aspects of the recovery journey.",
+  "alignment_notes": [
+    "Integrated motivational narrative devices (e.g., 'false king') as symbolic reinforcement.",
+    "Made clear that hope and transformation are baked into platform branding and user experience design.",
+    "Maintained focus on reclaiming control and fostering belief in the possibility of change.",
+    "Abstracted away from any single recovery technique or intervention method, focusing on core mindset."
+  ],
+  "tokens": 82,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:43.857106",
+  "parent_hash": null
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "8b74b481-3e85-4d98-b4bb-b4012f8554d4",
+  "doc_id": "What is Causing Rising Adult ADHD 21e5b735d55381788765ea7a52077dc1",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Dopamine Dysregulation: Neurobiological Mechanisms",
+  "summary": "Chronic overstimulation does not 'deplete' dopamine but leads to desensitization: receptor downregulation, lower baseline dopamine activity, and greater craving for stimulation. This drives a reward 'deficit' state—making ordinary activities feel less engaging and increasing the appeal of high-stimulation behaviors. This cycle is neurobiologically similar to patterns observed in addiction and may result in or worsen attention deficits and ADHD-like symptoms.",
+  "alignment_notes": [
+    "Focuses on desensitization/tolerance, not mere dopamine depletion.",
+    "Condenses receptor dynamics, neuroplastic changes, and parallels to substance addiction."
+  ],
+  "tokens": 60,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.917482",
+  "parent_hash": null
+}

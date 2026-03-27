@@ -1,0 +1,59 @@
+{
+  "framework_name": "Self-Schemata Information Processing Model",
+  "ontology_classes": [
+    {
+      "class_name": "Self-Schema",
+      "definition": "Cognitive generalizations about the self, derived from past experience, that organize and guide the processing of self-related information contained in an individual's social experience.",
+      "required_slots": [
+        "Domain",
+        "Cognitive Representations (Specific Events)",
+        "Cognitive Representations (Generalizations)",
+        "Articulation Level"
+      ],
+      "relational_rules": "Functions as a selective mechanism for incoming information; determines attendance, structure, importance, and subsequent handling of data; becomes resistant to inconsistent information over time."
+    },
+    {
+      "class_name": "Domain",
+      "definition": "A specific dimension of social behavior along which an individual may or may not organize self-conceptions.",
+      "required_slots": [
+        "Behavioral Content",
+        "Semantic Scale",
+        "Importance Rating",
+        "Self-Rating Extremity"
+      ],
+      "relational_rules": "If an individual rates a Domain as both 'Important' and 'Extreme' (endpoints of a scale), a Self-Schema is formed. If rated 'Moderate' and 'Low Importance', the individual is Aschematic."
+    },
+    {
+      "class_name": "Schematic Individual",
+      "definition": "An individual who possesses a well-articulated self-schema in a specific domain.",
+      "required_slots": [
+        "Self-Rating (Extreme)",
+        "Importance Rating (High)",
+        "Differentiation",
+        "Predictive Confidence"
+      ],
+      "relational_rules": "Exhibits short response latency for schema-congruent judgments; retrieves specific behavioral evidence easily; predicts future behavior with high probability (polarized); resists counterschematic information."
+    },
+    {
+      "class_name": "Aschematic Individual",
+      "definition": "An individual who does not possess a specific schema for a given domain, regarding the dimension as meaningless or irrelevant to their self-definition.",
+      "required_slots": [
+        "Self-Rating (Moderate/Middle-range)",
+        "Importance Rating (Low)",
+        "Cognitive Style (Undifferentiated regarding domain)"
+      ],
+      "relational_rules": "Exhibits no difference in response latency between opposing traits within the domain; provides fewer specific behavioral examples; assigns equal/middle-range likelihood to opposing future behaviors; accepts counterschematic information (low resistance)."
+    },
+    {
+      "class_name": "Processing Event",
+      "definition": "The interaction between the individual's cognitive structure and external self-related information.",
+      "required_slots": [
+        "Input Stimulus (Trait/Behavior)",
+        "Judgment (Me/Not Me)",
+        "Response Latency",
+        "Consistency"
+      ],
+      "relational_rules": "IF Subject is Schematic AND Input is Congruent THEN Latency is Short. IF Subject is Schematic AND Input is Incongruent THEN Input is Rejected/Resisted. IF Subject is Aschematic THEN Latency is equal for opposing inputs."
+    }
+  ]
+}

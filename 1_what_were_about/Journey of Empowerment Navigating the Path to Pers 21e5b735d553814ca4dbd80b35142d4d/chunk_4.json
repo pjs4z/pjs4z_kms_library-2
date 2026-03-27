@@ -1,0 +1,32 @@
+{
+  "chunk_id": "da2ce69e-3b9e-4ad6-8709-112d819d9bc2",
+  "doc_id": "Journey of Empowerment Navigating the Path to Pers 21e5b735d553814ca4dbd80b35142d4d",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Emotional Atmosphere and User State Cues",
+  "summary": "The overall palette and atmospheric styling reinforce gentle motivation, clarity, and a non-intrusive user experience. Motivational cues are always affirmative and supportive, fostering a sense of calm accountability and proactive encouragement, without triggering anxiety or overstimulation.",
+  "alignment_notes": [
+    "Articulates the psychological objectives embedded in visual and interaction choices.",
+    "Abstracts the consistent application of emotional tone across all interface elements.",
+    "Clarifies the distinction between supportive motivation and stressful alerting."
+  ],
+  "tokens": 36,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:49.930420",
+  "parent_hash": null
+}

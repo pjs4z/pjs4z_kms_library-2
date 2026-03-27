@@ -1,0 +1,31 @@
+{
+  "chunk_id": "4fb06dc0-392a-4c39-a8c2-8c3b92103204",
+  "doc_id": "Technology-Agnostic Design 23e5b735d55380309749e0d280f7df36",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Domain-Agnostic Semantic Decoupling",
+  "summary": "Highlights the system’s separation of core logic from industry-specific semantics, achieved by swapping controlled vocabularies without touching core extraction or reasoning processes. This ensures maximum transferability and semantic rigor across heterogeneous business domains, allowing the core agents to work identically on any project with only vocabulary/ontology config changes.",
+  "alignment_notes": [
+    "Pulled the abstract design principle of vocabulary decoupling, leaving behind technical implementation details.",
+    "Addresses cross-domain applicability as a central system value."
+  ],
+  "tokens": 48,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.295402",
+  "parent_hash": null
+}

@@ -1,0 +1,32 @@
+{
+  "chunk_id": "cb7f0b37-1be4-43af-948c-58dca163d0ea",
+  "doc_id": "Flaws in Traditional Addiction Treatment 23c5b735d5538153927de2a8d2e20d66",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Reset’s Foundational Motivation",
+  "summary": "Reset was conceived in direct response to the realization that prevailing addiction recovery systems are scientifically obsolete and can be actively harmful. Recognizing the need for a fundamentally new, evidence-driven paradigm—one which transcends the limitations of legacy ideology and better serves diverse needs—Reset positions itself as a bold alternative to the status quo.",
+  "alignment_notes": [
+    "Retained the strategic rationale for Reset’s existence, centering on the persistent and demonstrable failures of incumbent systems.",
+    "Abstracted explicit call to action while maintaining the urgency and necessity for disruption.",
+    "Avoided platform specifics and future claims, focusing on the founding principle and philosophical impetus."
+  ],
+  "tokens": 53,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.487215",
+  "parent_hash": null
+}

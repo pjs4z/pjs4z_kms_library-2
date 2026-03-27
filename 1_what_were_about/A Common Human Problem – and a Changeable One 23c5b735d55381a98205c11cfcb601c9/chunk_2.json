@@ -1,0 +1,31 @@
+{
+  "chunk_id": "af193a6c-204c-46b0-a364-6400872dc681",
+  "doc_id": "A Common Human Problem – and a Changeable One 23c5b735d55381a98205c11cfcb601c9",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Behavioral Change and Health-Focused Recovery",
+  "summary": "The solution to addiction, as with challenges like obesity, lies in behavior change and lifestyle improvement rather than disease management or permanent abstinence frameworks. Success is defined by positive life outcomes and regained health, not by absolute avoidance or perpetual self-identification as 'addicted.' Recovery is individualized: while abstinence may be best for some, others can pursue moderation, provided the harmful behavior no longer dominates.",
+  "alignment_notes": [
+    "Avoids categorical or one-size-fits-all recovery dogma.",
+    "Aligns success metrics to holistic well-being rather than rigid abstinence."
+  ],
+  "tokens": 64,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:46.300052",
+  "parent_hash": null
+}

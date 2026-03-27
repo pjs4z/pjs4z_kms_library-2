@@ -1,0 +1,32 @@
+{
+  "chunk_id": "74acc0e9-250f-42af-b26f-a499e5dea5e5",
+  "doc_id": "Cinematic Realism, Mythic Significance (Visual Art 2395b735d55380c982adcd7a0941b783",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "A Cinematic, Mythic Approach to User Experience",
+  "summary": "The Reset Order uses a cinematic and mythic style to frame the user's journey as a heroic saga. Visuals and language are crafted to project real-world struggles (addiction, recovery, daily battles) as epic, emotionally significant events, invoking symbolic archetypes like warriors, battles, and transformations. This stylization imparts gravity and significance, turning each user moment into a scene of personal legend and earned redemption.",
+  "alignment_notes": [
+    "Abstracted from detailed imagery to focus on core stylistic philosophy: mythic realism and cinematic gravity.",
+    "Emphasizes emotional elevation of real-life struggles rather than escapist fantasy.",
+    "Clarifies distinction between mythic archetype usage and clinical or generic self-help language."
+  ],
+  "tokens": 63,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:06.339479",
+  "parent_hash": null
+}

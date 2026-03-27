@@ -1,0 +1,32 @@
+{
+  "chunk_id": "ea3467dd-8a96-4e30-997f-736dab100513",
+  "doc_id": "Pain Avoidance The Human Drive Behind Addiction 23c5b735d553819d8d53f3c1ba69d59f",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Addiction as a Human Coping Mechanism Rooted in Pain Avoidance",
+  "summary": "Addictive behaviors are understood as learned coping mechanisms for avoiding pain and suffering, rather than intentional self-destruction. Underlying most addictions—substance-based or behavioral—are attempts to numb or escape from various forms of emotional, psychological, or physical pain. This reframing, championed by experts like Dr. Gabor Maté, shifts the focus from 'why the addiction' to 'why the pain,' highlighting the universality of these coping strategies and reducing the stigma around addiction.",
+  "alignment_notes": [
+    "Elevated the explanation of addiction from a personal failing to a universal human response to suffering.",
+    "Removed detailed citations and clinical schema, retaining only the core strategic insight: the drive to avoid pain underlies all addictive behavior.",
+    "Clarified that reframing addiction in this way underpins a more compassionate, less judgmental approach."
+  ],
+  "tokens": 69,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:45.527110",
+  "parent_hash": null
+}

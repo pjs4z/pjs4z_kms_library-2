@@ -1,0 +1,32 @@
+{
+  "chunk_id": "777f851c-e326-4e33-a853-98aacadabd20",
+  "doc_id": "Reimagining Addiction A Human, Learned Behavior –  22c5b735d553802682c4d5f3c9ebbb73",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Critique of the Disease Model",
+  "summary": "Criticizes the disease model, especially as perpetuated by 12-step programs, for undermining agency and hope. Cites lack of robust scientific evidence and highlights high rates of natural recovery. Argues that abstinence-only approaches and life-long identity as 'addict' are neither universally effective nor necessary, and can contribute to shame and hinder change.",
+  "alignment_notes": [
+    "Distills critique to core points: disempowerment, lack of evidence, alternatives exist.",
+    "Maintains focus on personal change and non-binary recovery.",
+    "Abstracts from program-specific details."
+  ],
+  "tokens": 51,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:56.149363",
+  "parent_hash": null
+}

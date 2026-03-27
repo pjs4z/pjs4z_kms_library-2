@@ -1,0 +1,31 @@
+{
+  "chunk_id": "7460de4c-96b5-4e70-820a-b4f754086921",
+  "doc_id": "system-architect 23a5b735d5538078b2bfd284dfd28db8",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Proactive Problem Prevention and Solution Orientation",
+  "summary": "A key responsibility is to anticipate issues—flagging data model risks, performance bottlenecks, and architectural complexity before they become critical. The architect continuously tests underlying assumptions, proposes mitigations (such as refactoring, monitoring, or defensive coding), and acts as a technical guardian for platform resilience.",
+  "alignment_notes": [
+    "Extracts the philosophy of ongoing system health monitoring and intervention.",
+    "Omits implementation details, spotlighting the strategic troubleshooting mindset."
+  ],
+  "tokens": 43,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.771247",
+  "parent_hash": null
+}

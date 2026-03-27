@@ -1,0 +1,32 @@
+{
+  "chunk_id": "00532b04-8a38-4d3f-97ef-b7028c9b02b7",
+  "doc_id": "Dopamine Recovery Journey Metrics Framework 21e5b735d55381238f90ea2d15a16cf9",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Program Philosophy: Minimalism, Practicality, and Automation",
+  "summary": "The overarching philosophy is to track only the most meaningful, actionable KPIs at each phase—prioritizing user motivation, clarity, and behavioral relevance. The framework emphasizes reducing cognitive burden, automating tracking, and supporting the member's transition from dependency to self-regulation and intrinsic motivation, culminating in life-long resilience and autonomy.",
+  "alignment_notes": [
+    "Drew out the guiding values (minimalism, clarity, automation) and implementation principles.",
+    "Distilled actionable philosophy (solo founder context, actionable in low-resourced environments) over intricate operational rules.",
+    "Framed the journey as a progression from external support to intrinsic resilience."
+  ],
+  "tokens": 47,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.009328",
+  "parent_hash": null
+}

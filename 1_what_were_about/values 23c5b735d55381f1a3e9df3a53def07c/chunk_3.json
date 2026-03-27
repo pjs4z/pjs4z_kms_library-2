@@ -1,0 +1,31 @@
+{
+  "chunk_id": "0c03b5a0-384e-4b49-89e6-ca16490e10aa",
+  "doc_id": "values 23c5b735d55381f1a3e9df3a53def07c",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Life as Epic Journey, Not Clinical Recovery",
+  "summary": "All change is framed as a mythic hero’s journey, not a clinical or bureaucratic path. Every member’s challenge is recast as a battle or quest, with the individual as protagonist—bringing hope and orientation toward triumph, not diagnosis. Narrative and myth infuse every programmatic element, transforming shame and struggle into energy for heroic action.",
+  "alignment_notes": [
+    "Abstracts the principle of narrative reframing.",
+    "Positions user experience as participatory mythology rather than prescriptive therapy."
+  ],
+  "tokens": 53,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.281981",
+  "parent_hash": null
+}

@@ -1,0 +1,31 @@
+{
+  "chunk_id": "18c86c35-8adb-4bd5-8ff9-518fbe2e0c4d",
+  "doc_id": "Designing the Coach Bear User Experience in Full “ 22c5b735d5538068bfbcf830241f1557",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Core App Structure: Dashboard, AI Chat, and Brotherhood Community",
+  "summary": "Post-onboarding, the user explores the core app: a personal dashboard visualizing daily progress, a unified chat interface with Coach Bear and other AI mentors, and a robust community space for connecting with real peers. The dashboard highlights progress, daily missions, streaks, and fast access to key actions. The chat hub provides multi-modal communication (text, voice, video) with AI personas offering ongoing, personalized support. The community space includes member profiles and safe networking features, all designed to reinforce belonging, accountability, and shared growth.",
+  "alignment_notes": [
+    "Elided detailed UI layout and iconography in favor of summarizing primary user journeys and emotional outcomes.",
+    "Maintains fidelity to the notion of seamless, supportive, and agentic user experience across product pillars."
+  ],
+  "tokens": 82,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:57.890426",
+  "parent_hash": null
+}

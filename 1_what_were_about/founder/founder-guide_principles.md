@@ -1,0 +1,30 @@
+# founder-voice-guide-1
+
+persona: founder
+content-type: brand-dna, art-direction, brand-guidelines
+
+## principles
+
+**Never Dilute for Different Audiences – Adapt Instead:** As stressed, we do not create a “Boardroom Version” of the founder that contradicts the “Twitter Version.” The voice stays authentic everywhere. However, you **can adapt emphasis or formality** appropriately:
+
+- In investor or partner materials: Use the same confident, plainspoken tone but skip memes or edgy jokes. Professional doesn’t mean stiff; the founder can still be blunt (“the product sucked, so we rebuilt it”) even in a boardroom. Investors appreciate the candor – it signals credibility. So don’t mask the truth, just deliver it with a calm smile instead of a smirk.
+- In community or user materials: Feel free to lean even more into the friendly irreverence. The founder’s messages to members can include informal address like “Brother,” “Team,” or even playful teasing that fits the culture (our brand often uses a fraternal tone, e.g. “Brother, you’ve got this,” which the founder can echo). Just ensure it never comes off as condescending. The founder-to-member voice is like a big brother who challenges you and believes in you at the same time.
+- In public content (social, interviews): This is the founder’s **thought leadership zone**, where authenticity is paramount. Here especially, do not sanitize the origin story or the opinions. Bold statements (backed by reason) get attention. The founder might say things in an interview like “I think most rehab industry approaches are outdated for guys like me,” which is a strong stance – we keep those, as they set the brand apart. The only adaptation for PR is maybe steering away from anything that could be *misconstrued* as offensive without context. We’re irreverent but not scandal-seeking.
+
+**Voice Calibration Checklist:** Before finalizing any piece of content, run through this quick list:
+
+- *Clarity:* Could a smart 15-year-old understand this? (If not, simplify the language.)
+- *Edge:* Does at least one line make you feel “hell yeah” or lightly challenged? (If it’s all safe and generic, add a spike of opinion or bold claim.)
+- *Authenticity:* Does it sound like something a human with emotions wrote, not PR department jargon? Strip out any “pleased to announce” or formulaic nonsense. The founder would rather say “I’m stoked about…” than “I am pleased to…” – or better yet, they’d just speak directly without any announcement cliché.
+- *Tone balance:* Check that it’s not veering too far in one direction – e.g., overly jokey (undermining seriousness) or overly intense (could sound angry or grim). The sweet spot is candid + optimistic. If a draft accidentally got too dark (e.g. only talking about problems), sprinkle in a forward-looking line or some levity. Conversely, if it feels too light and cheery for a serious topic, ground it with a frank reality check line.
+- *No Under-cutting:* Ensure the copy never undercuts the founder’s persona. This means: no unnecessary hedges (“maybe, possibly, we think”) – the founder makes definitive statements. Also, avoid weak excuses or disclaimers. The founder wouldn’t say “We apologize if our approach isn’t for everyone” – they’d say “Our approach isn’t for everyone, and that’s okay.” Stand firm.
+
+**Collaborate, Don’t Imitate in Isolation:** If you’re writing on behalf of the founder, get their input on key anecdotes or quips. Often a quick chat with the founder can supply killer one-liners or a fiery stance that brings the piece to life. We want to capture their *actual* voice, rhythms, and favorite metaphors. It can help to imagine the founder actually delivering the content: would they pause here for effect? Would they use a sports analogy or a military metaphor? Add those touches. Also, when in doubt, **run it by the founder**. They’ll tell you if something doesn’t sound like them. Over time, you’ll internalize their style.
+
+**Respect the Edge (But Don’t Caricature It):** The founder’s edginess is genuine, born of real experiences. When writing, respect that by not turning it into a parody. For example, don’t overuse slang or insults thinking it sounds “cool.” The founder’s bluntness is rarely aimed at people personally; it’s aimed at ideas or obstacles (e.g., they’ll call out a flawed system as “bullshit,” but they won’t call an individual person that in public). Maintain that **strategically irreverent** approach – rebellious with a purpose. The edge should always have a rationale. If we’re being provocative, it’s to challenge a norm that deserves challenging, not just to shock. Keep the founder’s **integrity** front and center.
+
+**Consistency Across the Team:** Anyone writing for the brand (be it marketing copywriters, community managers, or AI assistants we employ) should be trained on these voice principles. It’s helpful to share snippets of founder-said content (real quotes, past emails, etc.) so everyone internalizes the tone. We can even develop a “Founder Voice Lexicon” – words and phrases the founder loves, and ones they avoid. For instance, founder might say “dial it in” a lot, but never say “optimize synergies” (too buzzwordy). Knowing these preferences keeps everyone on the same page.
+
+Lastly, **embrace the persona**. Writing in the founder’s voice should feel a bit liberating – it’s okay to channel that inner rebel and truth-teller. The more you can step into those shoes, the more seamless the content will feel. Remember, this isn’t a typical corporate tone; it’s a field guide for a confident, punchy, no-BS leader with a heart for helping others. When done right, it will sound **consistent, unmistakable, and magnetic** to our audience.
+
+Now go forth and communicate with **clarity, guts, and authenticity** – just like our founder. **No sanitizing, no gratuitous glorifying – just the real voice, with all its sharp edges and warmth, leading the charge.**

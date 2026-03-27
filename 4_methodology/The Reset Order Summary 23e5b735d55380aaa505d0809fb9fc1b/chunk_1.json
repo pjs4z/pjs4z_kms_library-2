@@ -1,0 +1,31 @@
+{
+  "chunk_id": "8e1e8bf2-1b56-473b-8c37-5fbe4c51004b",
+  "doc_id": "The Reset Order Summary 23e5b735d55380aaa505d0809fb9fc1b",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Mission and Core Purpose",
+  "summary": "The Reset Order aims to empower individuals struggling with stimulant addiction and related digital habits by offering a holistic system to restore dopamine balance, retrain behaviors, and support personal growth. The primary focus is fostering sustained behavioral change and agency through integrated biological, psychological, and social support.",
+  "alignment_notes": [
+    "Abstracted details about specific user segments to emphasize universal purpose, while retaining focus on high-impact change.",
+    "Semantic emphasis is on systemic restoration and sustainable self-improvement."
+  ],
+  "tokens": 47,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:47.769537",
+  "parent_hash": null
+}

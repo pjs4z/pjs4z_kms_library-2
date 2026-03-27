@@ -1,0 +1,31 @@
+{
+  "chunk_id": "67a0edfb-62a7-4f0d-a371-11006cb8a256",
+  "doc_id": "Dopamine Resilience Recovery Framework for ADHD St 21e5b735d553811a97e0facd1a4a3693",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Dopamine Resilience Score and 24h Input Log",
+  "summary": "Utilizes a 1–5 weekly score, akin to a 'dopamine credit score', reflecting how balanced or chaotic dopamine activity was, derived from tracked lifestyle inputs. Daily logging captures medication, sleep, diet, exercise, screen time, and other key factors—each mapped to their neurobiological impact. A weekly AI-driven analysis identifies patterns, simulates dopamine trajectories, and offers personalized suggestions for optimizing balance.",
+  "alignment_notes": [
+    "Unified input log mechanics and scoring into a concise abstraction.",
+    "Emphasized AI-driven trajectory and feedback loop over granular calculation methods."
+  ],
+  "tokens": 58,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:58.933333",
+  "parent_hash": null
+}

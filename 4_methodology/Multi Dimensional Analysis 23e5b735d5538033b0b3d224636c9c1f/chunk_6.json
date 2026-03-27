@@ -1,0 +1,31 @@
+{
+  "chunk_id": "2d534e5c-6094-44af-86bb-906975778867",
+  "doc_id": "Multi Dimensional Analysis 23e5b735d5538033b0b3d224636c9c1f",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Philosophical Rationale and Practical Implications",
+  "summary": "Separating communication analysis into these four dimensions enables radically enhanced clarity, self-awareness, and actionable insight. It allows for better logic, explicit surface of intent, recognition of hidden biases, and alignment with real values—setting the stage for rigorous theoretical development before operational deployment.",
+  "alignment_notes": [
+    "Elevated abstraction to focus on why the framework is necessary.",
+    "Aligned with philosophical underpinnings: clarity, transparency, value-centric design."
+  ],
+  "tokens": 42,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.048112",
+  "parent_hash": null
+}

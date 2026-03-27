@@ -1,0 +1,31 @@
+{
+  "chunk_id": "3358fa0a-1d6c-40b1-a68e-90dda75d5863",
+  "doc_id": "From Chaos to Triumph A Hero's Journey of Transfor 21e5b735d55381b0a3b4cb5d0614a7fe",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Strategic Brand Alignment and Visual Language",
+  "summary": "Visual assets harmonize mythic heroism with trauma-informed emotional nuance. The art direction prioritizes a blend of cinematic realism and minimalism, using motifs like dawn landscapes, symbolic doorways, and epic confrontations to embody self-mastery, accountability, and community. Color palettes reinforce mood states along the journey—progressing from somber blues to celebratory warm hues—while icon sets clarify behavioral goals and provide supportive feedback.",
+  "alignment_notes": [
+    "Semantic boundary marked by differentiation between art style, emotional tone, and motivational purpose.",
+    "Avoids granular palette or asset specs, focusing on the seamless fusion of visual storytelling and user empowerment."
+  ],
+  "tokens": 60,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.769109",
+  "parent_hash": null
+}

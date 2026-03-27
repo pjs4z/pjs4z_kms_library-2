@@ -1,0 +1,32 @@
+{
+  "chunk_id": "162cbc00-f556-4597-804f-67e1c17dc461",
+  "doc_id": "Cinematic Realism, Mythic Significance (Visual Art 2395b735d55380c982adcd7a0941b783",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Visual Storytelling and Symbolic Design",
+  "summary": "Visual design draws inspiration from moody, cinematic realism—suggesting darkness to light, struggle to triumph. Elements like lighting, color, and texture mirror the user's internal states (despair, hope, victory) and make emotional journeys tangible. Scene-setting borrows filmic conventions to frame user actions as pivotal, incorporating symbols like thrones, battlefields, and dawn to represent loss, struggle, and renewal.",
+  "alignment_notes": [
+    "Focus on archetypal metaphors and cinematic technique, not granular palette details.",
+    "Central motif: emotional journeys materialize visually, reinforcing story-driven engagement.",
+    "Highlights user identification with visual metaphors to increase impact and relatability."
+  ],
+  "tokens": 56,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:06.340093",
+  "parent_hash": null
+}

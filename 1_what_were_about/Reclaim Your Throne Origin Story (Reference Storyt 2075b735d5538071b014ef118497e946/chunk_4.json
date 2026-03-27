@@ -1,0 +1,31 @@
+{
+  "chunk_id": "299568b8-2548-49aa-a7a9-1e8b702a98d8",
+  "doc_id": "Reclaim Your Throne Origin Story (Reference Storyt 2075b735d5538071b014ef118497e946",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Descent and the Mythic Encounter at Rock Bottom",
+  "summary": "In a moment of deepest despair, the protagonist experiences a breakdown in an alley—contemplating oblivion—when confronted by an avatar of wisdom (Coach Bear). This symbolic figure interrupts the spiral, offering both compassionate inquiry and mythic perspective, reframing pain as a universal, addressable human wound rather than a personal failing.",
+  "alignment_notes": [
+    "The bear is treated as an archetype—a mental intervention representing compassionate self-insight or mentor-figure.",
+    "Focus is on the inflection point catalyzing self-reflection and possibility of transformation."
+  ],
+  "tokens": 49,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.976830",
+  "parent_hash": null
+}

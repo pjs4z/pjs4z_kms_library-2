@@ -1,0 +1,31 @@
+{
+  "chunk_id": "07e0837e-3d47-4045-a86e-1395c09b61d9",
+  "doc_id": "System Architecture Directive - Our Approach to Bu 23b5b735d5538027a087cf9a19ae027d",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "The Pitfall of Generic DNA Documents",
+  "summary": "Critiques the traditional reliance on comprehensive, high-level vision or 'DNA' documents, arguing these often lead to watered-down, generic outcomes by overgeneralizing unique qualities. Asserts that attempting to cover everything results in non-specific, non-actionable guidance for creative or technical teams.",
+  "alignment_notes": [
+    "Extracted the core logical flaw of broad vision documentation as leading to loss of uniqueness.",
+    "Clarified argument that specific detail is necessary to preserve authentic intent."
+  ],
+  "tokens": 39,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.381081",
+  "parent_hash": null
+}

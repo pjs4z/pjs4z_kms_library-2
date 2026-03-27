@@ -1,0 +1,31 @@
+{
+  "chunk_id": "2322ea3d-9ea1-4dfd-9ff6-ec5bf2f603a1",
+  "doc_id": "Reclaim Your Throne Origin Story (Reference Storyt 2075b735d5538071b014ef118497e946",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Emergence, Commitment, and the Path Forward",
+  "summary": "Sobriety dawns accompanied by a sense of quiet hope and a tangible symbol (the bear’s note): 'Reclaim your throne.' This message anchors new resolve—bolstered by support systems and self-compassion—as the protagonist reengages with life, accepts responsibility for the ongoing struggle, and rededicates to personal growth and purpose.",
+  "alignment_notes": [
+    "Climax is reframed as the beginning—not the end—of the recovery journey: agency, not perfection.",
+    "Abstraction preserves the narrative’s central mythic arc and message of hope, separating from episodic particulars or specific dialogue."
+  ],
+  "tokens": 47,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:55.977381",
+  "parent_hash": null
+}

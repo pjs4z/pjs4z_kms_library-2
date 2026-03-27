@@ -1,0 +1,31 @@
+{
+  "chunk_id": "071e7e52-ccbe-446c-a87a-b2d80ecfe071",
+  "doc_id": "“The Machine that Builds the Machine” A Scalable K 23e5b735d5538046a74bfeeeffd6dc4f",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Creative DNA—Capturing Rich Semantic Blueprints",
+  "summary": "A semantically detailed, reference-driven schema captures authentic traits, behaviors, and emotional nuances of exemplar personas and proven real-world models. This 'DNA' is structured as a knowledge graph managed by the KnowledgeMason AI Agent, serving as a creative and semantic foundation.",
+  "alignment_notes": [
+    "Abstraction focuses on the method (reference-driven, schema-based) rather than schema attributes.",
+    "Emphasizes depth, authenticity, and structured storage for semantic reuse."
+  ],
+  "tokens": 40,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.991984",
+  "parent_hash": null
+}

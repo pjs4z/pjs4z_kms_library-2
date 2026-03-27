@@ -1,0 +1,31 @@
+{
+  "chunk_id": "ea6b0544-ef3a-434a-9424-5613bd251098",
+  "doc_id": "typography 23d5b735d5538070a5dffc6e7aabc1d0",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Libre Baskerville: Readable Gravitas",
+  "summary": "Libre Baskerville complements display fonts by offering readability and gravitas for body copy in narrative-driven content. It conveys trust and seriousness appropriate for manifestos, blog posts, or literary content. Italic styling is deployed for emphasis and quotes, reinforcing a classic editorial tone. Serif fallbacks are defined to maintain the desired feel.",
+  "alignment_notes": [
+    "Abstracted usage scenarios to focus on function and tonal impact.",
+    "Omitted font sizing minutiae for cross-medium adaptability."
+  ],
+  "tokens": 51,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:49.056663",
+  "parent_hash": null
+}

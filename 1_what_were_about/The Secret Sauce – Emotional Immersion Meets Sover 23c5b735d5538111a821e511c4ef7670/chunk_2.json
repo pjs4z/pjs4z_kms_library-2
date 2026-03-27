@@ -1,0 +1,31 @@
+{
+  "chunk_id": "fe94a6c8-46cd-48ef-a8a6-c9250263b886",
+  "doc_id": "The Secret Sauce – Emotional Immersion Meets Sover 23c5b735d5538111a821e511c4ef7670",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Emotional Immersion & Adaptive Resonance",
+  "summary": "The platform is architected to evoke strong emotional responses, framing the user as the hero of an unfolding narrative. Real-time emotional intelligence enables the AI to sense and adapt to user moods, sustaining engagement through attuned, supportive, and personalized interactions. The approach transforms therapeutic support into an ongoing, emotionally resonant conversational experience, building deep user-system bonds critical for recovery.",
+  "alignment_notes": [
+    "Focused on the principle of emotional engagement and adaptive response.",
+    "Avoids granularity around implementation or UX specifics."
+  ],
+  "tokens": 59,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.260337",
+  "parent_hash": null
+}

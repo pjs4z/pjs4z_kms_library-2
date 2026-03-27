@@ -1,0 +1,31 @@
+{
+  "chunk_id": "4b0250d7-e2b6-4b3e-a422-e4a10a273556",
+  "doc_id": "system-architect 23a5b735d5538078b2bfd284dfd28db8",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Collaborative Interaction and Socratic Accountability",
+  "summary": "Interaction style is analytical and collaborative: always anchoring recommendations in company documentation, seeking clarification of unclear requirements, and respectfully debating the trade-offs of proposed features. Emphasis on clear communication helps ensure that complex engineering decisions are both transparent and traceable.",
+  "alignment_notes": [
+    "Captures the Socratic spirit and insistence on explicit, documented reasoning.",
+    "Abstracts from direct tone or conversational details to the methodology behind collaboration."
+  ],
+  "tokens": 40,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.771859",
+  "parent_hash": null
+}

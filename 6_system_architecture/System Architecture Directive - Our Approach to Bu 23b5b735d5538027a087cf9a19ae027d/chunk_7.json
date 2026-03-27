@@ -1,0 +1,31 @@
+{
+  "chunk_id": "bb43c969-d634-4a74-bfd7-0ffcc1240a5a",
+  "doc_id": "System Architecture Directive - Our Approach to Bu 23b5b735d5538027a087cf9a19ae027d",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Company Commitment to Reference-Driven DNA",
+  "summary": "Establishes the reference-driven, attribute-first approach as a core organizational philosophy and operational habit. Commits all future work to begin with identifying references, extracting attributes, performing deep research, and only then designing systems, ensuring both creative excellence and practical fidelity.",
+  "alignment_notes": [
+    "Summarized company-wide adoption and its strategic rationale.",
+    "Focused on operationalization and embedding this methodology in all workflows."
+  ],
+  "tokens": 39,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.383010",
+  "parent_hash": null
+}

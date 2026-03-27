@@ -1,0 +1,31 @@
+{
+  "chunk_id": "10beab6b-50d2-4dbc-8442-d64342e9fa7a",
+  "doc_id": "Building a Reference-Based Company “DNA” Knowledge 23e5b735d553804eae27e9459aa4e8e5",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Structured JSON Schema as the Knowledge Blueprint",
+  "summary": "Defining a flexible but consistent JSON schema ensures every knowledge chunk is stored with essential context and retrievable metadata. This enables reliable referencing, filtering, and traceability as knowledge is ingested and evolves. The schema remains adaptable, supporting new document classes without rigid redesign.",
+  "alignment_notes": [
+    "Omitted field-level schema specifics in favor of high-level design rationale.",
+    "Highlighted schema evolution and resilience against future company growth or shifting requirements."
+  ],
+  "tokens": 43,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:48.796909",
+  "parent_hash": null
+}

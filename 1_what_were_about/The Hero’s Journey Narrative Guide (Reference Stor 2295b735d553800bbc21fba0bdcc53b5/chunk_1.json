@@ -1,0 +1,31 @@
+{
+  "chunk_id": "f9953af3-a89b-4fae-ad51-d55dafaa91c3",
+  "doc_id": "The Hero’s Journey Narrative Guide (Reference Stor 2295b735d553800bbc21fba0bdcc53b5",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Reset Order Narrative Manifesto: The Modern Hero’s Journey",
+  "summary": "Reset Order reframes recovery as a mythic yet rigorously real hero’s journey, depicting the transformation from the promise of youth (Golden Child) through addiction and despair, to eventual sovereignty and self-mastery. The narrative underlines earned redemption in the context of contemporary challenges—eschewing escapist fantasy for grounded, cinematic realism focused on ambitious men striving for meaning, battling their inner demons, and ultimately reclaiming agency.",
+  "alignment_notes": [
+    "Abstracted away from specifics of schema or stage minutiae.",
+    "Highlighted focus on narrative sequencing and emotional resonance for pragmatic branding."
+  ],
+  "tokens": 63,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:53.251047",
+  "parent_hash": null
+}

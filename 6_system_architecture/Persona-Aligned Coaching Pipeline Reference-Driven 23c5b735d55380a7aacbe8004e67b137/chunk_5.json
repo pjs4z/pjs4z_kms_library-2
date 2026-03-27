@@ -1,0 +1,31 @@
+{
+  "chunk_id": "923d62c1-383f-49b9-93c7-7c329b13abd8",
+  "doc_id": "Persona-Aligned Coaching Pipeline Reference-Driven 23c5b735d55380a7aacbe8004e67b137",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Knowledge Base Aggregation and Persona Memory",
+  "summary": "Compiled voice profiles, key stories, quotes, and thematic embeddings form a robust persona-centric knowledge base. This allows real-time retrieval of the most relevant, on-brand content during user interactions. Contextual persona memory mechanisms enable consistent, evolving dialogue—ensuring coaches feel persistent, attentive, and capable of recalling prior user milestones.",
+  "alignment_notes": [
+    "Abstracted away tangible storage mechanisms, focusing on the intent and impact.",
+    "Framed memory and aggregation as central to sustained user trust and character realism."
+  ],
+  "tokens": 47,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:56.660297",
+  "parent_hash": null
+}

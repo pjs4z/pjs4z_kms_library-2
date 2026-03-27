@@ -1,0 +1,31 @@
+{
+  "chunk_id": "446d171d-fe5b-4dac-af07-57b7874c3cfb",
+  "doc_id": "Technology-Agnostic Design 23e5b735d55380309749e0d280f7df36",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Modular Reasoning Pipelines (StrategyEngine Suite)",
+  "summary": "Outlines a catalog of discrete reasoning pipelines, each purpose-built (e.g., surfacing biases, exposing gaps, matching narrative alignment). All pipelines are stateless, leverage retrieval-augmented reasoning, and produce machine-auditable outputs. Observability and explainability are core: each action logs chains of thought, retrievals, and confidence. Pipelines interact with data via shared keys, ensuring cross-cutting, explainable strategies for risk, alignment, and question-generation across the knowledge base.",
+  "alignment_notes": [
+    "Abstracted from the list into a higher-level explanation of the modular reasoning concept.",
+    "Clarified universal characteristics: statelessness, traceability, extensibility."
+  ],
+  "tokens": 62,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:50.294784",
+  "parent_hash": null
+}

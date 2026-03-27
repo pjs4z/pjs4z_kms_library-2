@@ -1,0 +1,31 @@
+{
+  "chunk_id": "74b41a3e-12cb-47a5-8e48-317a13975d17",
+  "doc_id": "Intellectual Framework of Solution Hypothesis 23c5b735d5538133b71eca5599ca97ef",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Intervention Synergy and Feedback Loops",
+  "summary": "Interventions A (neurochemistry), B (behavior/environment), and C (identity) reinforce one another, creating an upward spiral of recovery and habit sustainability. The program's design intentionally leverages neuroscience, behavioral economics, and trauma healing to reinforce lasting change at individual and system levels.",
+  "alignment_notes": [
+    "Highlighted the recursive synergy of interventions as the crux of system stability.",
+    "Integrated philosophical justifications (Maté, Lembke) for holistic healing."
+  ],
+  "tokens": 40,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:51.097983",
+  "parent_hash": null
+}

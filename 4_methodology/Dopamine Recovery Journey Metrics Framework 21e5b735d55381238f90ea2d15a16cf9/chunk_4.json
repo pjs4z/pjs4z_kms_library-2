@@ -1,0 +1,32 @@
+{
+  "chunk_id": "45e14fb8-fdd3-4e36-a75d-1c37a0141b6a",
+  "doc_id": "Dopamine Recovery Journey Metrics Framework 21e5b735d55381238f90ea2d15a16cf9",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Adaptive, Aspirational Feedback and Motivation System",
+  "summary": "User-facing visualizations and messages translate raw KPIs into emotionally motivating feedback—trendlines, gauges, streak counters, achievement badges, and narrative reinforcement. Milestones (like first stimulant-free day, sleep consistency, identity shifts) are celebrated through in-app badges and personalized messages from the AI coach, sustaining engagement and reinforcing self-efficacy throughout the journey.",
+  "alignment_notes": [
+    "Focused on experiential impact: feedback loops, emotional resonance, and narrative framing.",
+    "Abstracted specific badge criteria, emphasizing the principle of progress visualization and positive reinforcement.",
+    "Omitted schema details regarding notification triggers and rendering."
+  ],
+  "tokens": 48,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:54.008212",
+  "parent_hash": null
+}

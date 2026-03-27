@@ -1,0 +1,31 @@
+{
+  "chunk_id": "b1bafcae-9fb3-4948-a635-144745b9f719",
+  "doc_id": "The Hero’s Journey Narrative Guide (Reference Stor 2295b735d553800bbc21fba0bdcc53b5",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Principles of Storytelling: Realism, Gravity, and Inspiration",
+  "summary": "All content strictly avoids fantasy clichés, instead portraying struggle and triumph through the lens of heightened but plausible reality—using urban noir, high-contrast aesthetics, and the language of real battle and grit. Emotional truth and agency are paramount: the narrative eschews victimhood in favor of self-responsibility, with a creative tone that is cinematic, muscular, and modern. Authenticity and anti-cliché discipline shape every line and image, building trust and aspirational motivation.",
+  "alignment_notes": [
+    "Extracts explicit creative constraints as guardrails: visual style, zero-cliché, rejection of overtly mythic or melodramatic tropes.",
+    "Preserves brand essence and voice without detailed operationalization."
+  ],
+  "tokens": 69,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:53.251833",
+  "parent_hash": null
+}

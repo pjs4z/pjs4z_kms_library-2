@@ -1,0 +1,32 @@
+{
+  "chunk_id": "1e0ad968-7d24-45d8-a5a9-f4e36a4bf000",
+  "doc_id": "Reimagining Addiction A Human, Learned Behavior –  22c5b735d553802682c4d5f3c9ebbb73",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Rethinking Addiction: Learned Behavior, Not Lifelong Disease",
+  "summary": "This canon fundamentally rejects the traditional disease model of addiction, instead advocating that addiction is a learned, reinforced behavior that can be unlearned. The narrative challenges the notion that individuals are permanently afflicted, focusing instead on human agency, empowerment, and the capacity for change through daily progress and healing, not lifelong labels.",
+  "alignment_notes": [
+    "Restates strategic framing: addiction as habit, not fate.",
+    "Emphasizes human agency and rejects identity-based fatalism.",
+    "Avoids concrete clinical models or schema overfitting."
+  ],
+  "tokens": 52,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:56.148901",
+  "parent_hash": null
+}

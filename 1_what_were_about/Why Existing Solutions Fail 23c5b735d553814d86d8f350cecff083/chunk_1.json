@@ -1,0 +1,32 @@
+{
+  "chunk_id": "7c07084c-3a78-4675-adf0-aca358b36eb2",
+  "doc_id": "Why Existing Solutions Fail 23c5b735d553814d86d8f350cecff083",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Limitations of Conventional Addiction Solutions",
+  "summary": "Traditional approaches to stimulant and behavioral addictions—such as 12-step programs, medical interventions, self-help strategies, and rehab—each target only slices of the complex system underlying addiction. They either focus on community and spirituality, biology and medication, behavioral tweaks, or acute detoxification, but consistently leave systemic gaps. These solutions often neglect the interplay between neurochemistry, behavior, environment, identity, and narrative meaning—failing to restore lasting agency, reinforce new identities, or sustainably rewire habit patterns. Consequently, users may achieve partial relief or short-term gains but remain vulnerable to relapse and incomplete recovery.",
+  "alignment_notes": [
+    "Abstracted component-specific critiques into a meta-analysis of systemic inadequacies.",
+    "Emphasized lack of integration and multidimensionality as core failure mode.",
+    "Avoided detailed schema about individual program mechanics in favor of overarching semantic synthesis."
+  ],
+  "tokens": 88,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:45.213052",
+  "parent_hash": null
+}

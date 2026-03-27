@@ -1,0 +1,32 @@
+{
+  "chunk_id": "fada18c6-999e-4e87-837e-ec49f423aeac",
+  "doc_id": "Pain Avoidance The Human Drive Behind Addiction 23c5b735d553819d8d53f3c1ba69d59f",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "The Universality and Spectrum of Addiction",
+  "summary": "Addiction is not limited to certain substances or groups but reflects a continuum of human behaviors—all guided by the same mechanisms of pain relief and seeking comfort. Both behavioral and substance addictions share underlying neurological and psychological substrates, making everyone susceptible under stress or trauma. Recognizing the shared roots of addiction fosters empathy and challenges harmful stigma.",
+  "alignment_notes": [
+    "Abstracted specific references to scientific studies and expert quotes into the broader principle of universality and spectrum.",
+    "Emphasized that all humans are vulnerable to learned addictive behaviors when faced with sufficient pain or disconnection.",
+    "Omitted detailed schema on brain circuits and neurochemicals for strategic clarity."
+  ],
+  "tokens": 57,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:45.528118",
+  "parent_hash": null
+}

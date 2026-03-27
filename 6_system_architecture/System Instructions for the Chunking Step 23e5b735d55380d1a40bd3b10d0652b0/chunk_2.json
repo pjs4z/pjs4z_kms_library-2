@@ -1,0 +1,32 @@
+{
+  "chunk_id": "46112fed-af50-4587-b54a-0ab2465a4241",
+  "doc_id": "System Instructions for the Chunking Step 23e5b735d55380d1a40bd3b10d0652b0",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Foundational System Constraints for Chunking",
+  "summary": "The chunking system is governed by strict constraints—idempotency, deterministic chunk identification, and conformity to a defined schema. Chunks are sized to fit downstream model requirements and preserve textual integrity, preventing duplication or semantic drift. The system refrains from extending beyond explicit instructions, prioritizing reliability and structural predictability.",
+  "alignment_notes": [
+    "Emphasized principles guiding constraint mechanisms while omitting procedural caveats.",
+    "Reaffirmed that no semantic transformation or enrichment occurs within this step.",
+    "Clarified importance of schema fidelity and repeatability."
+  ],
+  "tokens": 47,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:46:43.281088",
+  "parent_hash": null
+}

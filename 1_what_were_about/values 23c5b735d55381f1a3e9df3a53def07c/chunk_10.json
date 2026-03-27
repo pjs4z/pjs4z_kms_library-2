@@ -1,0 +1,31 @@
+{
+  "chunk_id": "f73de6f9-e064-486e-8388-3051cde921a9",
+  "doc_id": "values 23c5b735d55381f1a3e9df3a53def07c",
+  "doc_version": "1.0.0",
+  "hier_path": [
+    "scrubbed_knowledge.json"
+  ],
+  "title": "Life as Bold Adventure, Not Corporate Routine",
+  "summary": "Risk-taking, fun, and unpredictability are embraced—work is conducted as an adventure, not a compliance-driven procedure. The journey is seen as more valuable than safety or ease. Meetings, challenges, and collaborations are infused with excitement and purpose, prioritizing meaningful experience over polished appearance.",
+  "alignment_notes": [
+    "Contrasts organizational operating style with traditional, risk-averse company cultures.",
+    "Values adaptability and experience-driven learning."
+  ],
+  "tokens": 42,
+  "chunker": "Adaptive, semantics-aware",
+  "max_tokens": 350,
+  "strategy": [
+    {
+      "rule": "split_on_headings"
+    },
+    {
+      "rule": "respect_semantic_boundaries"
+    },
+    {
+      "rule": "recursive_sentence_split"
+    }
+  ],
+  "emit_schema": "AlignmentChunkV1",
+  "created_at": "2025-07-28T23:47:00.285864",
+  "parent_hash": null
+}

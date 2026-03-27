@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "framework_applied": "String",
+    "task_scope": "String",
+    "semantic_density_check": "High/Low"
+  },
+  "knowledge_artifacts": [
+    {
+      "concept_key": "Name of the entity/concept",
+      "framework_classification": "How the lens classifies this object",
+      "attributes": {
+        "definition": "Formal definition based on framework",
+        "foundational_belief": "The core motivation/philosophy extracted from text",
+        "strategic_implication": "How this concept guides reasoning"
+      },
+      "contextual_anchor": "The most powerful sentence from the text that proves this concept"
+    }
+  ]
+}
